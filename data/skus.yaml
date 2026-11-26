@@ -3230,7 +3230,7 @@
     - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/DRAGON-QUEST-MONSTERS-The-Withered-World-3187785.html"  # (API) Solr EU: "DRAGON QUEST MONSTERS: The Withered World", datasize_readable_txt ["9.6 GB"] (el 16-10-2026 daba "90.0 MB", el del aviso de reserva)
       checked_at: "2026-11-16"
       fields: ["size"]
-  verified_at: "2026-11-16"
+  verified_at: "2026-11-23"
 - sku_id: "na-dragon-quest-monsters-the-withered-world-standard"
   title_id: "dragon-quest-monsters-the-withered-world"
   region: "NA"
@@ -3240,12 +3240,16 @@
   release_date: "2026-12-03"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 11.7
   includes_download_code: null
   ean: null
   evidence: "press_report"
   source_url: "https://www.nintendolife.com/games/nintendo-switch-2/dragon-quest-monsters-the-withered-world"
-  verified_at: "2026-11-16"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/dragon-quest-monsters-the-withered-world-switch-2/"  # (leída) ficha US: "Game file size (estimated) | 11.7 GB", "Release date | December 3, 2026"
+      checked_at: "2026-11-23"
+      fields: ["size"]
+  verified_at: "2026-11-23"
 # Dragon Quest VII Reimagined: Nintendo Life (leída) "Physical Release | Game-Key Card".
 - sku_id: "eu-dragon-quest-vii-reimagined-standard"
   title_id: "dragon-quest-vii-reimagined"
@@ -4719,7 +4723,7 @@
   release_date: "2026-12-01"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 6.8
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/: "Every Nintendo Switch 2 game with a game-key card release | ... | Hela | Hell is Us | ..."
@@ -4734,7 +4738,10 @@
     - url: "https://www.impulsegamer.com/?p=277380"  # (leída) nota de prensa del 10-09-2026: "released digitally and as the feature-packed and limited Harmony Edition exclusive to physical stores, on December 1st, 2026 for Nintendo Switch™ 2"
       checked_at: "2026-11-16"
       fields: ["release_date"]
-  verified_at: "2026-11-16"
+    - url: "https://www.nintendo.com/us/store/products/hela-of-mice-and-magic-switch-2/"  # (leída) ficha US: "Game file size (estimated) | 6.8 GB", "Release date | December 1, 2026"
+      checked_at: "2026-11-23"
+      fields: ["size"]
+  verified_at: "2026-11-23"
 - sku_id: "eu-hela-of-mice-magic-collectors"
   title_id: "hela-of-mice-magic"
   region: "EU"
@@ -4744,7 +4751,7 @@
   release_date: "2026-12-01"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 6.6
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) Nintendo Everything, 13-08-2026: "Hela: of Mice & Magic will receive a physical release for Nintendo Switch 2, but it will be a game-key card. | Called the Harmony Edition, the collector’s edition will include a physical copy of the game"
@@ -4756,7 +4763,10 @@
     - url: "https://www.impulsegamer.com/?p=277380"  # (leída) nota de prensa del 10-09-2026: "released digitally and as the feature-packed and limited Harmony Edition exclusive to physical stores, on December 1st, 2026 for Nintendo Switch™ 2"
       checked_at: "2026-11-16"
       fields: ["release_date"]
-  verified_at: "2026-11-16"
+    - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Hela-of-Mice-Magic-3211796.html"  # (API) Solr EU: "Hela: of Mice & Magic", datasize_readable_txt ["6.6 GB"], dates_released_dts 2026-12-01
+      checked_at: "2026-11-23"
+      fields: ["size"]
+  verified_at: "2026-11-23"
 # Hela en JP: game-key card (meisakugame), de Shochiku Games.
 - sku_id: "jp-hela-of-mice-magic-standard"
   title_id: "hela-of-mice-magic"
@@ -4776,7 +4786,7 @@
     - url: "https://www.inside-games.jp/release/prtimes/20260928/309406.html"  # (leída) nota de PR TIMES de 松竹ゲームズ, 28-09-2026: "2026年12月1日（火）の発売に向けて、全国のゲーム取扱店やオンラインショップにて、PlayStation 5およびNintendo Switch 2のパッケージ版の予約を受付中です。"; (API) search.nintendo.jp: "Hela：ちいさなねずみと魔法の森", BEE_DOWNLOADABLE, sdate 2026.12.1, pprice 4400
       checked_at: "2026-11-16"
       fields: ["release_date"]
-  verified_at: "2026-11-16"
+  verified_at: "2026-11-23"
 
 # Hell is Us: aparece en la lista de game-key cards de Nintendo Everything.
 - sku_id: "na-hell-is-us-standard"
@@ -8692,7 +8702,7 @@
   ean: null
   evidence: "press_report"  # (leída) nintendolife.com ficha: "Physical Release | Game-Key Card | Release Date | Nintendo Switch 2 | 3rd Dec 2026"
   source_url: "https://www.nintendolife.com/games/nintendo-switch-2/rayman-legends-retold"
-  verified_at: "2026-11-16"
+  verified_at: "2026-11-23"
 - sku_id: "na-rayman-legends-retold-standard"
   title_id: "rayman-legends-retold"
   region: "NA"
@@ -8702,12 +8712,16 @@
   release_date: "2026-12-03"  # (leída) nintendolife.com, guía de game-key cards: "3rd Dec 2026"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 23.4
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) nintendolife.com, guía de game-key cards: "Rayman Legends Retold (Switch 2) | 3rd Dec 2026 / Ubisoft / Ubisoft Montpellier"
   source_url: "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release"
-  verified_at: "2026-11-16"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/rayman-legends-retold-switch-2/"  # (leída) ficha US: "Game file size (estimated) | 23.4 GB", "Release date | December 3, 2026"
+      checked_at: "2026-11-23"
+      fields: ["size"]
+  verified_at: "2026-11-23"
 # Completado del 16-10-2026: caja JP (meisakugame) y ASIA (toyorgame, variante "(Asia)") en key card.
 - sku_id: "jp-rayman-legends-retold-standard"
   title_id: "rayman-legends-retold"
@@ -8727,7 +8741,7 @@
     - url: "https://store-jp.nintendo.com/item/software/D70010000111544"  # (API) search.nintendo.jp: "レイマン レジェンド リトールド", icode ABLMA, sform BEE_DOWNLOADABLE, maker "ユービーアイソフト", sdate "2026.12.3"
       checked_at: "2026-10-16"
       fields: ["release_date"]
-  verified_at: "2026-11-16"
+  verified_at: "2026-11-23"
 - sku_id: "asia-rayman-legends-retold-standard"
   title_id: "rayman-legends-retold"
   region: "ASIA"
@@ -8742,7 +8756,7 @@
   ean: null
   evidence: "retailer_listing"  # (leída) toyorgame: "NS2 Rayman Legends Retold (Game-Key Card)", variante "(Asia) Standard Edition / Deposit"
   source_url: "https://toyorgame.com.sg/products/ns2-rayman-legends-retold-game-key-card"
-  verified_at: "2026-11-16"
+  verified_at: "2026-11-23"
 
 # Reanimal: game-key card en EU (guía de Nintendo Life).
 - sku_id: "eu-reanimal-standard"
@@ -8938,8 +8952,8 @@
   source_url: "https://prod.danawa.com/info/?pcode=102757709"
   verified_at: "2026-10-16"
 
-# Ravenswatch: cartucho completo en EU (guía de Nintendo Life); aún no ha salido. La caja se retrasó del
-# 19-11-2026 al 10-12-2026 (anuncio de Nacon del 10-11-2026); en Norteamérica sale el 18-12-2026, sin caja confirmada allí.
+# Ravenswatch: cartucho completo en EU (guía de Nintendo Life) y NA (Nintendo Everything, 18-11-2026); aún no ha salido.
+# La caja EU se retrasó del 19-11-2026 al 10-12-2026 (anuncio de Nacon del 10-11-2026); la NA sale el 18-12-2026.
 - sku_id: "eu-ravenswatch-standard"
   title_id: "ravenswatch"
   region: "EU"
@@ -8959,6 +8973,21 @@
       checked_at: "2026-11-10"
       fields: ["release_date"]
   verified_at: "2026-09-19"
+- sku_id: "na-ravenswatch-standard"
+  title_id: "ravenswatch"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: "2026-12-18"  # (leída) Nintendo Everything: "Boxed copies will ship on December 18, 2026."; Nintendo Insider: "on 18 December 2026 in North America"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Nintendo Everything, 18-11-2026: "To clarify, Ravenswatch will be a full cartridge release – this isn’t a game-key card."
+  source_url: "https://nintendoeverything.com/ravenswatch-nintendo-switch-2-edition-getting-physical-release-pre-orders-open/"
+  verified_at: "2026-11-23"
 
 # Ratatan: cartucho completo en EU y NA según Final Weapon (edición física anunciada por Game Source Entertainment).
 - sku_id: "eu-ratatan-standard"
@@ -12650,7 +12679,7 @@
   ean: null
   evidence: "official"  # (leída) Square Enix e-STORE: "※本作のパッケージ版は「キーカード」での販売となります。"
   source_url: "https://store.jp.square-enix.com/item/POT_P_ABLCA.html"
-  verified_at: "2026-11-16"
+  verified_at: "2026-11-23"
 # Completado del 16-10-2026: caja KR (API de Nintendo Corea) sin formato.
 - sku_id: "kr-dragon-quest-monsters-the-withered-world-standard"
   title_id: "dragon-quest-monsters-the-withered-world"
@@ -16639,7 +16668,7 @@
   edition: "standard"
   edition_name: null
   distributor: "コーエーテクモゲームス"
-  release_date: null
+  release_date: "2027-03-18"
   format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
@@ -16651,6 +16680,9 @@
     - url: "https://www.nintendo.com/jp/search/index.html?q=%E8%96%AC%E5%B1%8B%E3%81%AE%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%94%E3%81%A8+%EF%BD%9E%E5%81%BD%E3%82%8A%E3%81%AE%E7%9A%87%E5%BC%9F%EF%BD%9E"  # (API) search.nintendo.jp: "薬屋のひとりごと ～偽りの皇弟～", sform BEE_DOWNLOADABLE, maker "コーエーテクモゲームス", sdate "2027.初頭"
       checked_at: "2026-10-13"
       fields: ["distributor"]
+    - url: "https://www.nintendo-insider.com/the-apothecary-diaries-the-false-imperial-brother-release-date/"  # (leída) Nintendo Insider, 23-11-2026: "will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 and Nintendo Switch worldwide on 18 March 2027."
+      checked_at: "2026-11-23"
+      fields: ["release_date"]
   verified_at: "2026-10-28"
 
 # The Eminence in Shadow: Phantom Echoes (NIS America): caja confirmada sin formato. (leída) Nintendo Insider: "The Eminence in Shadow: Phantom Echoes will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 worldwide in 2027."
@@ -17442,3 +17474,64 @@
       checked_at: "2026-11-16"
       fields: ["distributor", "release_date"]
   verified_at: "2026-11-16"
+
+# Sea of Stars (Sabotage Studio): caja de Switch 2 de la Sunset Edition con iam8bit, solo con precios en dólares. La
+# caja de tiendas (49,99 $) lleva el juego entero en el cartucho; la iam8bit Exclusive Edition (funda y manual) y la
+# iam8bit Collector's Edition no dicen formato. Todo se envía desde el 02-04-2027.
+- sku_id: "na-sea-of-stars-standard"
+  title_id: "sea-of-stars"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "iam8bit"  # (leída) Nintendo Everything: "iam8bit and Sabotage Studio are teaming up once again, which will bring the Nintendo Switch 2 version of Sea of Stars: Sunset Edition to retail with a physical release."
+  release_date: "2027-04-02"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Nintendo Everything, 17-11-2026: "Major retailers will be selling the boxed version for $50. Copies include the full game on cartridge along with character stickers and a download code of the full soundtrack."
+  source_url: "https://nintendoeverything.com/sea-of-stars-nintendo-switch-2-physical-release-on-the-way-plus-more/"
+  updates:
+    - url: "https://nintendoeverything.com/nintendo-pre-order-updates-november-22-2026/"  # (listado) reservas de EE. UU. de la semana del 22-11-2026, Switch 2: "Sea of Stars (new) – April 2 – Amazon"
+      checked_at: "2026-11-23"
+      fields: ["release_date"]
+  verified_at: "2026-11-23"
+- sku_id: "na-sea-of-stars-deluxe"
+  title_id: "sea-of-stars"
+  region: "NA"
+  edition: "deluxe"
+  edition_name: "iam8bit Exclusive Edition"
+  distributor: "iam8bit"
+  release_date: "2027-04-02"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # la nota no dice si va en cartucho completo
+  source_url: null
+  updates:
+    - url: "https://nintendoeverything.com/sea-of-stars-nintendo-switch-2-physical-release-on-the-way-plus-more/"  # (leída) Nintendo Everything, 17-11-2026: "the collection set to ship starting on April 2, 2027. | ... | Sea of Stars: Sunset Edition (iam8bit Exclusive Edition) ($39.99/$49.99) – Available on both Nintendo Switch 2 at $49.99 ... comes gorgeously wrapped in an o-sleeve"
+      checked_at: "2026-11-23"
+      fields: ["edition", "distributor", "release_date"]
+  verified_at: "2026-11-23"
+- sku_id: "na-sea-of-stars-collectors"
+  title_id: "sea-of-stars"
+  region: "NA"
+  edition: "collectors"
+  edition_name: "iam8bit Collector's Edition"
+  distributor: "iam8bit"
+  release_date: "2027-04-02"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # la nota no dice si va en cartucho completo
+  source_url: null
+  updates:
+    - url: "https://nintendoeverything.com/sea-of-stars-nintendo-switch-2-physical-release-on-the-way-plus-more/"  # (leída) Nintendo Everything, 17-11-2026: "the collection set to ship starting on April 2, 2027. | Sea of Stars: Sunset Edition (iam8bit Collector’s Edition) ($119.99/$129.99) – ... available for both Nintendo Switch 2 at $129.99"
+      checked_at: "2026-11-23"
+      fields: ["edition", "distributor", "release_date"]
+  verified_at: "2026-11-23"

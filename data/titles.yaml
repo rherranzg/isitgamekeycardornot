@@ -794,9 +794,14 @@
   igdb_id: 332314
   name: Baptiste
   publisher: Firenut Games
-  release_date: '2026-10-31'
+  release_date: '2027-03-25'
+  updates:
+  - url: https://nintendoeverything.com/baptiste-gets-nintendo-switch-2-release-date/
+    checked_at: '2026-11-23'
+    fields:
+    - release_date
   status: pending
-  last_checked_at: '2026-10-09T19:47:46+02:00'
+  last_checked_at: '2026-11-23T20:50:00+01:00'
 - title_id: barbie-horse-ride-rescue
   igdb_id: 398424
   name: 'Barbie: Horse Ride & Rescue'
@@ -1819,7 +1824,7 @@
   publisher: Square Enix
   release_date: '2026-12-03'
   status: pending
-  last_checked_at: '2026-11-16T17:58:11+01:00'
+  last_checked_at: '2026-11-23T20:56:34+01:00'
 - title_id: dragon-quest-vii-reimagined
   igdb_id: 366884
   name: Dragon Quest VII Reimagined
@@ -1999,7 +2004,7 @@
   publisher: Nordcurrent Labs
   release_date: '2026-12-03'
   status: completed
-  last_checked_at: '2026-11-16T17:58:11+01:00'
+  last_checked_at: '2026-11-23T20:56:34+01:00'
 - title_id: escape-the-backrooms
   igdb_id: 197202
   name: Escape the Backrooms
@@ -2494,7 +2499,7 @@
   publisher: Knights Peak
   release_date: '2026-12-01'
   status: pending
-  last_checked_at: '2026-11-16T17:58:11+01:00'
+  last_checked_at: '2026-11-23T20:56:34+01:00'
 - title_id: hell-is-us
   igdb_id: 196954
   name: Hell is Us
@@ -3068,7 +3073,7 @@
   publisher: Casual Brothers
   release_date: '2026-11-26'
   status: pending
-  last_checked_at: '2026-11-16T17:58:11+01:00'
+  last_checked_at: '2026-11-23T20:56:34+01:00'
 - title_id: marvel-cosmic-invasion
   igdb_id: 337035
   name: Marvel Cosmic Invasion
@@ -4055,21 +4060,21 @@
     fields:
     - release_date
   status: pending
-  last_checked_at: '2026-11-10T20:46:09+01:00'
+  last_checked_at: '2026-11-23T20:50:00+01:00'
 - title_id: rayman-legends-retold
   igdb_id: 404044
   name: Rayman Legends Retold
   publisher: Ubisoft Entertainment
   release_date: '2026-12-03'
   status: pending
-  last_checked_at: '2026-11-16T17:58:11+01:00'
+  last_checked_at: '2026-11-23T20:56:34+01:00'
 - title_id: rayman-origins-enhanced-edition
   igdb_id: 403490
   name: 'Rayman Origins: Enhanced Edition'
   publisher: Ubisoft Entertainment
   release_date: '2026-12-03'
   status: pending
-  last_checked_at: '2026-11-16T17:58:11+01:00'
+  last_checked_at: '2026-11-23T20:56:34+01:00'
 - title_id: reanimal
   igdb_id: 314265
   name: Reanimal
@@ -4303,7 +4308,7 @@
   publisher: Sabotage / Playdigious
   release_date: '2026-06-08'
   status: pending
-  last_checked_at: '2026-10-13T20:35:08+02:00'
+  last_checked_at: '2026-11-23T20:50:00+01:00'
 - title_id: seina-a-tale-of-spirits
   igdb_id: 380792
   name: 'Seina: a Tale Of Spirits'
@@ -4350,7 +4355,7 @@
   igdb_id: 361664
   name: Shenmue III Enhanced
   publisher: ININ Games
-  release_date: 2026-Q4
+  release_date: '2027'
   status: pending
   last_checked_at: '2026-10-16T13:30:44+02:00'
 - title_id: shikhondo-blue-pieta
@@ -4672,7 +4677,7 @@
   publisher: 5pb.
   release_date: 2026-11
   status: pending
-  last_checked_at: '2026-11-16T17:58:11+01:00'
+  last_checked_at: '2026-11-23T20:56:34+01:00'
 - title_id: stellar-blade
   igdb_id: 117170
   name: Stellar Blade
@@ -4949,7 +4954,7 @@
     fields:
     - release_date
   status: pending
-  last_checked_at: '2026-11-16T17:46:01+01:00'
+  last_checked_at: '2026-11-23T20:50:00+01:00'
 - title_id: the-crew-motorfest
   igdb_id: 234256
   name: 'The Crew: Motorfest'
@@ -5001,7 +5006,7 @@
   igdb_id: 375635
   name: The Florist
   publisher: Unclear Games
-  release_date: '2026'
+  release_date: '2027'
   status: completed
   last_checked_at: '2026-10-13T20:35:08+02:00'
 - title_id: the-fox-s-way-home
@@ -6387,7 +6392,7 @@
   igdb_id: 349047
   name: Mr Magpie's Harmless Card Game
   publisher: Behaviour Interactive / Gambit Digital
-  release_date: 2027-Q1
+  release_date: '2027-02-18'
   status: pending
   last_checked_at: '2026-11-02T17:59:49+01:00'
 - title_id: my-friendly-neighborhood
@@ -6659,3 +6664,80 @@
   release_date: '2026-11-19'
   status: pending
   last_checked_at: '2026-11-12T12:50:48+01:00'
+- title_id: antichrist
+  igdb_id: 393525
+  name: Antichrist
+  publisher: Dead Witness Studio
+  release_date: '2027'
+  status: pending
+  last_checked_at: '2026-11-23T20:56:34+01:00'
+- title_id: brokenlore-don-t-play
+  igdb_id: 399376
+  name: 'BrokenLore: Don''t Play'
+  publisher: Serafini Productions
+  release_date: '2027'
+  status: pending
+  last_checked_at: '2026-11-23T20:56:34+01:00'
+- title_id: brokenlore-miki-chan
+  igdb_id: 421167
+  name: 'BrokenLore: Miki-chan'
+  publisher: Serafini Productions / Soft Source
+  release_date: 2027-Q2
+  status: pending
+  last_checked_at: '2026-11-23T20:56:34+01:00'
+- title_id: coral-island
+  igdb_id: 143061
+  name: Coral Island
+  publisher: Balor Games
+  release_date: '2026-12-07'
+  status: pending
+  last_checked_at: '2026-11-23T20:56:34+01:00'
+- title_id: dive-or-die-children-of-rain
+  igdb_id: 391055
+  name: 'Dive or Die: Children of Rain'
+  publisher: Dear Villagers
+  release_date: '2027'
+  status: pending
+  last_checked_at: '2026-11-23T20:56:34+01:00'
+- title_id: faraway
+  igdb_id: 325275
+  name: Faraway
+  publisher: Annapurna Interactive
+  release_date: '2026-11-05'
+  status: completed
+  last_checked_at: '2026-11-23T20:56:34+01:00'
+- title_id: grime-ii
+  igdb_id: 262671
+  name: Grime II
+  publisher: Kwalee
+  release_date: '2026-11-26'
+  status: pending
+  last_checked_at: '2026-11-23T20:56:34+01:00'
+- title_id: herdling
+  igdb_id: 314271
+  name: Herdling
+  publisher: Panic
+  release_date: '2026-11-12'
+  status: completed
+  last_checked_at: '2026-11-23T20:56:34+01:00'
+- title_id: station-to-station
+  igdb_id: 250155
+  name: Station to Station
+  publisher: Prismatika
+  release_date: '2026-11-26'
+  status: pending
+  last_checked_at: '2026-11-23T20:56:34+01:00'
+- title_id: ugly-within
+  igdb_id: 430806
+  name: Ugly Within
+  publisher: Serafini Productions
+  release_date: null
+  status: pending
+  last_checked_at: '2026-11-23T20:56:34+01:00'
+- title_id: winx-club-moonlight-quest
+  igdb_id: 430605
+  name: 'Winx Club: Moonlight Quest'
+  publisher: Balio Studio
+  release_date: '2026-11-30'
+  status: completed
+  last_checked_at: '2026-11-23T20:56:34+01:00'
