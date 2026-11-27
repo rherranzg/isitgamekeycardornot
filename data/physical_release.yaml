@@ -776,9 +776,9 @@
   checked_at: "2026-11-03"
 - title_id: "duskfade"
   has_physical_release: false
-  evidence: "unconfirmed"  # (listado) cuenta oficial en X: una edición física "is something we'd love to do" tras la salida digital; (API) search.nintendo.jp: "ダスクフェード (DUSKFADE)", icode ACH3A, sdate "2026.8.13", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Duskfade | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "ダスクフェード (DUSKFADE)", icode ACH3A, sdate "2026.8.13", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/duskfade-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "dream-shogi-4k"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Version | Nintendo Switch 2 | Edition | Digital"
@@ -791,9 +791,9 @@
   checked_at: "2026-10-14"
 - title_id: "dysplaced"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo aparece como juego de Switch 1 en eShop; sin ficha de Switch 2 ni caja
+  evidence: "unconfirmed"  # búsqueda web (27-11-2026): sin versión de Switch ni de Switch 2; (listado) 10tons: "Dysplaced now available on Steam Early Access"; sin ficha en los catálogos de Nintendo EU, NA (API) ni JP (API)
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "fangtopia"
   has_physical_release: false
   evidence: "press_report"  # (leída) Nintendo Everything: "This one will be sold as a digital download."
@@ -801,19 +801,19 @@
   checked_at: "2026-09-17"
 - title_id: "escape-the-backrooms"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Escape the Backrooms", icode ABVNA, sdate "2026.7.7", pprice: null
+  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; ficha US sin texto (0 fragmentos, 27-11-2026); (API) search.nintendo.jp: "Escape the Backrooms", icode ABVNA, sdate "2026.7.7", sform BEE_DL, pprice: null
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "exit-lab-15-rooms"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Exit Lab ~15 Rooms~ | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "ナゾスギラボ　15の密室", icode ABBZA, sdate "2026.2.26", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/exit-lab-15-rooms-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "fading-echo"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Fading Echo - フェイディング・エコー", icode AA74A, sdate "2026.9.17", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Fading Echo | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Fading Echo - フェイディング・エコー", icode AA74A, sdate "2026.9.17", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/fading-echo-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "factorio"
   has_physical_release: false
   evidence: "press_report"  # (leída) Nintendo Life: "Physical Release | None (Digital Only)"
@@ -836,19 +836,14 @@
   checked_at: "2026-09-17"
 - title_id: "fight-life-vanguard"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico
+  evidence: "unconfirmed"  # búsqueda web (27-11-2026): sin versión de Switch 2; sin ficha en los catálogos de Nintendo EU, NA (API) ni JP (API)
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "fortnite"
   has_physical_release: false
-  evidence: "unconfirmed"  # free-to-play; la única caja de Switch 2 es el "Darkfire & Ice Bundle (Code in Box)" (listado, Smyths Toys y GameStop), un código de contenido adicional que requiere descargar el juego gratis aparte: no es una edición del juego
+  evidence: "unconfirmed"  # free-to-play; la única caja de Switch 2 es el "Darkfire & Ice Bundle (Code in Box)" (listado, Smyths Toys y GameStop), un código de contenido adicional que requiere descargar el juego gratis aparte: no es una edición del juego; (leída) ficha US: "Fortnite | Version | Nintendo Switch 2 | Select an edition | Digital -" (selector de ediciones: no es cita de solo digital); (API) search.nintendo.jp: "フォートナイト", icode AAR7A, sform BEE_DL, pprice: null
   source_url: null
-  checked_at: "2026-09-26"
-- title_id: "fitness-boxing-3-your-personal-trainer-nintendo-switch-2-edition"
-  has_physical_release: false
-  evidence: "unconfirmed"  # sin ficha "Physical Release" en Nintendo Life; Amazon la lista como "Digital Code"
-  source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "forever-ago"
   has_physical_release: false
   evidence: "press_report"  # (leída) Nintendo Everything: "The game will be sold as a digital download."
@@ -857,14 +852,14 @@
 
 - title_id: "funguys-swarm"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Funguys Swarm", icode ACKSA, sdate "2026.8.26", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Funguys Swarm | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Funguys Swarm", icode ACKSA, sdate "2026.8.26", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/funguys-swarm-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "fur-squadron-phoenix"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo aparece como juego de Switch 1 en eShop; sin ficha de Switch 2 ni caja
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo UK: "FUR Squadron Phoenix | Nintendo Switch download software"; juego solo de Switch 1: (leída) ficha US "FUR Squadron Phoenix | Version | Nintendo Switch | Edition | Digital", "Supported – Game behavior is consistent with Nintendo Switch."; (API) search.nintendo.jp: "FUR Squadron Phoenix", icode BUBEA, hard 1_HAC, sform HAC_DL; sin ficha de Switch 2 en los catálogos EU, NA ni JP
+  source_url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/FUR-Squadron-Phoenix-3024806.html"
+  checked_at: "2026-11-27"
 # (API) search.nintendo.jp: "G-MODEアーカイブス+ 真・女神転生 東京鎮魂歌" solo en Switch 1 (hard: 1_HAC), pprice: null, sform: HAC_DL.
 - title_id: "g-mode-archives-shin-megami-tensei-tokyo-requiem"
   has_physical_release: false
@@ -885,26 +880,26 @@
   checked_at: "2026-09-19"
 - title_id: "goat-simulator-3"
   has_physical_release: false
-  evidence: "unconfirmed"  # la caja de Plaion es de Switch 1; la versión de Switch 2 solo en eShop
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Goat Simulator 3 | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Goat Simulator 3", icode AAU3A, sdate "2026.4.1", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/goat-simulator-3-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "grid-legends-deluxe-edition"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: la Deluxe Edition de Feral Interactive solo en eShop
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "GRID™ Legends: Deluxe Edition | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "GRID™ Legends: Deluxe Edition", icode AA69A, sdate "2026.1.29", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/grid-legends-deluxe-edition-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "granblue-fantasy-versus-rising-legendary-edition"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: Legendary Edition solo en eShop; la nota de reservas de GoNintendo no nombra caja y la ficha de Nintendo Life no tiene Physical Release
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Granblue Fantasy Versus: Rising Legendary Edition | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Granblue Fantasy Versus: Rising Legendary Edition", icode ABK5A, sdate "2026.9.17", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/granblue-fantasy-versus-rising-legendary-edition-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "game-builder-garage"
   # Solo existe el cartucho de Switch 1 (2021), jugable en Switch 2 por compatibilidad; no hay una
   # edición física propia de Switch 2 (regla del proyecto: cartucho de Switch 1 no cuenta).
   has_physical_release: false
-  evidence: "unconfirmed"
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) lista oficial de Nintendo de juegos de Switch 1 con actualización gratuita para Switch 2: "Game Builder Garage™ | Update available: June 5, 2025"; (API) search.nintendo.jp: solo "ナビつき！ つくってわかる はじめてゲームプログラミング", icode AWUXA, hard 1_HAC (sin entrada 05_BEE)
+  source_url: "https://www.nintendo.com/us/gaming-systems/switch-2/transfer-guide/games-with-free-updates/"
+  checked_at: "2026-11-27"
 
 - title_id: "handy-hockey"
   has_physical_release: false
@@ -914,51 +909,51 @@
 
 - title_id: "ground-zero-hero"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Ground Zero Hero", icode ACPZA, sdate "2026.8.20", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Ground Zero Hero | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Ground Zero Hero", icode ACPZA, sdate "2026.8.20", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/ground-zero-hero-switch-2/"
+  checked_at: "2026-11-27"
 
 - title_id: "heave-ho-2"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop; ningún listado físico
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Heave Ho 2 | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Heave Ho 2（ヒーブホー 2）", icode ABQFA, sdate "2026.7.17", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/heave-ho-2-switch-2/"
+  checked_at: "2026-11-27"
 
 - title_id: "isekai-rondo"
   has_physical_release: false
-  evidence: "unconfirmed"  # Nintendo Switch 2 Edition solo en eShop (Upgrade Pack)
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Isekai Rondo - Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "異世界輪舞 ～御社も異世界もブラックなのでここから先はホワイトライフを目指します！～ Nintendo Switch 2 Edition", icode BD8WA, sdate "2025.12.11", sform BEE_DL, pprice: null; sin entrada en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/isekai-rondo-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "jenny-leclue-detectivu"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico (Spoken Secrets Edition solo digital)
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Jenny LeClue - Detectivu | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Jenny LeClue - Detectivu (名探偵ジェニー・ルクルー)", icode ACUQA, sdate "2026.10.8", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/jenny-leclue-detectivu-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "junkster"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Junkster", icode ABYGA, sdate "2026.6.16", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Junkster | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Junkster", icode ABYGA, sdate "2026.6.16", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/junkster-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "ira"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Ira", icode ABF6A, sdate "2026.7.30", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Ira | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Ira", icode ABF6A, sdate "2026.7.30", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/ira-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "jotunnslayer-hordes-of-hel"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico
+  evidence: "unconfirmed"  # (leída) ficha US: "Jotunnslayer: Hordes of Hel | Version | Nintendo Switch 2 | Select an edition | Digital -" (selector de ediciones: no es cita de solo digital); (leída) Nintendo Life: "Release Date | Nintendo Switch 2 | 30th Jul 2026 — $19.99 | 30th Jul 2026 — £17.99", sin campo Physical Release; (API) search.nintendo.jp: "巨人殺し: 冥界の怒涛", icode ABLNA, sdate "2026.7.30", sform BEE_DL, pprice: null
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "kernel-hearts"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Kernel Hearts | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/kernel-hearts-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "kena-bridge-of-spirits"
   has_physical_release: false
-  evidence: "unconfirmed"  # solo eShop; (leída) RPG Site, entrevista con Ember Lab: la edición física en cartucho es solo una posibilidad ("a potential physical release")
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Kena: Bridge of Spirits | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Kena: Bridge of Spirits", icode ABTYA, sdate "2026.3.26", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/kena-bridge-of-spirits-switch-2/"
+  checked_at: "2026-11-27"
 
 # Tanda 4 (kingdom-hearts-birth-by-sleep-final-mix .. lego-batman-...-deluxe-edition), 2026-09-17.
 # Formato: ver data/physical_release.yaml. evidence: unconfirmed = buscado y no encontrado; press_report = cita.
@@ -1046,9 +1041,9 @@
 # (Nintendo Wire, Nintendo Life, Deku Deals, RPG Site) lo menciona. Solo Steam. Sin fuente de caja.
 - title_id: "magika-bounce"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo aparece en Steam; ningún resultado de la versión de Switch 2
+  evidence: "unconfirmed"  # búsqueda web (27-11-2026): ningún resultado de una versión de Switch; sin ficha en los catálogos de Nintendo EU, NA (API) ni JP (API)
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 
 # Mario Kart 8 Deluxe: es compatible con Switch 2 (Nintendo Switch 2 Compatibility: "Supported"), pero no se
 # ha encontrado ninguna "Nintendo Switch 2 Edition" en caja ni anuncio de una edición física propia de
@@ -1056,25 +1051,24 @@
 # edición física de Switch 2.
 - title_id: "mario-kart-8-deluxe"
   has_physical_release: false
-  evidence: "unconfirmed"  # juego de Switch 1 (compatible o con actualización gratuita): la única caja es la de Switch 1; (API) search.nintendo.jp no tiene ficha de Switch 2 (hard 05_BEE)
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) lista oficial de Nintendo de juegos de Switch 1 con actualización gratuita para Switch 2: "Mario Kart™ 8 Deluxe | Update available: September 1, 2026"; (API) search.nintendo.jp: solo "マリオカート8 デラックス", icode AABPA, hard 1_HAC (sin entrada 05_BEE)
+  source_url: "https://www.nintendo.com/us/gaming-systems/switch-2/transfer-guide/games-with-free-updates/"
+  checked_at: "2026-11-27"
 
-# Meccha Chameleon: ficha de Nintendo Life solo trae "Release Date" (eShop, $5.99/£4.59), sin campo
-# "Physical Release". Ninguna tienda ni lista de físicos lo menciona.
+# Meccha Chameleon: caja solo en Japón (LEMORION, SKU en skus.yaml); en NA, solo digital.
 - title_id: "meccha-chameleon"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico
-  source_url: null
-  checked_at: "2026-09-26"
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Meccha Chameleon | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/meccha-chameleon-switch-2/"
+  checked_at: "2026-11-27"
 
-# MechCrisis: solo aparece como edición digital en la ficha de Nintendo (compatible con Switch 2, 477 MB).
-# Sin ninguna mención de versión física en caja.
+# MechCrisis: juego solo de Switch 1, jugable en Switch 2 por compatibilidad.
 - title_id: "mechcrisis"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo aparece como juego de Switch 1 en eShop; sin ficha de Switch 2 ni caja
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "MechCrisis | Version | Nintendo Switch | Edition | Digital", "Supported – Game behavior is consistent with Nintendo Switch."; juego solo de Switch 1: (API) search.nintendo.jp: "MechCrisis", icode BQVYA, hard 1_HAC, sform HAC_DL; sin ficha de Switch 2 en los catálogos EU (API), NA (API) ni JP
+  source_url: "https://www.nintendo.com/us/store/products/mechcrisis-switch/"
+  checked_at: "2026-11-27"
 
 # Memory of Memorie: A Chill Story - Nintendo Switch 2 Edition: la ficha de Nintendo UK la cataloga con el
 # campo "Upgrade pack" (no "Physical Release"), el mismo patrón que Dinkum/Disney Dreamlight Valley: es una
@@ -1092,17 +1086,17 @@
 # (Gematsu, GoNintendo, Nintendo Everything, Capsule Computers) mencionan edición física.
 - title_id: "mind-diver"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Mind Diver / マインドダイバー", icode ACEYA, sdate "2026.8.27", pprice: null
+  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; ficha US sin texto y nota de lanzamiento de PLAYISM sin fragmentos (27-11-2026); (API) search.nintendo.jp: "Mind Diver / マインドダイバー", icode ACEYA, sdate "2026.8.27", sform BEE_DL, pprice: null
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 
 # Mixtape (Annapurna Interactive): la ficha de Nintendo Life no trae el campo "Physical Release" (solo
 # Release Date/Nintendo eShop), a diferencia de otros juegos con caja confirmada.
 - title_id: "mixtape"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Mixtape", icode ABQDA, sdate "2026.5.7", pprice: null
+  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; ficha US sin texto (0 fragmentos, 27-11-2026); (leída) Nintendo Life: "Release Date | Nintendo eShop | 7th May 2026 — $19.99", sin campo Physical Release; (API) search.nintendo.jp: "Mixtape", icode ABQDA, sdate "2026.5.7", sform BEE_DL, pprice: null
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 
 # Monster Hunter Stories 3: Twisted Reflection - Deluxe Edition (Capcom): solo digital; la edición Standard
 # (con caja) es un título distinto ("monster-hunter-stories-3-twisted-reflection").
@@ -1114,17 +1108,17 @@
 # Release Date), y ni Play-Asia, GameStop ni la prensa mencionan una edición en caja para Switch 2.
 - title_id: "moss-the-forgotten-relic"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: icode AB4DA, sdate "2026.7.16", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Moss: The Forgotten Relic | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Moss: 忘れられた秘宝 (Moss: The Forgotten Relic)", icode AB4DA, sdate "2026.7.16", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/moss-the-forgotten-relic-switch-2/"
+  checked_at: "2026-11-27"
 
 # Namco Legendary Mountains (BeXide): puzzle indie lanzado el 25-06-2026; ni la ficha de Nintendo Life
 # ("Release Date" sin "Physical Release") ni ninguna tienda ni la prensa mencionan edición en caja.
 - title_id: "namco-legendary-mountains"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "NAMCO LEGENDARY Mountains", icode ACHBA, sdate "2026.6.25", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "NAMCO LEGENDARY Mountains | Version | Nintendo Switch 2 | Edition | Digital"; búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "NAMCO LEGENDARY Mountains", icode ACHBA, sdate "2026.6.25", pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/namco-legendary-mountains-switch-2/"
+  checked_at: "2026-11-27"
 
 # NBA 2K26: Slam Edition (2K): la ficha oficial de Nintendo (US store) solo ofrece "Select an edition |
 # Digital -", sin opción física, a diferencia de NBA 2K26 estándar que sí tiene Game-Key Card.
@@ -1429,29 +1423,29 @@
 # Juegos de Switch 1 con actualización gratuita para Switch 2: el único cartucho es el de Switch 1.
 - title_id: "splatoon-3"
   has_physical_release: false
-  evidence: "unconfirmed"  # juego de Switch 1 (compatible o con actualización gratuita): la única caja es la de Switch 1; (API) search.nintendo.jp no tiene ficha de Switch 2 (hard 05_BEE)
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) lista oficial de Nintendo de juegos de Switch 1 con actualización gratuita para Switch 2: "Splatoon™ 3 | Update available: June 12, 2025"; juego de Switch 1 (compatible o con actualización gratuita): la única caja es la de Switch 1; (API) search.nintendo.jp no tiene ficha de Switch 2 (hard 05_BEE)
+  source_url: "https://www.nintendo.com/us/gaming-systems/switch-2/transfer-guide/games-with-free-updates/"
+  checked_at: "2026-11-27"
 - title_id: "super-mario-3d-world"
   has_physical_release: false
-  evidence: "unconfirmed"  # (listado) la caja es "Super Mario 3D World + Bowser's Fury" de Switch 1, con "a free update" para Switch 2
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) lista oficial de Nintendo de juegos de Switch 1 con actualización gratuita para Switch 2: "Super Mario™ 3D World + Bowser's Fury | Update available: June 5, 2025"; (listado) la caja es "Super Mario 3D World + Bowser's Fury" de Switch 1, con "a free update" para Switch 2
+  source_url: "https://www.nintendo.com/us/gaming-systems/switch-2/transfer-guide/games-with-free-updates/"
+  checked_at: "2026-11-27"
 - title_id: "super-mario-galaxy"
   has_physical_release: false
-  evidence: "unconfirmed"  # la caja es "Super Mario Galaxy + Super Mario Galaxy 2" de Switch 1 (02-10-2025), con mejora gratuita para Switch 2
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) lista oficial de Nintendo de juegos de Switch 1 con actualización gratuita para Switch 2: "Super Mario Galaxy™ + Super Mario Galaxy™ 2 | Update available: October 2, 2025"; la caja es "Super Mario Galaxy + Super Mario Galaxy 2" de Switch 1 (02-10-2025), con mejora gratuita para Switch 2
+  source_url: "https://www.nintendo.com/us/gaming-systems/switch-2/transfer-guide/games-with-free-updates/"
+  checked_at: "2026-11-27"
 - title_id: "super-mario-galaxy-2"
   has_physical_release: false
-  evidence: "unconfirmed"  # la caja es "Super Mario Galaxy + Super Mario Galaxy 2" de Switch 1 (02-10-2025), con mejora gratuita para Switch 2
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) lista oficial de Nintendo de juegos de Switch 1 con actualización gratuita para Switch 2: "Super Mario Galaxy™ + Super Mario Galaxy™ 2 | Update available: October 2, 2025"; la caja es "Super Mario Galaxy + Super Mario Galaxy 2" de Switch 1 (02-10-2025), con mejora gratuita para Switch 2
+  source_url: "https://www.nintendo.com/us/gaming-systems/switch-2/transfer-guide/games-with-free-updates/"
+  checked_at: "2026-11-27"
 - title_id: "super-mario-odyssey"
   has_physical_release: false
-  evidence: "unconfirmed"  # juego de Switch 1 (compatible o con actualización gratuita): la única caja es la de Switch 1; (API) search.nintendo.jp no tiene ficha de Switch 2 (hard 05_BEE)
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) lista oficial de Nintendo de juegos de Switch 1 con actualización gratuita para Switch 2: "Super Mario Odyssey™ | Update available: June 5, 2025"; juego de Switch 1 (compatible o con actualización gratuita): la única caja es la de Switch 1; (API) search.nintendo.jp no tiene ficha de Switch 2 (hard 05_BEE)
+  source_url: "https://www.nintendo.com/us/gaming-systems/switch-2/transfer-guide/games-with-free-updates/"
+  checked_at: "2026-11-27"
 
 # Juegos que solo existen en Switch 1 y sin caja (IGDB los lista en Switch 2 por compatibilidad).
 - title_id: "super-adventure-hand"
@@ -1471,9 +1465,9 @@
   checked_at: "2026-09-23"
 - title_id: "super-world-war"
   has_physical_release: false
-  evidence: "unconfirmed"  # solo en la eShop de Switch 1 (25-08-2025); sin versión de Switch 2 ni caja encontradas
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Super World War | Version | Nintendo Switch | Edition | Digital", "Supported – Game behavior is consistent with Nintendo Switch."; juego solo de Switch 1: (API) search.nintendo.jp: "Super World War", icode BNTAA, hard 1_HAC, sform HAC_DL; sin ficha de Switch 2 en los catálogos EU (API), NA (API) ni JP; solo en la eShop de Switch 1 (25-08-2025); sin versión de Switch 2 ni caja encontradas
+  source_url: "https://www.nintendo.com/us/store/products/super-world-war-switch/"
+  checked_at: "2026-11-27"
 
 # Ya lanzados en Japón y sin caja (API de Nintendo JP, pprice: null).
 - title_id: "sushi-bar-moebius"
@@ -1497,24 +1491,24 @@
 # Ya lanzados y sin caja encontrada (buscado en Nintendo Life, listas de key cards/cartuchos y búsqueda web).
 - title_id: "space-warlord-baby-trading-simulator"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico (la caja de Crescent Marketing es de Space Warlord Organ Trading Simulator, de Switch 1)
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Space Warlord Baby Trading Simulator | Version | Nintendo Switch 2 | Edition | Digital"; búsqueda web: solo eShop, ningún listado físico (la caja de Crescent Marketing es de Space Warlord Organ Trading Simulator, de Switch 1)
+  source_url: "https://www.nintendo.com/us/store/products/space-warlord-baby-trading-simulator-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "sprawl-zero"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "SPRAWL zero", icode ABZ2A, sdate "2026.9.17", pprice: null
+  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "SPRAWL zero", icode ABZ2A, sdate "2026.9.17", pprice: null; ficha US sin texto (0 fragmentos, también la de en-ca, 27-11-2026)
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "star-ocean-the-second-story-r"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "STAR OCEAN THE SECOND STORY R", icode AB5AA, sdate "2026.7.16", pprice: null; Nintendo Life: "It's available on the eShop"
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "STAR OCEAN THE SECOND STORY R | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "STAR OCEAN THE SECOND STORY R", icode AB5AA, sdate "2026.7.16", pprice: null; Nintendo Life: "It's available on the eShop"
+  source_url: "https://www.nintendo.com/us/store/products/star-ocean-the-second-story-r-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "starseeker-astroneer-expeditions"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "STARSEEKER: Astroneer Expeditions", icode AA8FA, sdate "2026.6.12", pprice: null
+  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "STARSEEKER: Astroneer Expeditions", icode AA8FA, sdate "2026.6.12", pprice: null; (leída) ficha US: "STARSEEKER: Astroneer Expeditions | Version | Nintendo Switch 2 | Select an edition | Digital -" (selector de ediciones: no es cita de solo digital)
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "suika-game-planet"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Suika Game Planet | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "スイカゲーム ぷらねっと", icode ABACA, sdate "2025.12.18", sform BEE_DL, pprice: null; sin fila en meisakugame; la ficha de Nintendo Life no trae "Physical Release"
@@ -1522,9 +1516,9 @@
   checked_at: "2026-10-16"
 - title_id: "teeto"
   has_physical_release: false
-  evidence: "unconfirmed"  # Super Rare Games lo publica en la eShop (15-07-2026); sin caja en su página de Switch 2 ni en la prensa
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Teeto | Version | Nintendo Switch 2 | Edition | Digital"; Super Rare Games lo publica en la eShop (15-07-2026); sin caja en su página de Switch 2 ni en la prensa
+  source_url: "https://www.nintendo.com/us/store/products/teeto-switch-2/"
+  checked_at: "2026-11-27"
 
 # Tanda del 23-09-2026 (2): Switch 2 Editions y ediciones digitales sin caja.
 - title_id: "the-exit-8"
@@ -1573,19 +1567,19 @@
 # Juegos de Switch 1 (compatibilidad o actualización gratuita), sin caja propia de Switch 2.
 - title_id: "the-legend-of-zelda-echoes-of-wisdom"
   has_physical_release: false
-  evidence: "unconfirmed"  # juego de Switch 1 (compatible o con actualización gratuita): la única caja es la de Switch 1; (API) search.nintendo.jp no tiene ficha de Switch 2 (hard 05_BEE)
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) lista oficial de Nintendo de juegos de Switch 1 con actualización gratuita para Switch 2: "The Legend of Zelda™: Echoes of Wisdom | Update available: June 5, 2025"; juego de Switch 1 (compatible o con actualización gratuita): la única caja es la de Switch 1; (API) search.nintendo.jp no tiene ficha de Switch 2 (hard 05_BEE)
+  source_url: "https://www.nintendo.com/us/gaming-systems/switch-2/transfer-guide/games-with-free-updates/"
+  checked_at: "2026-11-27"
 - title_id: "the-legend-of-zelda-link-s-awakening"
   has_physical_release: false
-  evidence: "unconfirmed"  # juego de Switch 1 (compatible o con actualización gratuita): la única caja es la de Switch 1; (API) search.nintendo.jp no tiene ficha de Switch 2 (hard 05_BEE)
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) lista oficial de Nintendo de juegos de Switch 1 con actualización gratuita para Switch 2: "The Legend of Zelda™: Link's Awakening | Update available: June 5, 2025"; juego de Switch 1 (compatible o con actualización gratuita): la única caja es la de Switch 1; (API) search.nintendo.jp no tiene ficha de Switch 2 (hard 05_BEE)
+  source_url: "https://www.nintendo.com/us/gaming-systems/switch-2/transfer-guide/games-with-free-updates/"
+  checked_at: "2026-11-27"
 - title_id: "tunic"
   has_physical_release: false
-  evidence: "unconfirmed"  # la caja (Fangamer) es de Switch 1; en Switch 2 solo por compatibilidad
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "TUNIC | Version | Nintendo Switch | Edition | Digital", "Supported – Game behavior is consistent with Nintendo Switch."; juego solo de Switch 1: (API) search.nintendo.jp: "TUNIC", icode A597A, hard 1_HAC, sform HAC_DL; sin ficha de Switch 2 en los catálogos EU (API), NA (API) ni JP; la caja (Fangamer) es de Switch 1; en Switch 2 solo por compatibilidad
+  source_url: "https://www.nintendo.com/us/store/products/tunic-switch/"
+  checked_at: "2026-11-27"
 - title_id: "the-jerrymaya-detective-agency"
   has_physical_release: false
   evidence: "official"  # (listado) Nintendo UK: "The JerryMaya Detective Agency | Nintendo Switch download software"
@@ -1595,44 +1589,44 @@
 # Ya lanzados y sin caja encontrada (Nintendo Life, listas de key cards/cartuchos, API JP y búsqueda web).
 - title_id: "tokyo-scramble"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "TOKYO SCRAMBLE", icode AA4BA, sdate "2026.2.12", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "TOKYO SCRAMBLE | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "TOKYO SCRAMBLE", icode AA4BA, sdate "2026.2.12", pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/tokyo-scramble-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "they-are-billions"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "They are Billions | Version | Nintendo Switch 2 | Edition | Digital"; búsqueda web: solo eShop, ningún listado físico
+  source_url: "https://www.nintendo.com/us/store/products/they-are-billions-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "total-chaos"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop; ningún listado físico
+  evidence: "unconfirmed"  # búsqueda web: solo eShop; ningún listado físico; ficha US sin texto (0 fragmentos, también la de en-ca, 27-11-2026); (API) search.nintendo.jp: "Total Chaos", icode ABCGA, sdate "2026.4.30", sform BEE_DL, pprice: null
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "the-necromancer-s-tale"
   has_physical_release: false
-  evidence: "unconfirmed"  # Silver Lining lo lanzó en la eShop (24-06-2026); sin anuncio de caja
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "The Necromancer's Tale | Version | Nintendo Switch 2 | Edition | Digital"; Silver Lining lo lanzó en la eShop (24-06-2026); sin anuncio de caja
+  source_url: "https://www.nintendo.com/us/store/products/the-necromancers-tale-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "the-mermaid-mask"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "The Mermaid Mask", icode AB76A, sdate "2026.7.16", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "The Mermaid Mask | Version | Nintendo Switch 2 | Edition | Digital"; búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "The Mermaid Mask", icode AB76A, sdate "2026.7.16", pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/the-mermaid-mask-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "to-a-t"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "to a T | Version | Nintendo Switch 2 | Edition | Digital"; búsqueda web: solo eShop, ningún listado físico
+  source_url: "https://www.nintendo.com/us/store/products/to-a-t-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "the-touryst-deluxe"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "THE TOURYST DELUXE", icode ABBHA, sdate "2025.9.25", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "The Touryst DELUXE | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "THE TOURYST DELUXE", icode ABBHA, sdate "2025.9.25", pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/the-touryst-deluxe-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "tomba-2-the-evil-swine-return-special-edition"
   has_physical_release: false
-  evidence: "unconfirmed"  # la caja de Limited Run Games es de Switch 1; (API) search.nintendo.jp: "オレっ!トンバ Special Edition", sdate "2026.1.8", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Tomba! 2: The Evil Swine Return Special Edition | Version | Nintendo Switch 2 | Edition | Digital"; la caja de Limited Run Games es de Switch 1; (API) search.nintendo.jp: "オレっ!トンバ Special Edition", sdate "2026.1.8", pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/tomba-2-the-evil-swine-return-special-edition-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "warframe"
   has_physical_release: false
   evidence: "press_report"  # (leída) Nintendo Life: "Physical Release | None (Digital Only) | Release Date | Nintendo eShop | 25th Mar 2026"
@@ -1660,64 +1654,64 @@
   checked_at: "2026-10-16"
 - title_id: "underward"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "UNDERWARD: LASTBOSS, Genius Gyaru Doctor", icode AA7LA, sdate "2025.12.18", sform BEE_DL, pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "UNDERWARD: LASTBOSS, Genius Gyaru Doctor | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "UNDERWARD: LASTBOSS, Genius Gyaru Doctor", icode AA7LA, sdate "2025.12.18", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/underward-lastboss-genius-gyaru-doctor-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "xenoblade-chronicles-2-torna-the-golden-country"
   has_physical_release: false
-  evidence: "unconfirmed"  # (leída) Nintendo Everything: "the standalone physical version of Xenoblade Chronicles 2: Torna – The Golden Country is getting the update": la caja es la de Switch 1 con mejora gratuita, que no se cataloga
+  evidence: "unconfirmed"  # (leída) Nintendo Everything: "the standalone physical version of Xenoblade Chronicles 2: Torna – The Golden Country is getting the update": la caja es la de Switch 1 con mejora gratuita, que no se cataloga; sin entrada 05_BEE propia en la API JP ni en la lista oficial de mejoras gratuitas (27-11-2026)
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "another-crab-s-treasure"
   has_physical_release: false
-  evidence: "unconfirmed"  # (leída) Nintendo Life: "Another Crab's Treasure Scores A Switch 2 Edition And Free Upgrade"; la caja de iam8bit es de Switch 1
+  evidence: "unconfirmed"  # (leída) Nintendo Life: "Another Crab's Treasure Scores A Switch 2 Edition And Free Upgrade"; la caja de iam8bit es de Switch 1; ficha US de la NS2 Edition sin texto (0 fragmentos, 27-11-2026); (API) search.nintendo.jp: "Another Crab's Treasure - Nintendo Switch 2 Edition", icode A75GA, sdate "2026.8.21", sform BEE_DL, pprice: null
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "unrailed-2-back-on-track"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "Unrailed 2:バック・オン・トラック – Nintendo Switch 2 Edition", sdate "2026.6.11", sform BEE_DL, pprice: null; la caja japonesa es de Switch 1
+  evidence: "unconfirmed"  # (API) search.nintendo.jp: "Unrailed 2:バック・オン・トラック – Nintendo Switch 2 Edition", sdate "2026.6.11", sform BEE_DL, pprice: null; la caja japonesa es de Switch 1; ficha US de la NS2 Edition sin texto (0 fragmentos, también la de en-ca, 27-11-2026)
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "yobarai-detective-miasma-breaker"
   has_physical_release: false
-  evidence: "unconfirmed"  # la caja multi-idioma de Play-Asia es de Switch 1 ("Switch Physical with Multi-language Subtitles Launches on February 5")
+  evidence: "unconfirmed"  # la caja multi-idioma de Play-Asia es de Switch 1 ("Switch Physical with Multi-language Subtitles Launches on February 5"); sin ficha de Switch 2 en los catálogos NA (API) ni JP (API) (27-11-2026)
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "wobbly-life"
   has_physical_release: false
-  evidence: "unconfirmed"  # (leída) Nintendo Life: "Upgrade Path | Via Wobbly Life (Switch eShop) | $4.99"; sin caja de Switch 2 en la búsqueda
+  evidence: "unconfirmed"  # (leída) Nintendo Life: "Upgrade Path | Via Wobbly Life (Switch eShop) | $4.99"; sin caja de Switch 2 en la búsqueda; ficha US de la NS2 Edition sin texto (0 fragmentos, 27-11-2026); (API) search.nintendo.jp: "ウォブリーライフ Nintendo Switch 2 Edition", icode BJA7B, maker "テヨンジャパン", sdate "2026.11.19", sform BEE_DL, pprice: null (recién salido: no descarta caja)
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "vampire-crawlers-the-turbo-wildcard-from-vampire-survivors"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: icode AB3VA, sdate "2026.4.22", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors | Version | Nintendo Switch 2 | Edition | Digital"; búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: icode AB3VA, sdate "2026.4.22", pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/vampire-crawlers-the-turbo-wildcard-from-vampire-survivors-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "valheim"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop; ningún listado físico
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Valheim | Version | Nintendo Switch 2 | Edition | Digital"; búsqueda web: solo eShop; ningún listado físico
+  source_url: "https://www.nintendo.com/us/store/products/valheim-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "valkyrie-saga"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "ヴァルキリー・サーガ（VALKYRIE SAGA）", icode AA2ZA, sdate "2026.7.30", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Valkyrie Saga | Version | Nintendo Switch 2 | Edition | Digital"; búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "ヴァルキリー・サーガ（VALKYRIE SAGA）", icode AA2ZA, sdate "2026.7.30", pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/valkyrie-saga-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "under-par-golf-architect"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico (Deluxe Edition solo digital); (API) search.nintendo.jp: icode AA7ZA, pprice: null
+  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico (Deluxe Edition solo digital); (API) search.nintendo.jp: icode AA7ZA, pprice: null; (leída) ficha US: "Under Par Golf Architect | Version | Nintendo Switch 2 | Select an edition | Digital -" (selector de ediciones: no es cita de solo digital)
   source_url: null
-  checked_at: "2026-09-26"
+  checked_at: "2026-11-27"
 - title_id: "ultimate-sheep-raccoon"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Ultimate Sheep Raccoon", icode ABFRA, sdate "2025.12.10", pprice: null
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Ultimate Sheep Raccoon | Version | Nintendo Switch 2 | Edition | Digital"; búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Ultimate Sheep Raccoon", icode ABFRA, sdate "2025.12.10", pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/ultimate-sheep-raccoon-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "well-dweller"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Well Dweller | Version | Nintendo Switch | Edition | Digital", "Supported – Game behavior is consistent with Nintendo Switch."; juego solo de Switch 1: (API) search.nintendo.jp: "井戸の鳥 (Well Dweller)", icode BQQFA, hard 1_HAC, sform HAC_DL; sin ficha de Switch 2 en los catálogos EU (API), NA (API) ni JP; búsqueda web: solo eShop, ningún listado físico
+  source_url: "https://www.nintendo.com/us/store/products/well-dweller-switch/"
+  checked_at: "2026-11-27"
 # Barbie: Horse Ride & Rescue (PikPok, 2027): anunciado solo en la eShop de Switch 2.
 - title_id: "barbie-horse-ride-rescue"
   has_physical_release: false
@@ -1768,9 +1762,9 @@
   checked_at: "2026-10-09"
 - title_id: "echo-weaver"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop y webs de claves, ningún listado físico
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Echo Weaver | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Echo Weaver", icode ACGJA, sdate "2026.10.15", sform BEE_DL, pprice: null; búsqueda web: solo eShop y webs de claves, ningún listado físico
+  source_url: "https://www.nintendo.com/us/store/products/echo-weaver-switch-2/"
+  checked_at: "2026-11-27"
 - title_id: "moros-protocol"
   has_physical_release: false
   evidence: "unconfirmed"  # búsqueda web: solo la ficha de eShop; ningún anuncio de caja de Super Rare Games para Switch 2
@@ -3098,4 +3092,38 @@
   region: "NA"
   evidence: "official"  # (leída) ficha oficial de Nintendo US: "STEP THEATER | Version | Nintendo Switch 2 | Edition | Digital"
   source_url: "https://www.nintendo.com/us/store/products/step-theater-switch-2/"
+  checked_at: "2026-11-27"
+# Respuestas por región del 27-11-2026 (caja en otras regiones, SKUs en skus.yaml).
+# (API) search.nintendo.jp: "Blue Prince", icode ABHKA, sdate "2026.3.4", sform BEE_DL, pprice: null; sin entrada BEE_CARD ni fila en meisakugame.
+- title_id: "blue-prince"
+  has_physical_release: false
+  region: "JP"
+  evidence: "official"
+  source_url: "https://store-jp.nintendo.com/item/software/D70010000109040"
+  checked_at: "2026-11-27"
+# (API) search.nintendo.jp: "Call of the Elder Gods", icode AA2LA, sdate "2026.5.13", sform BEE_DL, pprice: null; sin entrada BEE_CARD ni fila en meisakugame.
+- title_id: "call-of-the-elder-gods"
+  has_physical_release: false
+  region: "JP"
+  evidence: "official"
+  source_url: "https://store-jp.nintendo.com/item/software/D70010000099886"
+  checked_at: "2026-11-27"
+# (API) search.nintendo.jp: "CRISIS CORE –FINAL FANTASY VII– REUNION", icode ABFFA, sdate "2026.9.10", sform BEE_DL, pprice: null; sin entrada BEE_CARD ni fila en meisakugame.
+- title_id: "crisis-core-final-fantasy-vii-reunion"
+  has_physical_release: false
+  region: "JP"
+  evidence: "official"
+  source_url: "https://store-jp.nintendo.com/item/software/D70010000106972"
+  checked_at: "2026-11-27"
+- title_id: "crisis-core-final-fantasy-vii-reunion"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "CRISIS CORE –FINAL FANTASY VII– REUNION | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/crisis-core-final-fantasy-vii-reunion-switch-2/"
+  checked_at: "2026-11-27"
+- title_id: "crymelight"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "CRYMELIGHT | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/crymelight-switch-2/"
   checked_at: "2026-11-27"

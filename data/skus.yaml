@@ -2729,11 +2729,15 @@
   release_date: "2026-09-10"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 15.9
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) nintendolife.com, guía de game-key cards: "Call of the Elder Gods (Switch 2) | 12th May 2026 / Kwalee / Out Of The Blue"; también en la lista de Nintendo Everything
   source_url: "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release"
+  updates:
+    - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Call-of-the-Elder-Gods-3067826.html"  # (API) Nintendo Europa: datasize_readable_txt "15.9 GB"
+      checked_at: "2026-11-27"
+      fields: ["size"]
   verified_at: "2026-09-24"
 - sku_id: "na-chromagun-2-dye-hard-standard"
   title_id: "chromagun-2-dye-hard"
@@ -2772,7 +2776,7 @@
   region: "JP"
   edition: "standard"
   edition_name: null
-  distributor: null
+  distributor: "Inti Creates"  # (leída) meisakugame, cabecera "【インティ・クリエイツ】"
   release_date: "2026-01-29"
   format: "full_cart"
   cart_size_gb: null
@@ -3558,11 +3562,15 @@
   release_date: "2026-09-25"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 83.2
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) Nintendo Life: "Physical Release | Game-Key Card | Release Date | Nintendo Switch 2 | 25th Sep 2026 — $69.99"
   source_url: "https://www.nintendolife.com/games/nintendo-switch-2/ea-sports-fc-27"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/ea-sports-fc-27-switch-2/"  # (leída) ficha oficial de Nintendo: "Game file size | 83.2 GB"
+      checked_at: "2026-11-27"
+      fields: ["size"]
   verified_at: "2026-09-17"
 
 # Earth Defense Force 5: game-key card, confirmado por la web oficial para todas las regiones.
@@ -4028,11 +4036,15 @@
   release_date: "2027-01-28"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 27
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) RPG Site: "The JP and EU physical releases on Switch 2 will be Game-Key Cards."
   source_url: "https://www.rpgsite.net/news/21288-fate-extra-record-release-date-switch-2-physical-edition-ps5-physical"
+  updates:
+    - url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"  # (leída) meisakugame, 【アニプレックス】: "Fate/EXTRA Record | Key | 27GB" (columna 容量)
+      checked_at: "2026-11-27"
+      fields: ["size"]
   verified_at: "2026-09-17"
 
 # Final Fantasy VII Rebirth: game-key card en EU y NA.
@@ -4264,11 +4276,15 @@
   release_date: "2025-10-23"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 6
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) Gematsu: "In Japan, the standard edition will be available both physically and digitally for PlayStation 5 and Switch 2. The Switch 2 version will ship on a game-key card."
   source_url: "https://www.gematsu.com/2025/07/d3-publisher-and-yukes-announce-action-shooter-full-metal-schoolgirl-for-ps5-switch-2-and-pc"
+  updates:
+    - url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"  # (leída) meisakugame, 【D3 PUBLISHER】: "ゼンシンマシンガール | Key | 6GB" (columna 容量); (API) search.nintendo.jp: "ゼンシンマシンガール", icode AAWKA, BEE_DOWNLOADABLE, pprice 6980
+      checked_at: "2026-11-27"
+      fields: ["size"]
   verified_at: "2026-09-17"
 - sku_id: "asia-full-metal-schoolgirl-standard"
   title_id: "full-metal-schoolgirl"
@@ -17721,4 +17737,63 @@
     - url: "https://www.famitsu.com/article/202611/93880"  # (leída) Famitsu, 13-11-2026: "『ガールズ＆パンツァー オールスター・タンク・カーニバル』Nintendo Switch2 版、PlayStation5版、Steam版2027年3月25日同時発売決定！"
       checked_at: "2026-11-27"
       fields: ["release_date"]
+  verified_at: "2026-11-27"
+# Fitness Boxing 3: Your Personal Trainer - Nintendo Switch 2 Edition: cartucho con los datos de Switch 1 y
+# Switch 2 en Japón (Imagineer, meisakugame "12兼"). EU, NA, KR y ASIA sin respuesta.
+- sku_id: "jp-fitness-boxing-3-your-personal-trainer-nintendo-switch-2-edition-standard"
+  title_id: "fitness-boxing-3-your-personal-trainer-nintendo-switch-2-edition"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "Imagineer"  # (leída) meisakugame, cabecera "【イマジニア】"
+  release_date: "2026-07-16"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) meisakugame: "Fit Boxing 3 -Your パーソナルトレーナー | SW2 Edition | 12兼 | -" (tarjeta con los datos de Switch 1 y Switch 2)
+  source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000115147"  # (API) search.nintendo.jp: "Fit Boxing 3 -Your パーソナルトレーナー Nintendo Switch 2 Edition", icode BDWKA, sform BEE_DOWNLOADABLE, maker "イマジニア", sdate "2026.7.16", pprice 7678
+      checked_at: "2026-11-27"
+      fields: ["release_date"]
+  verified_at: "2026-11-27"
+# Meccha Chameleon: cartucho completo en Japón (LEMORION, meisakugame "2専"), caja anunciada el 22-10-2026
+# para el 17-12-2026; la versión descargable salió el 10-09-2026. NA solo digital (physical_release.yaml).
+- sku_id: "jp-meccha-chameleon-standard"
+  title_id: "meccha-chameleon"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "LEMORION"  # (leída) meisakugame, cabecera "【Lemorion】"
+  release_date: "2026-12-17"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) meisakugame: "めっちゃカメレオン | 2専 | -"
+  source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
+  updates:
+    - url: "https://news.denfaminicogamer.jp/news/2610223f"  # (leída) Denfaminicogamer, 22-10-2026: "LEMORION氏は10月22日、かくれんぼゲーム『 めっちゃカメレオン 』のNintendo Switch 2向けパッケージ版を、12月17日に発売すると自身のXで発表した。"
+      checked_at: "2026-11-27"
+      fields: ["release_date"]
+  verified_at: "2026-11-27"
+# Starsand Island en ASIA: toyorgame vende la caja asiática sin decir el formato (leída,
+# https://toyorgame.com.sg/products/ns2-starsand-island: variante "(Asia) Standard Edition"; toyorgame solo marca la key card).
+- sku_id: "asia-starsand-island-standard"
+  title_id: "starsand-island"
+  region: "ASIA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"
+  source_url: null
   verified_at: "2026-11-27"
