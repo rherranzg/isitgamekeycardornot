@@ -1168,13 +1168,6 @@
   source_url: "https://www.nintendo.com/us/store/products/old-coin-pusher-gaiden-switch-2/"
   checked_at: "2026-09-18"
 
-# Once Upon a Katamari: no es una edición física propia de Switch 2, es una actualización gratuita para
-# quien ya tiene el cartucho de Switch 1 (mejoras de framerate y controles de ratón), más un DLC de pago.
-- title_id: "once-upon-a-katamari"
-  has_physical_release: false
-  evidence: "press_report"  # (leída) nintendoeverything.com: "Those who own the original Nintendo Switch version will be able to download a free update to access the improved frame rate and mouse controls."
-  source_url: "https://nintendoeverything.com/once-upon-a-katamari-coming-to-nintendo-switch-2-rolling-live-highlights-dlc-revealed/"
-  checked_at: "2026-09-18"
 
 # One Military Camp: la ficha oficial de Nintendo (US store) solo ofrece "Edition | Digital", sin opción
 # física.
@@ -2422,7 +2415,7 @@
   has_physical_release: false
   evidence: "press_report"  # (leída) Gematsu: "SOMBRAS: negative frames ... will launch for PlayStation 5 , Xbox Series , Switch 2 , and PC via Steam on December 3, Entalto Publishing and developer Maboroshi Artworks announced. A physical edition will be available for PlayStation 5."
   source_url: "https://www.gematsu.com/2026/07/sombras-negative-frames-launches-december-3"
-  checked_at: "2026-10-13"
+  checked_at: "2026-11-27"
 # Completado del 13-10-2026 (los 30 pending con la revisión más antigua).
 # (leída) Gematsu: "ANOMALITH is due out digitally for PlayStation 5, Switch 2, and PC via Steam on October 29 worldwide, as well as physically for PlayStation 5 and Switch 2 (game-key card) in Japan." y "NIS America will release a physical edition of [...] ANOMALITH for PlayStation 5 in the west on November 12"
 - title_id: "anomalith"
@@ -3076,3 +3069,33 @@
   evidence: "official"
   source_url: "https://www.nintendo.com/us/store/products/coral-island-switch-2/"
   checked_at: "2026-11-23"
+# Novedades del 27-11-2026: Arcade Archives 2 y Console Archives de Hamster, solo en descarga.
+- title_id: "arcade-archives-2-dirt-dash"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Arcade Archives 2 DIRT DASH | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 ダートダッシュ", sdate "2026.11.26", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-dirt-dash-switch-2/"
+  checked_at: "2026-11-27"
+- title_id: "arcade-archives-2-rainbow-islands"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Arcade Archives 2 RAINBOW ISLANDS | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 レインボーアイランド", sdate "2026.11.26", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-rainbow-islands-switch-2/"
+  checked_at: "2026-11-27"
+- title_id: "console-archives-elevator-action"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Console Archives ELEVATOR ACTION | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "コンソールアーカイブス エレベーターアクション", sdate "2026.11.5", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/console-archives-elevator-action-switch-2/"
+  checked_at: "2026-11-27"
+# Picross S Climax (Jupiter): la caja es japonesa; en NA, solo descarga.
+- title_id: "picross-s-climax"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "PICROSS S CLIMAX | Releases 12/10/26 | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/picross-s-climax-switch-2/"
+  checked_at: "2026-11-27"
+# Step Theater (NB Games): en NA, solo descarga.
+- title_id: "step-theater"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "STEP THEATER | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/step-theater-switch-2/"
+  checked_at: "2026-11-27"

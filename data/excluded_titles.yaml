@@ -86,6 +86,22 @@
   reason: >-
     Solo en caja dentro de Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack
     (toy-story-retro-roundup-toy-story-3-complete-edition-double-pack)
+- igdb_id: 143621
+  name: "Shin-chan: Me and the Professor on Summer Vacation - The Endless Seven-Day Journey"
+  reason: >-
+    Solo en caja dentro de Shin-chan: Me and the Professor on Summer Vacation - The Endless Seven-Day Journey and
+    Shin-chan: Shiro and the Coal Town Double Pack
+    (shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack);
+    suelto, solo en descarga (https://www.gematsu.com/2026/10/shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-coming-to-switch-2-on-march-4-2027:
+    "For users who prefer digital media, each game will be available separately for 6,980 yen")
+- igdb_id: 266712
+  name: "Shin-chan: Shiro and the Coal Town"
+  reason: >-
+    Solo en caja dentro de Shin-chan: Me and the Professor on Summer Vacation - The Endless Seven-Day Journey and
+    Shin-chan: Shiro and the Coal Town Double Pack
+    (shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack);
+    suelto, solo en descarga (https://www.gematsu.com/2026/10/shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-coming-to-switch-2-on-march-4-2027:
+    "For users who prefer digital media, each game will be available separately for 6,980 yen")
 
 # Ediciones de IGDB (Deluxe, Gold, Collector's...) que no son un juego aparte (2026-09-24): su caja, si la
 # tiene, es un SKU del juego base con su edition. Y al revés: juegos que en Switch 2 solo se venden como una
@@ -454,3 +470,6 @@
 - igdb_id: 211316
   name: "Let's Sing ABBA"
   reason: "Ficha del Let's Sing ABBA de 2021; la versión de Switch 2 es Let's Sing Presents: Abba (412641, let-s-sing-presents-abba), que ya tiene sus SKUs. IGDB le añadió la plataforma de Switch 2 en el catálogo del 12-11-2026 con la misma fecha (03-11-2026)"
+- igdb_id: 411355
+  name: "Final Fantasy XIV: Evercold - Collector's Edition"
+  reason: "Collector's Edition de Evercold, expansión (DLC) de Final Fantasy XIV Online (final-fantasy-xiv-online): IGDB la enlaza con version_parent 399337, la expansión, que no está en el catálogo. No es un juego ni una edición del juego base"

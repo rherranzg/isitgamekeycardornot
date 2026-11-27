@@ -3218,7 +3218,7 @@
   edition: "standard"
   edition_name: null
   distributor: "Square Enix"
-  release_date: "2026-12-01"
+  release_date: "2026-12-03"  # (leída) Nintendo Life: "Release Date | Nintendo Switch 2 | 3rd Dec 2026 — $59.99 | 3rd Dec 2026 — £49.99"
   format: "game_key_card"
   cart_size_gb: null
   download_size_gb: 9.6
@@ -3230,7 +3230,7 @@
     - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/DRAGON-QUEST-MONSTERS-The-Withered-World-3187785.html"  # (API) Solr EU: "DRAGON QUEST MONSTERS: The Withered World", datasize_readable_txt ["9.6 GB"] (el 16-10-2026 daba "90.0 MB", el del aviso de reserva)
       checked_at: "2026-11-16"
       fields: ["size"]
-  verified_at: "2026-11-23"
+  verified_at: "2026-11-27"
 - sku_id: "na-dragon-quest-monsters-the-withered-world-standard"
   title_id: "dragon-quest-monsters-the-withered-world"
   region: "NA"
@@ -8786,19 +8786,19 @@
   release_date: "2026-12-03"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: 10.1
+  download_size_gb: 19.8
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) nintendolife.com, guía de game-key cards: "Remothered: Red Nun's Legacy (Switch 2) | 27th Oct 2026 / Maximum Entertainment / Stormind Games"
   source_url: "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release"
   updates:
-    - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Remothered-Red-Nun-s-Legacy-3202733.html"  # (API) Nintendo EU Solr: "Remothered: Red Nun's Legacy", datasize_readable_txt "10.1 GB"
-      checked_at: "2026-11-12"
+    - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Remothered-Red-Nun-s-Legacy-3202733.html"  # (API) Nintendo EU Solr: "Remothered: Red Nun's Legacy", datasize_readable_txt "19.8 GB" (el 12-11-2026 daba "10.1 GB")
+      checked_at: "2026-11-27"
       fields: ["size"]
     - url: "https://nintendoeverything.com/remothered-red-nuns-legacy-gets-nintendo-switch-2-release-date-new-trailer/"  # (leída) Nintendo Everything, actualización del 20-10-2026: "The game has been delayed on Nintendo Switch 2 to December 3. By doing so, the team is “aligning the digital and physical releases and giving us more time for final polish.”"
       checked_at: "2026-11-12"
       fields: ["release_date"]
-  verified_at: "2026-11-12"
+  verified_at: "2026-11-27"
 - sku_id: "eu-remothered-red-nun-s-legacy-deluxe"
   title_id: "remothered-red-nun-s-legacy"
   region: "EU"
@@ -8808,16 +8808,16 @@
   release_date: "2026-12-03"  # (leída) MediaMarkt ES: "Media:es:1627906" ... "releaseDate":"2026-12-03"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: 10.1
+  download_size_gb: 19.8
   includes_download_code: null
   ean: "3700664534305"  # (leída) MediaMarkt ES: "sku":"1627906","gtin13":"3700664534305"
   evidence: "retailer_listing"  # (leída) MediaMarkt ES: "Nintendo Switch 2 Remothered, Red Nun's Legacy Ed. Deluxe (Game Key Card)"
   source_url: "https://www.mediamarkt.es/es/product/_nintendo-switch-2-remothered-red-nuns-legacy-ed-deluxe-game-key-card-1627906.html"
   updates:
-    - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Remothered-Red-Nun-s-Legacy-3202733.html"  # (API) Nintendo EU Solr: "Remothered: Red Nun's Legacy", datasize_readable_txt "10.1 GB"
-      checked_at: "2026-11-12"
+    - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Remothered-Red-Nun-s-Legacy-3202733.html"  # (API) Nintendo EU Solr: "Remothered: Red Nun's Legacy", datasize_readable_txt "19.8 GB" (el 12-11-2026 daba "10.1 GB")
+      checked_at: "2026-11-27"
       fields: ["size"]
-  verified_at: "2026-11-12"
+  verified_at: "2026-11-27"
 - sku_id: "na-remothered-red-nun-s-legacy-deluxe"
   title_id: "remothered-red-nun-s-legacy"
   region: "NA"
@@ -8836,7 +8836,7 @@
     - url: "https://bloody-disgusting.com/?p=3968666"  # (leída) Bloody Disgusting: "Maximum Entertainment and Stormind have announced that the previously-announced physical editions of Remothered: Red Nun’s Legacy will arrive ... For North American fans, the game will be making its way to retailers “soon”"; "the Physical Deluxe Edition includes the same digital artbook and soundtrack, alongside the full game"
       checked_at: "2026-11-12"
       fields: ["distributor", "edition"]
-  verified_at: "2026-11-12"
+  verified_at: "2026-11-27"
 
 # Resident Evil Requiem: game-key card en EU y NA (ficha de Nintendo Life); la Lenticular Edition en ASIA por el título de Play-Asia.
 - sku_id: "eu-resident-evil-requiem-standard"
@@ -16461,7 +16461,7 @@
       fields: ["release_date"]
   verified_at: "2026-10-13"
 
-# Wo Long 2: Wings of Ember (Koei Tecmo): game-key card en JP; caja confirmada sin formato en EU y NA. (leída) Nintendo
+# Wo Long 2: Wings of Ember (Koei Tecmo): game-key card en JP y NA (lista de Nintendo Everything); caja EU sin formato. (leída) Nintendo
 # Insider: "Wo Long 2: Wings of Ember will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2
 # worldwide in early 2027." (https://www.nintendo-insider.com/wo-long-2-wings-of-ember-coming-to-nintendo-switch-2/).
 - sku_id: "eu-wo-long-2-wings-of-ember-standard"
@@ -16490,18 +16490,18 @@
   edition_name: null
   distributor: null
   release_date: "2027-03-04"
-  format: "unknown"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
+  evidence: "press_report"  # (leída) Nintendo Everything, lista de game-key cards (24-11-2026): "... Wo Long: Fallen Dynasty | Wo Long 2 | Yakuza 0 Director’s Cut ..."
+  source_url: "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/"
   updates:
     - url: "https://nintendoeverything.com/nintendo-pre-order-updates-november-15-2026/"  # (listado) reservas de EE. UU. de la semana del 15-11-2026, Switch 2: "Wo Long 2: Wings of Ember – March 4 – Amazon"
       checked_at: "2026-11-16"
       fields: ["release_date"]
-  verified_at: "2026-10-13"
+  verified_at: "2026-11-27"
 - sku_id: "jp-wo-long-2-wings-of-ember-standard"
   title_id: "wo-long-2-wings-of-ember"
   region: "JP"
@@ -17535,3 +17535,190 @@
       checked_at: "2026-11-23"
       fields: ["edition", "distributor", "release_date"]
   verified_at: "2026-11-23"
+
+# Novedades del 27-11-2026: cajas japonesas de la lista de Perfectly Nintendo (27-11-2026) y meisakugame.
+# Once Upon a Katamari (Bandai Namco): game-key card en JP; el juego de Switch 1 sigue con actualización gratuita.
+- sku_id: "jp-once-upon-a-katamari-standard"
+  title_id: "once-upon-a-katamari"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "Bandai Namco"  # (leída) Perfectly Nintendo: "Once Upon A KATAMARI [Game Key Card] (Bandai-Namco): 5,940 Yen"
+  release_date: "2026-10-08"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Perfectly Nintendo, lista de cajas japonesas con inglés: "Once Upon A KATAMARI [Game Key Card] (Bandai-Namco): 5,940 Yen [ web eShop ] [EN, FR, IT, DE, ES, KO, ZH]"; meisakugame: "【バンダイナムコエンターテインメント】 ... ワンス・アポン・ア・塊魂 | ローリングライブハイライツエディション | Key | 5GB"
+  source_url: "https://www.perfectly-nintendo.com/nintendo-switch-2-list-of-games-with-english-option-in-japan-retail/"
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000121545"  # (API) search.nintendo.jp: "ワンス・アポン・ア・塊魂", icode AB57A, sform BEE_DOWNLOADABLE, sdate "2026.10.8", pprice 5940
+      checked_at: "2026-11-27"
+      fields: ["release_date"]
+  verified_at: "2026-11-27"
+# Monopoly: Star Wars Heroes vs. Villains (Ubisoft): game-key card en JP.
+- sku_id: "jp-monopoly-star-wars-heroes-vs-villains-standard"
+  title_id: "monopoly-star-wars-heroes-vs-villains"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "Ubisoft"  # (leída) Perfectly Nintendo: "Monopoly: Star Wars Heroes vs. Villains [Game Key Card] (Ubisoft): 4,180 Yen"
+  release_date: "2026-06-30"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Perfectly Nintendo, lista de cajas japonesas con inglés: "Monopoly: Star Wars Heroes vs. Villains [Game Key Card] (Ubisoft): 4,180 Yen"; meisakugame: "【Ubisoft】 ... MONOPOLY：スター・ウォーズ ヒーロー vs ヴィラン | Key | 4GB"
+  source_url: "https://www.perfectly-nintendo.com/nintendo-switch-2-list-of-games-with-english-option-in-japan-retail/"
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000107626"  # (API) search.nintendo.jp: "モノポリー：スター・ウォーズ ヒーロー vs. ヴィラン", icode ABGTA, sform BEE_DOWNLOADABLE, sdate "2026.6.30", pprice 4180
+      checked_at: "2026-11-27"
+      fields: ["release_date"]
+  verified_at: "2026-11-27"
+# Gear.Club Unlimited 3 (3goo en Japón): game-key card en JP.
+- sku_id: "jp-gear-club-unlimited-3-standard"
+  title_id: "gear-club-unlimited-3"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "3goo"  # (leída) Perfectly Nintendo: "Gear.Club Unlimited 3 [Game Key Card] (3goo): 6,800 Yen"
+  release_date: "2026-02-19"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Perfectly Nintendo, lista de cajas japonesas con inglés: "Gear.Club Unlimited 3 [Game Key Card] (3goo): 6,800 Yen [ web eShop ] [EN, KO, ZH]"
+  source_url: "https://www.perfectly-nintendo.com/nintendo-switch-2-list-of-games-with-english-option-in-japan-retail/"
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000106289"  # (API) search.nintendo.jp: "ギア・クラブ アンリミテッド 3", icode AA3PB, sform BEE_DOWNLOADABLE, sdate "2026.2.19", pprice 6800
+      checked_at: "2026-11-27"
+      fields: ["release_date"]
+  verified_at: "2026-11-27"
+
+# Stardust: Wish of Witch (Silver Lining Interactive): cartucho completo; la caja sale en el T1 de 2027, después de la
+# descarga (14-12-2026). (leída) Gematsu: "will launch for PlayStation 5 and Switch 2 digitally on December 14 ... A
+# physical edition including the official soundtrack will follow in Q1 2027."
+- sku_id: "eu-stardust-wish-of-witch-standard"
+  title_id: "stardust-wish-of-witch"
+  region: "EU"
+  edition: "standard"
+  edition_name: null
+  distributor: "Silver Lining Interactive"  # (leída) Nintendo Everything: "Today, Silver Lining Interactive and Kniv Studio revealed that the title will be ready to go on Q1 2027."
+  release_date: null  # (leída) Nintendo Everything: "Shipping will begin in Q1 2027."
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Nintendo Everything, 24-11-2026: "A physical release of Stardust has also been confirmed for Nintendo Switch 2, which will be a full cartridge version. Copies come with the game’s soundtrack."
+  source_url: "https://nintendoeverything.com/stardust-shares-nintendo-switch-2-release-date-new-trailer-physical-version-confirmed/"
+  verified_at: "2026-11-27"
+
+# Shin chan Double Pack (Neos): los dos juegos en una sola tarjeta, en todo el mundo; Clear River Games la distribuye en
+# América y Europa. (leída) Gematsu: "A physical “Double Pack” will also be available worldwide, which includes both games
+# on a single game card. | In Japan, South Korea, Hong Kong, Taiwan, and Southeast Asia, pre-orders for the physical
+# edition are available now at retailers for 9,900 yen"
+- sku_id: "eu-shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack-standard"
+  title_id: "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack"
+  region: "EU"
+  edition: "standard"
+  edition_name: null
+  distributor: "Clear River Games"  # (leída) Gematsu: "In the Americas and Europe, the physical edition will be distributed by Clear River Games"
+  release_date: null
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Gematsu: "A physical “Double Pack” will also be available worldwide, which includes both games on a single game card."
+  source_url: "https://www.gematsu.com/2026/10/shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-coming-to-switch-2-on-march-4-2027"
+  verified_at: "2026-11-27"
+- sku_id: "na-shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack-standard"
+  title_id: "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Clear River Games"  # (leída) Gematsu: "In the Americas and Europe, the physical edition will be distributed by Clear River Games"
+  release_date: "2027-03-04"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Gematsu: "A physical “Double Pack” will also be available worldwide, which includes both games on a single game card."
+  source_url: "https://www.gematsu.com/2026/10/shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-coming-to-switch-2-on-march-4-2027"
+  updates:
+    - url: "https://nintendoeverything.com/nintendo-pre-order-updates-november-22-2026/"  # (listado) reservas de EE. UU. de la semana del 22-11-2026, Switch 2: "Shin chan Double Pack – March 4 – Amazon , Best Buy (new)"
+      checked_at: "2026-11-27"
+      fields: ["release_date"]
+  verified_at: "2026-11-27"
+- sku_id: "jp-shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack-standard"
+  title_id: "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Gematsu: "A physical “Double Pack” will also be available worldwide, which includes both games on a single game card."
+  source_url: "https://www.gematsu.com/2026/10/shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-coming-to-switch-2-on-march-4-2027"
+  verified_at: "2026-11-27"
+- sku_id: "kr-shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack-standard"
+  title_id: "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack"
+  region: "KR"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Gematsu: "A physical “Double Pack” will also be available worldwide, which includes both games on a single game card."
+  source_url: "https://www.gematsu.com/2026/10/shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-coming-to-switch-2-on-march-4-2027"
+  verified_at: "2026-11-27"
+- sku_id: "asia-shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack-standard"
+  title_id: "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack"
+  region: "ASIA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Gematsu: "A physical “Double Pack” will also be available worldwide, which includes both games on a single game card."
+  source_url: "https://www.gematsu.com/2026/10/shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-coming-to-switch-2-on-march-4-2027"
+  verified_at: "2026-11-27"
+
+# Girls und Panzer: All-Star Tank Carnival (D3 PUBLISHER): game-key card en JP (meisakugame). El 初回限定生産版 no dice
+# para qué plataformas es: sin SKU.
+- sku_id: "jp-girls-und-panzer-all-star-tank-carnival-standard"
+  title_id: "girls-und-panzer-all-star-tank-carnival"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "D3 PUBLISHER"  # (leída) meisakugame, cabecera "【D3 PUBLISHER】"
+  release_date: "2027-03-25"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) meisakugame: "【D3 PUBLISHER】 | 形式 | 容量 | ガールズ&パンツァー オールスター・タンク・カーニバル | Key | 15GB"
+  source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
+  updates:
+    - url: "https://www.famitsu.com/article/202611/93880"  # (leída) Famitsu, 13-11-2026: "『ガールズ＆パンツァー オールスター・タンク・カーニバル』Nintendo Switch2 版、PlayStation5版、Steam版2027年3月25日同時発売決定！"
+      checked_at: "2026-11-27"
+      fields: ["release_date"]
+  verified_at: "2026-11-27"
