@@ -1489,7 +1489,7 @@
   ean: null
   evidence: "press_report"  # (leída) Nintendo Life: "Physical Release | Game-Key Card"
   source_url: "https://www.nintendolife.com/games/nintendo-switch-2/attack_on_titan_3"
-  verified_at: "2026-09-17"
+  verified_at: "2026-12-05"
 - sku_id: "eu-attack-on-titan-3-deluxe"
   title_id: "attack-on-titan-3"
   region: "EU"
@@ -1504,7 +1504,7 @@
   ean: null
   evidence: "press_report"  # (leída) Nintendo Life, "Where To Buy": "A.O.T. 3 SteelBook Launch Edition (Nintendo Switch 2, Game-Key Card) | £79.99"
   source_url: "https://www.nintendolife.com/games/nintendo-switch-2/attack_on_titan_3"
-  verified_at: "2026-09-24"
+  verified_at: "2026-12-05"
 - sku_id: "na-attack-on-titan-3-standard"
   title_id: "attack-on-titan-3"
   region: "NA"
@@ -1521,6 +1521,25 @@
   source_url: "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/"
   verified_at: "2026-09-17"
 # Completado del 16-10-2026: caja JP en key card (meisakugame).
+- sku_id: "na-attack-on-titan-3-deluxe"
+  title_id: "attack-on-titan-3"
+  region: "NA"
+  edition: "deluxe"  # (listado) Nintendo Life: "A.O.T. 3 SteelBook Launch Edition"
+  edition_name: "SteelBook Launch Edition"
+  distributor: null
+  release_date: "2026-12-10"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "retailer_listing"  # (listado) Nintendo Life, "Where To Buy": "A.O.T. 3 SteelBook Launch Edition (Nintendo Switch 2, Game-Key Card) | $84.99"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/attack_on_titan_3"
+  updates:
+    - url: "https://nintendoeverything.com/nintendo-pre-order-updates-november-29-2026/"  # (listado) reservas de EE. UU.: "Attack on Titan 3 Steelbook Edition – December 10 – Best Buy, GameStop"
+      checked_at: "2026-12-05"
+      fields: ["release_date"]
+  verified_at: "2026-12-05"
 - sku_id: "jp-attack-on-titan-3-standard"
   title_id: "attack-on-titan-3"
   region: "JP"
@@ -5151,16 +5170,15 @@
       fields: ["size", "distributor"]
   verified_at: "2026-10-14"
 
-# House Flipper 2 + Sakura DLC: cartucho completo, edición física de Silver Lining Interactive.
-# Precio combinado EU/NA (£44.99 / €49.99 / $49.99) sugiere venta en ambos mercados vía Silver Lining
-# Direct y tiendas locales. Fecha "Q3 2026" no es una fecha exacta -> null.
+# House Flipper 2 + Sakura DLC: cartucho completo, edición física de Silver Lining Interactive con precio en EU y NA
+# (£44.99 / €49.99 / $49.99), a la venta el 04-12-2026.
 - sku_id: "eu-house-flipper-2-standard"
   title_id: "house-flipper-2"
   region: "EU"
   edition: "standard"
   edition_name: null
   distributor: "Silver Lining Interactive"  # (leída) "Silver Lining Interactive are thrilled to give fans the chance to own a new boxed edition"
-  release_date: null
+  release_date: "2026-12-04"
   format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
@@ -5168,14 +5186,18 @@
   ean: null
   evidence: "press_report"  # (leída) GoNintendo: "House Flipper 2 is sprouting a stunning House Flipper 2 + Sakura DLC Nintendo Switch 2 physical release"
   source_url: "https://gonintendo.com/contents/60997-house-flipper-2-getting-physical-switch-2-release"
-  verified_at: "2026-09-17"
+  updates:
+    - url: "https://www.gonintendo.com/contents/67872-house-flipper-2-sakura-dlc-switch-2-physical-edition-launches-on-switch-2-today"  # (leída) GoNintendo, 04-12-2026: "House Flipper 2 + Sakura DLC, is launching today for Nintendo Switch 2 full cartridge physical."
+      checked_at: "2026-12-05"
+      fields: ["release_date"]
+  verified_at: "2026-12-05"
 - sku_id: "na-house-flipper-2-standard"
   title_id: "house-flipper-2"
   region: "NA"
   edition: "standard"
   edition_name: null
   distributor: "Silver Lining Interactive"  # (leída) igual que EU
-  release_date: null
+  release_date: "2026-12-04"
   format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
@@ -5183,7 +5205,11 @@
   ean: null
   evidence: "press_report"  # (leída) mismo artículo, precio en $ incluido
   source_url: "https://gonintendo.com/contents/60997-house-flipper-2-getting-physical-switch-2-release"
-  verified_at: "2026-09-17"
+  updates:
+    - url: "https://www.gonintendo.com/contents/67872-house-flipper-2-sakura-dlc-switch-2-physical-edition-launches-on-switch-2-today"  # (leída) GoNintendo, 04-12-2026: "House Flipper 2 + Sakura DLC, is launching today for Nintendo Switch 2 full cartridge physical."
+      checked_at: "2026-12-05"
+      fields: ["release_date"]
+  verified_at: "2026-12-05"
 
 # Human: Fall Flat - Nintendo Switch 2 Edition: cartucho completo, venta confirmada en NA y EU.
 - sku_id: "eu-human-fall-flat-standard"
@@ -7595,23 +7621,27 @@
   source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
   verified_at: "2026-09-24"
 
-# Nobunaga's Ambition: Hishou (Koei Tecmo): anunciado para PS5/Switch 2/Switch/PC, invierno de 2026 en
-# Japón y Asia; sin anuncio occidental, así que solo se escribe JP.
+# Nobunaga's Ambition: Hishou (Koei Tecmo): caja japonesa en game-key card (meisakugame, 05-12-2026), el 12-03-2027.
+# Anunciado para Japón y Asia; sin anuncio occidental, así que no hay SKUs EU/NA.
 - sku_id: "jp-nobunaga-s-ambition-hishou-standard"
   title_id: "nobunaga-s-ambition-hishou"
   region: "JP"
   edition: "standard"
   edition_name: null
-  distributor: null
-  release_date: null
-  format: "unknown"
+  distributor: "Koei Tecmo Games"  # (leída) meisakugame, cabecera 【コーエーテクモゲームス】
+  release_date: "2027-03-12"  # (API) Nintendo Japón: "信長の野望･飛翔", sdate 2027.3.12, maker "コーエーテクモゲームス", sform BEE_DOWNLOADABLE (sin nsuid)
+  format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 25  # (leída) meisakugame, columna 容量
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
-  verified_at: "2026-09-18"
+  evidence: "press_report"  # (leída) meisakugame, 【コーエーテクモゲームス】: "信長の野望･飛翔 | Key | 25GB"
+  source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
+  updates:
+    - url: "https://www.nintendo.com/jp/search/index.html?q=信長の野望･飛翔"  # (API) Nintendo Japón: sdate 2027.3.12, sform BEE_DOWNLOADABLE; la entrada no trae nsuid ni ficha
+      checked_at: "2026-12-05"
+      fields: ["release_date"]
+  verified_at: "2026-12-05"
 
 # Obakeidoro 2: Chase & Seek (Free Style / フリースタイル): la nota de ninten-switch.com cita directamente que
 # la パッケージ版 japonesa es "キーカード". La ficha de Play-Asia la lista como "Game Key Cart" en Asia. La
@@ -15995,55 +16025,64 @@
   source_url: null
   verified_at: "2026-10-13"
 
-# Kirby and the World Beyond (Nintendo): caja confirmada sin formato. (leída) Nintendo Insider: "Kirby and the World
-# Beyond will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 worldwide in Spring 2027."
-# (https://www.nintendo-insider.com/kirby-and-the-world-beyond-announced/). (API) search.nintendo.jp: "星のカービィ
-# ワールドビヨンド", icode AAMQA, sdate "2027", sform BEE_DOWNLOADABLE. KR (Danawa) y ASIA (toyorgame) aún sin listado.
+# Kirby and the World Beyond (Nintendo): game-key card en EU, NA y JP (anunciado el 01-12-2026), salida el 04-03-2027.
+# KR (Danawa) y ASIA (toyorgame) aún sin listado.
 - sku_id: "eu-kirby-and-the-world-beyond-standard"
   title_id: "kirby-and-the-world-beyond"
   region: "EU"
   edition: "standard"
   edition_name: null
-  distributor: null
-  release_date: null
-  format: "unknown"
+  distributor: "Nintendo"  # (API) Nintendo EU: publisher "Nintendo"
+  release_date: "2027-03-04"  # (API) Nintendo EU: dates_released_dts 2027-03-04
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
-  verified_at: "2026-10-13"
+  evidence: "official"  # (leída) ficha de Nintendo UK: "The software will download when launching the game for the first time using the game-key card version. Full game download via internet required."
+  source_url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Kirby-and-the-World-Beyond-3188542.html"
+  verified_at: "2026-12-05"
 - sku_id: "na-kirby-and-the-world-beyond-standard"
   title_id: "kirby-and-the-world-beyond"
   region: "NA"
   edition: "standard"
   edition_name: null
-  distributor: null
-  release_date: null
-  format: "unknown"
+  distributor: "Nintendo"
+  release_date: "2027-03-04"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
-  verified_at: "2026-10-13"
+  evidence: "press_report"  # (leída) Nintendo Everything: "Kirby and the World Beyond will cost $70 on the Nintendo eShop. Right now it's expected that the retail version will go for $80. ... Unfortunately, Kirby and the World Beyond will be a game-key card on Nintendo Switch 2."
+  source_url: "https://nintendoeverything.com/kirby-and-the-world-beyond-price-revealed-game-key-card-confirmed-amiibo-support-included/"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/"  # (API) Nintendo of America: releaseDate 2027-03-04, softwarePublisher "Nintendo"
+      checked_at: "2026-12-05"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-05"
 - sku_id: "jp-kirby-and-the-world-beyond-standard"
   title_id: "kirby-and-the-world-beyond"
   region: "JP"
   edition: "standard"
   edition_name: null
-  distributor: null
-  release_date: null
-  format: "unknown"
+  distributor: "Nintendo"
+  release_date: "2027-03-04"
+  format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 10  # (leída) meisakugame, columna 容量
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
-  verified_at: "2026-10-13"
+  evidence: "press_report"  # (leída) Perfectly Nintendo: "Kirby and the World Beyond will cost $69.99 / 8,980円 on the Nintendo eShop, and $79.99 / 9,980円 at retail. In Japan (and possibly other regions), the game will ship on a Game Key Card"
+  source_url: "https://www.perfectly-nintendo.com/kirby-and-the-world-beyond-to-launch-on-march-4th-alongside-joy-con-2-kirby-edition-second-trailer-revealed/"
+  updates:
+    - url: "https://www.nintendo.com/jp/games/switch2/aamqa/index.html"  # (API) Nintendo Japón: "星のカービィ ワールドビヨンド", icode AAMQA, sdate 2027.3.4, maker "任天堂", pprice 9980, sform BEE_DOWNLOADABLE
+      checked_at: "2026-12-05"
+      fields: ["release_date", "distributor"]
+    - url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"  # (leída) meisakugame, 【任天堂】: "星のカービィ ワールドビヨンド | Key | 10GB"
+      checked_at: "2026-12-05"
+      fields: ["size"]
+  verified_at: "2026-12-05"
 
 # Lords of the Fallen II (CI Games; distribución física de PLAION): caja confirmada sin formato. (leída) Nintendo
 # Insider: "Lords of the Fallen II will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2
@@ -16701,7 +16740,8 @@
       fields: ["release_date"]
   verified_at: "2026-10-28"
 
-# The Eminence in Shadow: Phantom Echoes (NIS America): caja confirmada sin formato. (leída) Nintendo Insider: "The Eminence in Shadow: Phantom Echoes will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 worldwide in 2027."
+# The Eminence in Shadow: Phantom Echoes (NIS America; en Japón Aiming): game-key card en JP (meisakugame, 05-12-2026); EU y NA
+# con caja confirmada sin formato. (leída) Nintendo Insider: "The Eminence in Shadow: Phantom Echoes will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 worldwide in 2027."
 # (https://www.nintendo-insider.com/the-eminence-in-shadow-phantom-echoes-announced/).
 - sku_id: "eu-the-eminence-in-shadow-phantom-echoes-standard"
   title_id: "the-eminence-in-shadow-phantom-echoes"
@@ -16738,16 +16778,20 @@
   region: "JP"
   edition: "standard"
   edition_name: null
-  distributor: null
-  release_date: null
-  format: "unknown"
+  distributor: "Aiming"  # (leída) meisakugame, cabecera 【Aiming】; (API) Nintendo Japón: maker "エイミング"
+  release_date: "2027-05-14"  # (API) Nintendo Japón: "陰の実力者になりたくて！　Phantom Echoes", icode AB95A, sdate 2027.5.14, pprice 6380, sform BEE_DOWNLOADABLE
+  format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 7  # (leída) meisakugame, columna 容量
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
-  verified_at: "2026-10-13"
+  evidence: "press_report"  # (leída) meisakugame, 【Aiming】: "陰の実力者になりたくて！ Phantom Echoes | Key | 7GB"
+  source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000123954"  # (API) Nintendo Japón: sdate 2027.5.14, maker "エイミング", pprice 6380 (precio de la パッケージ版)
+      checked_at: "2026-12-05"
+      fields: ["release_date"]
+  verified_at: "2026-12-05"
 
 # Xenoblade Genesis (Nintendo): caja confirmada sin formato. (leída) Nintendo Insider: "Xenoblade Genesis will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 worldwide in 2027."
 # (https://www.nintendo-insider.com/xenoblade-genesis-announced/).
@@ -17797,3 +17841,120 @@
   evidence: "unconfirmed"
   source_url: null
   verified_at: "2026-11-27"
+
+# Skate Story (Devolver Digital): cartucho completo, edición física de Lost in Cult (Reino Unido) anunciada el 30-11-2026
+# para 2027, sin día. El enlace de reserva de la nota va a VideoGamesPlus.ca, que revende las cajas de Lost in Cult en
+# Canadá: no basta para un SKU NA.
+- sku_id: "eu-skate-story-standard"
+  title_id: "skate-story"
+  region: "EU"
+  edition: "standard"
+  edition_name: null
+  distributor: "Lost in Cult"  # (leída) Nintendo Everything: "Lost in Cult announced its latest Nintendo Switch 2 physical releases today, which are Skate Story and Toem 2."
+  release_date: null  # (leída) Nintendo Everything: "Both are slated for 2027."
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Nintendo Everything: "Now, however, they're both receiving boxed versions. Note that these are proper cartridges – they're not game key cards."
+  source_url: "https://nintendoeverything.com/skate-story-toem-2-nintendo-switch-2-physical-releases-announced/"
+  verified_at: "2026-12-05"
+
+# Toem 2 (Something We Made): cartucho completo, edición física de Lost in Cult (Reino Unido) anunciada el 30-11-2026
+# para 2027, sin día. El enlace de reserva de la nota va a VideoGamesPlus.ca (reventa en Canadá): no basta para un SKU NA.
+- sku_id: "eu-toem-2-standard"
+  title_id: "toem-2"
+  region: "EU"
+  edition: "standard"
+  edition_name: null
+  distributor: "Lost in Cult"  # (leída) Nintendo Everything: "Lost in Cult announced its latest Nintendo Switch 2 physical releases today, which are Skate Story and Toem 2."
+  release_date: null  # (leída) Nintendo Everything: "Both are slated for 2027."
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Nintendo Everything: "Now, however, they're both receiving boxed versions. Note that these are proper cartridges – they're not game key cards."
+  source_url: "https://nintendoeverything.com/skate-story-toem-2-nintendo-switch-2-physical-releases-announced/"
+  verified_at: "2026-12-05"
+
+# Supermarket Simulator (Nokta Games; edición física de Silver Lining Interactive): la única caja de Switch 2 es la
+# Fully Stocked Edition (juego base y los siete DLC) en game-key card, con precio en £, $ y €, a la venta el 04-12-2026.
+- sku_id: "eu-supermarket-simulator-deluxe"
+  title_id: "supermarket-simulator"
+  region: "EU"
+  edition: "deluxe"  # (leída) Inven Global: "It bundles the base game and all seven DLCs."
+  edition_name: "Fully Stocked Edition"
+  distributor: "Silver Lining Interactive"  # (leída) Inven Global: "Silver Lining Interactive has launched Supermarket Simulator"
+  release_date: "2026-12-04"  # (leída) Inven Global: "The Supermarket Simulator: Fully Stocked Physical Edition arrives at retail on December 4th 2026"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Inven Global: "Nintendo Switch 2 (game key card): £29.99 / $34.99 / €34.99"
+  source_url: "https://www.invenglobal.com/articles/28543/supermarket-simulator-launches-on-ps5-and-nintendo-switch-2-physical-edition-due-december-4th"
+  verified_at: "2026-12-05"
+- sku_id: "na-supermarket-simulator-deluxe"
+  title_id: "supermarket-simulator"
+  region: "NA"
+  edition: "deluxe"  # (leída) Inven Global: "It bundles the base game and all seven DLCs."
+  edition_name: "Fully Stocked Edition"
+  distributor: "Silver Lining Interactive"  # (leída) Inven Global: "Silver Lining Interactive has launched Supermarket Simulator"
+  release_date: "2026-12-04"  # (leída) Inven Global: "The Supermarket Simulator: Fully Stocked Physical Edition arrives at retail on December 4th 2026"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Inven Global: "Nintendo Switch 2 (game key card): £29.99 / $34.99 / €34.99"
+  source_url: "https://www.invenglobal.com/articles/28543/supermarket-simulator-launches-on-ps5-and-nintendo-switch-2-physical-edition-due-december-4th"
+  verified_at: "2026-12-05"
+
+# Ys VIII: Lacrimosa of DANA (NIS America): caja de Switch 2 en game-key card con reservas abiertas desde el 22-10-2026; la
+# lista de reservas de EE. UU. solo trae la Special Edition, el 25-02-2027. La ficha US dice "Edition | Digital", como en
+# otras cajas de NIS America. finalweapon.net no se deja leer (página de 5 KB): el formato sale del título del listado.
+- sku_id: "na-ys-viii-lacrimosa-of-dana-collectors"
+  title_id: "ys-viii-lacrimosa-of-dana"
+  region: "NA"
+  edition: "collectors"  # (listado) Nintendo Everything: "Ys 8: Lacrimosa of Dana: Special Edition"
+  edition_name: "Special Edition"
+  distributor: null
+  release_date: "2027-02-25"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (listado) Final Weapon: "Ys VIII: Lacrimosa of DANA Switch 2 (Game-Key Card) Physical Pre-Orders Now Open"
+  source_url: "https://finalweapon.net/2026/10/22/ys-viii-lacrimosa-of-dana-switch-2-game-key-card-physical-pre-orders-now-open/"
+  updates:
+    - url: "https://nintendoeverything.com/nintendo-pre-order-updates-november-29-2026/"  # (listado) reservas de EE. UU.: "Ys 8: Lacrimosa of Dana: Special Edition – February 25 – Amazon, Best Buy, GameStop (new)"
+      checked_at: "2026-12-05"
+      fields: ["release_date"]
+  verified_at: "2026-12-05"
+
+# Cotton Reboot! (Beep; en Occidente, Clear River Games según las fichas de Nintendo EU y NA): caja de Switch 2 confirmada
+# para el 22-10-2026, sin formato. (leída) Nintendo Everything: "For the Nintendo Switch 2 version, which is happening on
+# October 22, there'll be a physical release." La nota es del anuncio occidental; ni las guías de Nintendo Life ni la ficha
+# de Time Extension dan el formato, y la ficha US dice "Edition | Digital".
+- sku_id: "na-cotton-reboot-standard"
+  title_id: "cotton-reboot"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: "2026-10-22"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"
+  source_url: null
+  updates:
+    - url: "https://nintendoeverything.com/cotton-reboot-coming-to-nintendo-switch-2-cotton-reboot-high-tension-heading-to-nintendo-switch-in-the-west/"  # (leída) "For the Nintendo Switch 2 version, which is happening on October 22, there'll be a physical release."
+      checked_at: "2026-12-05"
+      fields: ["release_date"]
+  verified_at: "2026-12-05"

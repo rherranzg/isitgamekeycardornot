@@ -128,7 +128,7 @@
   igdb_id: 414957
   name: 'Acornia: Mirror Worlds'
   publisher: The Arcade Crew
-  release_date: '2027'
+  release_date: '2027-03-04'
   status: pending
   last_checked_at: '2026-10-09T19:47:46+02:00'
 - title_id: afl-26
@@ -721,7 +721,7 @@
   publisher: Koei Tecmo Games
   release_date: '2026-12-10'
   status: pending
-  last_checked_at: '2026-10-16T14:36:45+02:00'
+  last_checked_at: '2026-12-05T13:13:42+01:00'
 - title_id: aurascope
   igdb_id: 177951
   name: Aurascope
@@ -869,7 +869,7 @@
   igdb_id: 347662
   name: Blighted
   publisher: Drinkbox Studios
-  release_date: '2027'
+  release_date: 2027-Q2
   status: pending
   last_checked_at: '2026-10-09T19:47:46+02:00'
 - title_id: blood-dungeon
@@ -1105,7 +1105,7 @@
   igdb_id: 404378
   name: Cassette Beasts 2002
   publisher: Raw Fury
-  release_date: 2027-03
+  release_date: '2027-03-04'
   status: pending
   last_checked_at: '2026-10-21T19:10:00+02:00'
 - title_id: cast-n-chill
@@ -2597,7 +2597,7 @@
   publisher: Frozen District / PlayWay S.A. / Merge Games
   release_date: '2026-10-15'
   status: pending
-  last_checked_at: '2026-10-14T17:49:39+02:00'
+  last_checked_at: '2026-12-05T13:08:22+01:00'
 - title_id: human-fall-flat-2
   igdb_id: 252503
   name: Human Fall Flat 2
@@ -2812,9 +2812,9 @@
   igdb_id: 417186
   name: Kirby and the World Beyond
   publisher: Nintendo
-  release_date: 2027-Q2
+  release_date: '2027-03-04'
   status: pending
-  last_checked_at: '2026-10-13T19:38:52+02:00'
+  last_checked_at: '2026-12-05T13:08:22+01:00'
 - title_id: kitaria-fables-2
   igdb_id: 398521
   name: Kitaria Fables 2
@@ -2882,7 +2882,7 @@
   igdb_id: 414994
   name: LEGO Skylines
   publisher: Paradox Interactive
-  release_date: '2027-12-31'
+  release_date: '2027'
   status: completed
   last_checked_at: '2026-10-13T19:38:52+02:00'
 - title_id: lego-voyagers
@@ -3362,8 +3362,8 @@
     checked_at: '2026-11-10'
     fields:
     - release_date
-  status: pending
-  last_checked_at: '2026-11-10T20:46:09+01:00'
+  status: completed
+  last_checked_at: '2026-12-05T13:13:41+01:00'
 - title_id: mouse-p-i-for-hire
   igdb_id: 249324
   name: 'Mouse: P.I. For Hire'
@@ -3466,7 +3466,7 @@
   publisher: City Connection
   release_date: '2026-12-10'
   status: pending
-  last_checked_at: '2026-10-16T13:30:44+02:00'
+  last_checked_at: '2026-12-05T13:13:42+01:00'
 - title_id: ninja-jajamaru-yokai-night-parade
   igdb_id: 414846
   name: Ninja JajaMaru Yokai Night Parade
@@ -3534,7 +3534,7 @@
     fields:
     - release_date
   status: pending
-  last_checked_at: '2026-11-27T16:07:58+01:00'
+  last_checked_at: '2026-12-05T13:13:22+01:00'
 - title_id: obakeidoro-2-chase-seek
   igdb_id: 338107
   name: 'Obakeidoro 2: Chase & Seek'
@@ -3757,9 +3757,14 @@
   igdb_id: 151467
   name: Palia
   publisher: Singularity 6
-  release_date: 2026-12
+  release_date: '2026-12-08'
+  updates:
+  - url: https://nintendoeverything.com/palia-nintendo-switch-2-edition-announced/
+    checked_at: '2026-12-05'
+    fields:
+    - release_date
   status: completed
-  last_checked_at: '2026-09-18'
+  last_checked_at: '2026-12-05T13:07:48+01:00'
 - title_id: paw-patrol-dino-world
   igdb_id: 398427
   name: 'Paw Patrol: Dino World'
@@ -3983,7 +3988,7 @@
   publisher: LEVEL-5
   release_date: '2026-12-10'
   status: completed
-  last_checked_at: '2026-10-16T13:30:44+02:00'
+  last_checked_at: '2026-12-05T13:13:42+01:00'
 - title_id: project-m
   igdb_id: 382401
   name: Project M
@@ -4065,7 +4070,7 @@
     fields:
     - release_date
   status: pending
-  last_checked_at: '2026-11-23T20:50:00+01:00'
+  last_checked_at: '2026-12-05T13:13:42+01:00'
 - title_id: rayman-legends-retold
   igdb_id: 404044
   name: Rayman Legends Retold
@@ -4374,7 +4379,7 @@
     fields:
     - release_date
   status: pending
-  last_checked_at: '2026-11-16T17:46:01+01:00'
+  last_checked_at: '2026-12-05T13:13:42+01:00'
 - title_id: shine-post-be-your-idol
   igdb_id: 217964
   name: 'Shine Post: Be Your Idol!'
@@ -4422,8 +4427,8 @@
   name: Skate Story
   publisher: Devolver Digital
   release_date: '2025-12-08'
-  status: completed
-  last_checked_at: '2026-10-13T20:35:08+02:00'
+  status: pending
+  last_checked_at: '2026-12-05T13:08:22+01:00'
 - title_id: skatesterre
   igdb_id: 404911
   name: Skatesterre
@@ -4598,7 +4603,7 @@
   publisher: RedOctane Games
   release_date: '2026-12-10'
   status: completed
-  last_checked_at: '2026-09-23'
+  last_checked_at: '2026-12-05T13:13:42+01:00'
 - title_id: star-fox
   igdb_id: 400709
   name: Star Fox
@@ -4997,9 +5002,9 @@
   igdb_id: 416122
   name: 'The Eminence in Shadow: Phantom Echoes'
   publisher: NIS America
-  release_date: '2027'
+  release_date: '2027-05-13'
   status: pending
-  last_checked_at: '2026-10-13T20:35:08+02:00'
+  last_checked_at: '2026-12-05T13:08:22+01:00'
 - title_id: the-exit-8
   igdb_id: 275404
   name: The Exit 8
@@ -5986,7 +5991,7 @@
   igdb_id: 386440
   name: Foxy Dumplings
   publisher: null
-  release_date: '2026-12-31'
+  release_date: '2027-02-01'
   status: pending
   last_checked_at: '2026-10-13T17:35:08+02:00'
 - title_id: heartworm
@@ -6093,7 +6098,7 @@
   publisher: Popagenda / Something We Made
   release_date: '2026-09-29'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T13:08:22+01:00'
 - title_id: trinity-trigger-dx
   igdb_id: 420686
   name: Trinity Trigger DX
@@ -6142,7 +6147,7 @@
   publisher: Fictions / Private Division
   release_date: '2026-12-08'
   status: pending
-  last_checked_at: '2026-11-02T17:40:00+01:00'
+  last_checked_at: '2026-12-05T13:13:42+01:00'
 - title_id: arcade-archives-2-balloon-bomber
   igdb_id: 422769
   name: 'Arcade Archives 2: Balloon Bomber'
@@ -6224,7 +6229,7 @@
   igdb_id: 403353
   name: Wild N Chill
   publisher: Wombat Brawler
-  release_date: null
+  release_date: 2027-08
   status: pending
   last_checked_at: '2026-11-02T17:44:51+01:00'
 - title_id: zero-parades-director-s-cut
@@ -6447,8 +6452,8 @@
   name: Riders Republic
   publisher: Ubisoft Entertainment
   release_date: '2026-12-09'
-  status: pending
-  last_checked_at: '2026-11-02T17:59:49+01:00'
+  status: completed
+  last_checked_at: '2026-12-05T13:13:41+01:00'
 - title_id: seeker-eye
   igdb_id: 413757
   name: Seeker Eye
@@ -6695,8 +6700,8 @@
   name: Coral Island
   publisher: Balor Games
   release_date: '2026-12-07'
-  status: pending
-  last_checked_at: '2026-11-23T20:56:34+01:00'
+  status: completed
+  last_checked_at: '2026-12-05T13:13:41+01:00'
 - title_id: dive-or-die-children-of-rain
   igdb_id: 391055
   name: 'Dive or Die: Children of Rain'
@@ -6810,3 +6815,108 @@
   release_date: '2027-03-04'
   status: pending
   last_checked_at: '2026-11-27T16:07:58+01:00'
+- title_id: aeterna-lucis
+  igdb_id: 280572
+  name: Aeterna Lucis
+  publisher: Aeternum Game Studios
+  release_date: '2026-12-03'
+  status: pending
+  last_checked_at: '2026-12-05T13:16:32+01:00'
+- title_id: alien-trilogy-definitive-edition
+  igdb_id: 432863
+  name: 'Alien Trilogy: Definitive Edition'
+  publisher: Nightdive Studios / Atari
+  release_date: '2027'
+  status: pending
+  last_checked_at: '2026-12-05T13:23:12+01:00'
+- title_id: arcade-archives-2-seicross
+  igdb_id: 430446
+  name: 'Arcade Archives 2: Seicross'
+  publisher: Hamster Corporation
+  release_date: '2026-11-19'
+  status: completed
+  last_checked_at: '2026-12-05T13:14:19+01:00'
+- title_id: arcade-archives-2-tecmo-cup
+  igdb_id: 432634
+  name: 'Arcade Archives 2: Tecmo Cup'
+  publisher: Hamster Corporation
+  release_date: '2026-12-03'
+  status: completed
+  last_checked_at: '2026-12-05T13:14:19+01:00'
+- title_id: arcade-archives-2-tx-1-v-8
+  igdb_id: 430444
+  name: 'Arcade Archives 2: TX-1 V.8'
+  publisher: Hamster Corporation
+  release_date: '2026-11-19'
+  status: completed
+  last_checked_at: '2026-12-05T13:14:19+01:00'
+- title_id: cotton-reboot
+  igdb_id: 140443
+  name: Cotton Reboot!
+  publisher: ININ Games / Beep Games
+  release_date: '2026-10-22'
+  status: pending
+  last_checked_at: '2026-12-05T13:16:32+01:00'
+- title_id: demon-turf
+  igdb_id: 134564
+  name: Demon Turf
+  publisher: Playtonic Friends
+  release_date: '2026-12-22'
+  status: pending
+  last_checked_at: '2026-12-05T13:16:32+01:00'
+- title_id: dispatch-season-2
+  igdb_id: 433018
+  name: 'Dispatch: Season 2'
+  publisher: AdHoc Studio
+  release_date: null
+  status: pending
+  last_checked_at: '2026-12-05T13:23:13+01:00'
+- title_id: holstin
+  igdb_id: 229035
+  name: Holstin
+  publisher: Team17
+  release_date: 2027-Q3
+  status: pending
+  last_checked_at: '2026-12-05T13:16:32+01:00'
+- title_id: killuminate
+  igdb_id: 354727
+  name: Killuminate
+  publisher: null
+  release_date: '2027'
+  status: pending
+  last_checked_at: '2026-12-05T13:23:13+01:00'
+- title_id: panzer-dragoon-zwei-remake
+  igdb_id: 113351
+  name: 'Panzer Dragoon Zwei: Remake'
+  publisher: Forever Entertainment S.A. / Sega
+  release_date: '2027-01-21'
+  status: completed
+  last_checked_at: '2026-12-05T13:16:32+01:00'
+- title_id: second-stone
+  igdb_id: 216314
+  name: Second Stone
+  publisher: Headup
+  release_date: null
+  status: pending
+  last_checked_at: '2026-12-05T13:23:13+01:00'
+- title_id: supermarket-simulator
+  igdb_id: 274920
+  name: Supermarket Simulator
+  publisher: Nokta Games
+  release_date: '2026-11-12'
+  status: pending
+  last_checked_at: '2026-12-05T13:15:11+01:00'
+- title_id: untitled-the-idolmaster-sidem-console-game
+  igdb_id: 430017
+  name: 'Untitled The Idolmaster: SideM Console Game'
+  publisher: D3Publisher
+  release_date: null
+  status: pending
+  last_checked_at: '2026-12-05T13:23:13+01:00'
+- title_id: ys-viii-lacrimosa-of-dana
+  igdb_id: 27304
+  name: 'Ys VIII: Lacrimosa of Dana'
+  publisher: Nihon Falcom / NIS America
+  release_date: '2027-02-25'
+  status: pending
+  last_checked_at: '2026-12-05T13:16:32+01:00'

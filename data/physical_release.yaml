@@ -1832,11 +1832,6 @@
   evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Dicevaders", sdate "2026.9.30", pprice: null
   source_url: null
   checked_at: "2026-10-09"
-- title_id: "toem-2"
-  has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop; la caja de iam8bit es del primer TOEM, de Switch 1
-  source_url: null
-  checked_at: "2026-10-09"
 - title_id: "arcade-archives-2-crazy-balloon"
   has_physical_release: false
   evidence: "unconfirmed"  # (API) search.nintendo.jp: "アーケードアーカイブス2 クレイジーバルーン", icode ACNZA, sdate "2026.10.1", sform BEE_DL, pprice: null
@@ -2285,11 +2280,6 @@
   has_physical_release: false
   evidence: "press_report"  # (leída) Nintendo Insider: "Shellbound will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide in Summer 2028."
   source_url: "https://www.nintendo-insider.com/unleash-parasitic-powers-in-shellbound-on-nintendo-switch-2/"
-  checked_at: "2026-10-13"
-- title_id: "skate-story"
-  has_physical_release: false
-  evidence: "press_report"  # (leída) Nintendo Insider: "Skate Story will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 8 December 2025."
-  source_url: "https://www.nintendo-insider.com/kickflip-through-the-underworld-in-skate-story-on-nintendo-switch-2/"
   checked_at: "2026-10-13"
 - title_id: "skatesterre"
   has_physical_release: false
@@ -3057,12 +3047,6 @@
   source_url: "https://www.nintendo.com/us/store/products/station-to-station-switch-2/"
   checked_at: "2026-11-23"
 # Coral Island (Balor Games): la versión de Switch 2 sale el 07-12-2026. (leída) ficha oficial de Nintendo US: "Coral Island | Version | Nintendo Switch 2 | Edition | Digital"
-- title_id: "coral-island"
-  has_physical_release: false
-  region: "NA"
-  evidence: "official"
-  source_url: "https://www.nintendo.com/us/store/products/coral-island-switch-2/"
-  checked_at: "2026-11-23"
 # Novedades del 27-11-2026: Arcade Archives 2 y Console Archives de Hamster, solo en descarga.
 - title_id: "arcade-archives-2-dirt-dash"
   has_physical_release: false
@@ -3127,3 +3111,68 @@
   evidence: "official"  # (leída) ficha oficial de Nintendo: "CRYMELIGHT | Version | Nintendo Switch 2 | Edition | Digital"
   source_url: "https://www.nintendo.com/us/store/products/crymelight-switch-2/"
   checked_at: "2026-11-27"
+- title_id: "mouse-work"
+  has_physical_release: false
+  evidence: "press_report"  # (leída) Nintendo Insider: "Mouse Work will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 7 December 2026."; ficha US: "Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo-insider.com/mouse-work-nintendo-switch-2-release-date-december-2026/"
+  checked_at: "2026-12-05"
+- title_id: "riders-republic"
+  has_physical_release: false
+  evidence: "press_report"  # (leída) Nintendo Insider: "Riders Republic will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 9 December 2026."
+  source_url: "https://www.nintendo-insider.com/riders-republic-nintendo-switch-2-release-date-december-2026/"
+  checked_at: "2026-12-05"
+- title_id: "coral-island"
+  has_physical_release: false
+  evidence: "press_report"  # (leída) Nintendo Insider: "Coral Island will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 7 December 2026."; ficha US: "Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo-insider.com/coral-island-nintendo-switch-2-release-date-december-2026/"
+  checked_at: "2026-12-05"
+- title_id: "ancestors-the-humankind-odyssey"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Ancestors: The Humankind Odyssey | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/ancestors-the-humankind-odyssey-switch-2/"
+  checked_at: "2026-12-05"
+- title_id: "ninja-baseball-league-man-bases-loaded"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Ninja Baseball League-Man: Bases Loaded | Releases 12/9/26 | Version | Nintendo Switch 2 | Edition | Digital"; la caja japonesa de City Connection se vende por importación
+  source_url: "https://www.nintendo.com/us/store/products/ninja-baseball-league-man-bases-loaded-switch-2/"
+  checked_at: "2026-12-05"
+- title_id: "shikhondo-blue-pieta"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Shikhondo: Blue Pieta | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/shikhondo-blue-pieta-switch-2/"
+  checked_at: "2026-12-05"
+- title_id: "arcade-archives-2-tx-1-v-8"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Arcade Archives 2 TX-1 V.8 | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 TX-1 V.8", icode ACZUA, sdate "2026.11.19", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-tx-1-v-8-switch-2/"
+  checked_at: "2026-12-05"
+- title_id: "arcade-archives-2-seicross"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Arcade Archives 2 SEICROSS | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-seicross-switch-2/"
+  checked_at: "2026-12-05"
+- title_id: "arcade-archives-2-tecmo-cup"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Arcade Archives 2 TECMO CUP | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 テクモカップ", icode ACRLA, sdate "2026.12.3", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-tecmo-cup-switch-2/"
+  checked_at: "2026-12-05"
+- title_id: "aeterna-lucis"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Aeterna Lucis | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/aeterna-lucis-switch-2/"
+  checked_at: "2026-12-05"
+- title_id: "demon-turf"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Demon Turf | Version | Nintendo Switch 2 | Edition | Digital"; Gematsu (01-12-2026) solo habla de la descarga y del descuento para quien tiene la versión digital de Switch
+  source_url: "https://www.nintendo.com/us/store/products/demon-turf-switch-2/"
+  checked_at: "2026-12-05"
+- title_id: "panzer-dragoon-zwei-remake"
+  has_physical_release: false
+  evidence: "press_report"  # (leída) Nintendo Everything: "Forever Entertainment is publishing the game on January 21, 2027. The title will be sold as a digital download at launch."
+  source_url: "https://nintendoeverything.com/panzer-dragoon-zwei-remake-moves-from-nintendo-switch-to-switch-2-reveals-release-date-and-new-trailer/"
+  checked_at: "2026-12-05"

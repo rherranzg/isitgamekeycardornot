@@ -54,7 +54,8 @@ FEEDS = (
     Feed(name="Nintendo Insider", url="https://www.nintendo-insider.com/feed/", paginated=True),
     Feed(name="My Nintendo News", url="https://mynintendonews.com/feed/", paginated=True),
     Feed(name="Siliconera", url="https://www.siliconera.com/feed/", paginated=True),
-    Feed(name="VGC", url="https://www.videogameschronicle.com/feed/", paginated=True),
+    # ?paged=2 has answered 403 on every run since 2026-10-20: only the first page (~1 day) is read.
+    Feed(name="VGC", url="https://www.videogameschronicle.com/feed/", paginated=False),
     Feed(name="AUTOMATON", url="https://automaton-media.com/feed/", paginated=True),
 )
 
