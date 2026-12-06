@@ -1742,9 +1742,9 @@
   checked_at: "2026-10-09"
 - title_id: "graveyard-keeper-ii"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico (también buscado el 24-09-2026); (API) search.nintendo.jp: "Graveyard Keeper 2", icode ACAJA, sdate "2026.9.23", pprice: null
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Graveyard Keeper 2 will be released digitally on the Nintendo eShop for Nintendo Switch 2 and Nintendo Switch worldwide in 2026."; ficha US: "Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Graveyard Keeper 2", icode ACAJA, sdate "2026.9.23", sform BEE_DL, pprice: null
+  source_url: "https://www.nintendo-insider.com/bite-back-in-graveyard-keeper-2-on-nintendo-switch-2/"
+  checked_at: "2026-12-05"
 - title_id: "the-witcher-3-wild-hunt-remastered"
   has_physical_release: false
   evidence: "unconfirmed"  # búsqueda web: en Switch 2 es una mejora gratuita de la versión de Switch 1 (Nintendo Life, RPG Site), sin caja propia de Switch 2; (API) search.nintendo.jp: "ウィッチャー３ ワイルドハント リマスター", icode ACJTB, sdate "2026.9.29", pprice: null
@@ -1757,9 +1757,9 @@
   checked_at: "2026-10-09"
 - title_id: "retrospace"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop y webs de claves, ningún listado físico
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "press_report"  # (leída) Nintendo Insider: "RetroSpace will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 1 October 2026."
+  source_url: "https://www.nintendo-insider.com/be-the-hero-earth-needs-in-retrospace-on-nintendo-switch-2/"
+  checked_at: "2026-12-05"
 - title_id: "echo-weaver"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Echo Weaver | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Echo Weaver", icode ACGJA, sdate "2026.10.15", sform BEE_DL, pprice: null; búsqueda web: solo eShop y webs de claves, ningún listado físico
@@ -3176,3 +3176,27 @@
   evidence: "press_report"  # (leída) Nintendo Everything: "Forever Entertainment is publishing the game on January 21, 2027. The title will be sold as a digital download at launch."
   source_url: "https://nintendoeverything.com/panzer-dragoon-zwei-remake-moves-from-nintendo-switch-to-switch-2-reveals-release-date-and-new-trailer/"
   checked_at: "2026-12-05"
+- title_id: "godzilla-destroy-all-monsters-melee-remastered"
+  has_physical_release: false
+  region: "JP"
+  evidence: "official"  # (API) Nintendo Japón: "Godzilla: Destroy All Monsters Melee Remastered", icode ABU4A, sdate 2026.11.5, maker "Atari", sform BEE_DL, pprice: null (ya a la venta); sin fila en meisakugame
+  source_url: "https://store-jp.nintendo.com/item/software/D70010000116351"
+  checked_at: "2026-12-05"
+- title_id: "one-piece-grand-gourmet"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "ONE PIECE: Grand Gourmet | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/one-piece-grand-gourmet-switch-2/"
+  checked_at: "2026-12-05"
+- title_id: "the-relic-first-guardian"
+  has_physical_release: false
+  region: "JP"
+  evidence: "official"  # (API) Nintendo Japón: "The Relic: First Guardian", icode ACHAA, sdate 2026.10.8, maker "Perpetual Europe", sform BEE_DL, pprice: null (ya a la venta); sin fila en meisakugame
+  source_url: "https://store-jp.nintendo.com/item/software/D70010000127898"
+  checked_at: "2026-12-06"
+- title_id: "tamagotchi-plaza-nintendo-switch-2-edition"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha de Nintendo US: "Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | ... | Edition | Digital"; Bandai Namco lo publica sin distribuidor externo en NA
+  source_url: "https://www.nintendo.com/us/store/products/tamagotchi-plaza-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-06"

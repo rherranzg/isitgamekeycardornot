@@ -2361,7 +2361,7 @@
   publisher: Atari
   release_date: '2026-11-03'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: golf-with-your-friends-2
   igdb_id: 325850
   name: Golf With Your Friends 2
@@ -2402,8 +2402,8 @@
   name: Graveyard Keeper II
   publisher: tinyBuild
   release_date: '2026-09-22'
-  status: pending
-  last_checked_at: '2026-10-09'
+  status: completed
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: grid-legends-deluxe-edition
   igdb_id: 186228
   name: 'Grid Legends: Deluxe Edition'
@@ -2452,14 +2452,14 @@
   publisher: Natsume Inc.
   release_date: '2026-10-15'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: hasbro-games-junior-collection
   igdb_id: 412107
   name: Hasbro Games Junior Collection
   publisher: Outright Games
   release_date: '2026-11-06'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: haste
   igdb_id: 228918
   name: Haste
@@ -2506,7 +2506,7 @@
   publisher: Nacon / 3goo
   release_date: '2026-09-24'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: hello-kitty-island-adventure
   igdb_id: 254871
   name: Hello Kitty Island Adventure
@@ -2555,14 +2555,14 @@
   publisher: Team Cherry
   release_date: '2026-02-05'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: hollow-knight-silksong
   igdb_id: 115289
   name: 'Hollow Knight: Silksong'
   publisher: Team Cherry
   release_date: '2025-09-04'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: holy-horror-mansion
   igdb_id: 317593
   name: Holy Horror Mansion
@@ -2709,7 +2709,7 @@
   publisher: Electronic Arts
   release_date: '2026-10-15'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: jenny-leclue-detectivu
   igdb_id: 21344
   name: 'Jenny LeClue: Detectivu'
@@ -2863,14 +2863,14 @@
   publisher: Bloober Team
   release_date: '2025-12-19'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: lego-batman-legacy-of-the-dark-knight
   igdb_id: 361855
   name: 'LEGO Batman: Legacy of the Dark Knight'
   publisher: WB Games
   release_date: '2026-09-18'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: lego-party
   igdb_id: 347661
   name: LEGO Party!
@@ -2968,7 +2968,7 @@
   publisher: Dragami Games
   release_date: '2026-05-28'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: lords-of-the-fallen-ii
   igdb_id: 318503
   name: Lords of the Fallen II
@@ -3003,7 +3003,7 @@
   publisher: Dragami Games
   release_date: '2026-04-30'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: lynked-banner-of-the-spark
   igdb_id: 314256
   name: 'Lynked: Banner of the Spark'
@@ -3080,7 +3080,7 @@
   publisher: DotEmu
   release_date: '2025-12-01'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: marvel-rivals
   igdb_id: 294041
   name: Marvel Rivals
@@ -3227,14 +3227,14 @@
   publisher: Mojang Studios
   release_date: '2026-10-27'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: minecraft-dungeons-ii
   igdb_id: 395525
   name: Minecraft Dungeons II
   publisher: Mojang Studios / Xbox Game Studios
   release_date: '2026-09-29'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: minishoot-adventures
   igdb_id: 191761
   name: Minishoot' Adventures
@@ -3337,7 +3337,7 @@
   publisher: Super Rare Originals
   release_date: '2026-10-01'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: moss-the-forgotten-relic
   igdb_id: 401893
   name: 'Moss: The Forgotten Relic'
@@ -3370,7 +3370,7 @@
   publisher: PlaySide
   release_date: '2026-04-16'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: mr-records
   igdb_id: 404712
   name: Mr. Records
@@ -3494,7 +3494,7 @@
   publisher: Nintendo
   release_date: '2026-10-22'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: no-man-s-sky
   igdb_id: 3225
   name: No Man's Sky
@@ -3618,7 +3618,7 @@
   publisher: Bandai Namco Entertainment
   release_date: '2026-10-23'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: one-piece-pirate-warriors-4
   igdb_id: 120436
   name: 'One Piece: Pirate Warriors 4'
@@ -3689,7 +3689,7 @@
   publisher: Square Glade Games / Silver Lining Interactive
   release_date: '2026-05-14'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: outcity
   igdb_id: 347919
   name: Outcity
@@ -3876,7 +3876,7 @@
   publisher: Nintendo
   release_date: '2025-10-16'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: pokemon-pokopia
   igdb_id: 366893
   name: Pokémon Pokopia
@@ -3918,7 +3918,7 @@
   publisher: Astragon Entertainment
   release_date: '2026-06-04'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: pool-room-billiard
   igdb_id: 386785
   name: Pool Room Billiard
@@ -4002,7 +4002,7 @@
   publisher: Red Art Games / SUCCESS Corp.
   release_date: '2026-05-21'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: punyan-for-nintendo-switch-2
   igdb_id: 378954
   name: Punyan for Nintendo Switch 2
@@ -4030,7 +4030,7 @@
   publisher: ININ Games
   release_date: '2026-05-19'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: r-type-tactics-i-ii-cosmos
   igdb_id: 225776
   name: R-Type Tactics I & II Cosmos
@@ -4051,14 +4051,14 @@
   publisher: Sega
   release_date: '2025-06-19'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: ratatan
   igdb_id: 259339
   name: Ratatan
   publisher: Game Source Entertainment
   release_date: '2026-10-15'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: ravenswatch
   igdb_id: 208417
   name: Ravenswatch
@@ -4186,8 +4186,8 @@
   name: Retrospace
   publisher: Kwalee
   release_date: '2026-10-01'
-  status: pending
-  last_checked_at: '2026-10-09'
+  status: completed
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: riichi-mahjong
   igdb_id: 403729
   name: Riichi Mahjong
@@ -4311,7 +4311,7 @@
   publisher: Lunch Money Games
   release_date: '2026-09-28'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: sea-of-stars
   igdb_id: 131890
   name: Sea of Stars
@@ -4407,7 +4407,7 @@
   publisher: EXNOA LLC / Spike Chunsoft
   release_date: '2025-11-27'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: sid-meier-s-civilization-vii
   igdb_id: 305006
   name: Sid Meier's Civilization VII
@@ -4456,7 +4456,7 @@
   publisher: Maximum Entertainment
   release_date: '2026-05-14'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-05T14:23:45+01:00'
 - title_id: snack-world-reloaded
   igdb_id: 397927
   name: 'Snack World: Reloaded'
@@ -4477,7 +4477,7 @@
   publisher: Focus Entertainment
   release_date: '2026-06-09'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: solarpunk
   igdb_id: 194950
   name: Solarpunk
@@ -4498,7 +4498,7 @@
   publisher: Sega
   release_date: '2026-06-23'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: sonic-pico-park
   igdb_id: 404714
   name: Sonic Pico Park
@@ -4561,7 +4561,7 @@
   publisher: THQ Nordic
   release_date: '2025-11-18'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: sprawl-zero
   igdb_id: 393036
   name: Sprawl Zero
@@ -4652,7 +4652,7 @@
   publisher: Chucklefish Games / ConcernedApe / 505 Games
   release_date: '2025-12-25'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: starsand-island
   igdb_id: 310885
   name: Starsand Island
@@ -4673,7 +4673,7 @@
   publisher: DotEmu
   release_date: '2026-03-16'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: steins-gate-re-boot
   igdb_id: 320972
   name: Steins;Gate Re:Boot
@@ -4694,7 +4694,7 @@
   publisher: Sony Interactive Entertainment
   release_date: '2026-11-05'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: stellar-freight-endless-horizon
   igdb_id: 395520
   name: 'Stellar Freight: Endless Horizon'
@@ -4847,7 +4847,7 @@
   publisher: Konami
   release_date: '2025-06-05'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: sushi-bar-moebius
   igdb_id: 289277
   name: 'Sushi Bar: Moebius'
@@ -4896,7 +4896,7 @@
   publisher: Bandai Namco Entertainment
   release_date: '2025-06-27'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: tamer-town
   igdb_id: 355839
   name: Tamer Town
@@ -4971,7 +4971,7 @@
   publisher: Ubisoft Entertainment
   release_date: '2026-10-08'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: the-duskbloods
   igdb_id: 338104
   name: The Duskbloods
@@ -4990,7 +4990,7 @@
   publisher: Bethesda Softworks
   release_date: '2026-08-11'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: the-elder-scrolls-v-skyrim-anniversary-edition
   igdb_id: 165192
   name: 'The Elder Scrolls V: Skyrim - Anniversary Edition'
@@ -5046,21 +5046,21 @@
   publisher: NIS America / Clouded Leopard Entertainment Inc. / Nihon Falcom
   release_date: '2026-01-15'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: the-legend-of-heroes-trails-from-zero
   igdb_id: 23322
   name: 'The Legend of Heroes: Trails from Zero'
   publisher: Nihon Falcom / NIS America
   release_date: '2026-09-10'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: the-legend-of-heroes-trails-to-azure
   igdb_id: 23323
   name: 'The Legend of Heroes: Trails to Azure'
   publisher: Nihon Falcom / NIS America
   release_date: '2026-09-10'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition
   igdb_id: 338072
   name: 'The Legend of Zelda: Breath of the Wild - Nintendo Switch 2 Edition'
@@ -5163,7 +5163,7 @@
     fields:
     - release_date
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: the-road-of-dust-and-sorrow
   igdb_id: 361053
   name: The Road of Dust and Sorrow
@@ -5186,7 +5186,7 @@
   publisher: Ubisoft Entertainment
   release_date: '2025-12-16'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: the-rumble-fish-2-nintendo-switch-2-edition
   igdb_id: 384186
   name: 'The Rumble Fish 2: Nintendo Switch 2 Edition'
@@ -5214,7 +5214,7 @@
   publisher: Raw Fury
   release_date: '2026-10-27'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: the-touryst-deluxe
   igdb_id: 368773
   name: 'The Touryst: Deluxe'
@@ -5228,21 +5228,21 @@
   publisher: Trailmark Games
   release_date: '2026-09-18'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: the-witch-s-bakery
   igdb_id: 278824
   name: The Witch's Bakery
   publisher: Sunny Lab Games
   release_date: '2026-10-14'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: the-witcher-3-wild-hunt-remastered
   igdb_id: 415005
   name: 'The Witcher 3: Wild Hunt Remastered'
   publisher: CD Projekt RED
   release_date: '2026-09-29'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: the-wolf-among-us-2
   igdb_id: 51523
   name: The Wolf Among Us 2
@@ -5388,7 +5388,7 @@
   publisher: GungHo Online Entertainment / Clouded Leopard Entertainment Inc.
   release_date: '2026-09-17'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: trine-6-together-in-time
   igdb_id: 404741
   name: 'Trine 6: Together in Time'
@@ -5402,7 +5402,7 @@
   publisher: Clear River Games
   release_date: '2026-07-30'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: tunic
   igdb_id: 23733
   name: Tunic
@@ -5458,7 +5458,7 @@
   publisher: Playstack
   release_date: '2026-07-27'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: uncanyon
   igdb_id: 416106
   name: Uncanyon
@@ -5521,7 +5521,7 @@
   publisher: NIS America, Inc.
   release_date: '2026-07-30'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: villion-code
   igdb_id: 387425
   name: Villion:Code
@@ -5535,14 +5535,14 @@
   publisher: Sega
   release_date: '2026-03-26'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: wanderstop
   igdb_id: 305019
   name: Wanderstop
   publisher: Annapurna Interactive
   release_date: '2026-06-23'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: warframe
   igdb_id: 2903
   name: Warframe
@@ -5556,7 +5556,7 @@
   publisher: Owlcat Games
   release_date: '2025-12-11'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: warhammer-40-000-space-marine-ii
   igdb_id: 185252
   name: 'Warhammer 40,000: Space Marine II'
@@ -5687,14 +5687,14 @@
   publisher: 2K
   release_date: '2026-03-06'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: xenoblade-chronicles-2-nintendo-switch-2-edition
   igdb_id: 405447
   name: 'Xenoblade Chronicles 2: Nintendo Switch 2 Edition'
   publisher: Nintendo
   release_date: '2026-07-30'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: xenoblade-chronicles-2-torna-the-golden-country
   igdb_id: 103340
   name: 'Xenoblade Chronicles 2: Torna - The Golden Country'
@@ -5708,14 +5708,14 @@
   publisher: Nintendo
   release_date: '2026-12-03'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: xenoblade-chronicles-x-definitive-edition
   igdb_id: 321048
   name: 'Xenoblade Chronicles X: Definitive Edition'
   publisher: Nintendo
   release_date: '2026-02-19'
   status: pending
-  last_checked_at: '2026-10-09'
+  last_checked_at: '2026-12-06T01:32:37+01:00'
 - title_id: xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition
   igdb_id: 405446
   name: 'Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition'

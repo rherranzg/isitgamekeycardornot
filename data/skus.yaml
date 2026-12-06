@@ -4740,11 +4740,15 @@
   release_date: "2026-11-06"  # (API) Algolia NA: releaseDate 2026-11-06 (caja del propio publisher), consultado el 09-10-2026
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 1.2
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (listado) aparece en la lista de Nintendo Everything de game-key cards
   source_url: "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/hasbro-games-junior-collection-switch-2/"  # (leída) ficha oficial de Nintendo US: "Game file size | 1.2 GB"
+      checked_at: "2026-12-05"
+      fields: ["size"]
   verified_at: "2026-09-17"
 
 # Hela: Of Mice & Magic: en Occidente la caja es solo la Harmony Edition (Knights Peak con Microids, "EU and US"),
@@ -5486,23 +5490,28 @@
       fields: ["release_date"]
   verified_at: "2026-10-14"
 
-# It Takes Two (EA): tiene edición física confirmada en Switch 2 (sale el 15-10-2026). EU sin cita del formato;
-# NA en game-key card según VideoGamesPlus.ca (09-10-2026). JP y KR, más abajo.
+# It Takes Two (EA): tiene edición física confirmada en Switch 2 (sale el 15-10-2026). EU en game-key card según la ficha de
+# la versión europea en toyorgame.com.sg (05-12-2026); NA en game-key card según VideoGamesPlus.ca (09-10-2026). JP y KR,
+# más abajo.
 - sku_id: "eu-it-takes-two-standard"
   title_id: "it-takes-two"
   region: "EU"
   edition: "standard"
   edition_name: null
-  distributor: null
-  release_date: null
-  format: "unknown"
+  distributor: "Electronic Arts"
+  release_date: "2026-10-15"
+  format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 37.0
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
-  verified_at: "2026-09-17"
+  evidence: "retailer_listing"  # (leída) toyorgame.com.sg: "NS2 It Takes Two (Game-Key Card)", variante "(EU) Standard Edition"
+  source_url: "https://toyorgame.com.sg/products/ns2-it-takes-two-game-key-card"
+  updates:
+    - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/It-Takes-Two-3222039.html"  # (API) Nintendo EU: dates_released_dts 2026-10-15, publisher "Electronic Arts", datasize_readable_txt "37.0 GB"; la caja NA y la KR salen el mismo día
+      checked_at: "2026-12-05"
+      fields: ["release_date", "distributor", "size"]
+  verified_at: "2026-12-05"
 - sku_id: "na-it-takes-two-standard"
   title_id: "it-takes-two"
   region: "NA"
@@ -5682,11 +5691,15 @@
   release_date: "2026-09-18"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 23.7
   includes_download_code: null
   ean: null
   evidence: "retailer_listing"  # (leída) videogamesplus.ca clasifica el producto bajo "Nintendo Switch 2 [Game-Key Cards]"
   source_url: "https://videogamesplus.ca/products/lego-batman-legacy-of-the-dark-knight-nintendo-switch-2-pre-order"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/lego-batman-legacy-of-the-dark-knight-switch-2/"  # (leída) ficha oficial de Nintendo US: "Game file size | 23.7 GB"
+      checked_at: "2026-12-05"
+      fields: ["size"]
   verified_at: "2026-09-17"
 
 # LEGO Batman: Legacy of the Dark Knight - Deluxe Edition: hay edición física en tiendas (Target, Best Buy,
@@ -6336,11 +6349,15 @@
   release_date: "2026-10-27"  # (leída) Nintendo Life: "Release Date | Nintendo Switch 2 | 27th Oct 2026"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 1.5
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) Nintendo Life: "Physical Release | Game-Key Card" y "Minecraft Nintendo Switch 2 (Game-Key Card) | $29.99 | £39.99"
   source_url: "https://www.nintendolife.com/games/nintendo-switch-2/minecraft"
+  updates:
+    - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Minecraft-3212505.html"  # (API) Nintendo EU: datasize_readable_txt "1.5 GB"
+      checked_at: "2026-12-05"
+      fields: ["size"]
   verified_at: "2026-09-18"
 - sku_id: "na-minecraft-standard"
   title_id: "minecraft"
@@ -6351,11 +6368,15 @@
   release_date: "2026-10-27"  # (leída) Nintendo Life: "Release Date | Nintendo Switch 2 | 27th Oct 2026"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 1.5
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) Nintendo Life: "Physical Release | Game-Key Card" y "Minecraft Nintendo Switch 2 (Game-Key Card) | $29.99 | £39.99"
   source_url: "https://www.nintendolife.com/games/nintendo-switch-2/minecraft"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/minecraft-switch-2/"  # (leída) ficha oficial de Nintendo US: "Game file size | 1.5 GB"
+      checked_at: "2026-12-05"
+      fields: ["size"]
   verified_at: "2026-09-18"
 
 # Minecraft Dungeons II (Mojang Studios / Xbox Game Studios): ficha de Nintendo Life confirma game-key card.
@@ -6398,11 +6419,15 @@
   release_date: "2026-09-29"  # (API) eu.json: dates_released_dts
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 6.1
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) nintendolife.com, guía de game-key cards: "Minecraft Dungeons II (Switch 2) | 29th Sep 2026 / Mojang"
   source_url: "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release"
+  updates:
+    - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Minecraft-Dungeons-II-3056370.html"  # (API) Nintendo EU: datasize_readable_txt "6.1 GB"
+      checked_at: "2026-12-05"
+      fields: ["size"]
   verified_at: "2026-09-24"
 
 # Minishoot' Adventures (Super Rare Games, SRG): nota de prensa propia, "full game on cartridge/disc - no download codes".
@@ -7493,7 +7518,7 @@
   region: "NA"
   edition: "standard"
   edition_name: null
-  distributor: null
+  distributor: "Nintendo"
   release_date: "2026-10-22"
   format: "full_cart"
   cart_size_gb: null
@@ -7502,13 +7527,17 @@
   ean: null
   evidence: "press_report"  # (leída) gametyrant.com: "No, the physical version of Nintendo Switch Sports Resort will not be a Game-Key Card. This means that the cartridge will have the actual game inside"
   source_url: "https://gametyrant.com/news/everything-you-need-to-know-about-nintendo-switch-sports-resort"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/nintendo-switch-sports-resort-switch-2/"  # (API) Nintendo of America: softwarePublisher "Nintendo"
+      checked_at: "2026-12-05"
+      fields: ["distributor"]
   verified_at: "2026-09-18"
 - sku_id: "eu-nintendo-switch-sports-resort-standard"
   title_id: "nintendo-switch-sports-resort"
   region: "EU"
   edition: "standard"
   edition_name: null
-  distributor: null
+  distributor: "Nintendo"  # (leída) nintendolife.com, guía de cartuchos completos: "22nd Oct 2026 / Nintendo"
   release_date: "2026-10-22"  # (API) Nintendo EU Solr: dates_released_dts
   format: "full_cart"
   cart_size_gb: null
@@ -7538,7 +7567,7 @@
   region: "KR"
   edition: "standard"
   edition_name: null
-  distributor: null
+  distributor: "Nintendo"
   release_date: "2026-10-22"  # (leída) Nintendo Korea: "발매일 2026년 10월 22일 (목)", 패키지 버전 68.000 wones; Danawa: "출시일: 2026.10.22."
   format: "full_cart"
   cart_size_gb: null
@@ -7547,6 +7576,10 @@
   ean: null
   evidence: "retailer_listing"  # (leída) Danawa: "닌텐도 스위치 스포츠 리조트 SWITCH2, 패키지칩"
   source_url: "https://prod.danawa.com/info/?pcode=124182561"
+  updates:
+    - url: "https://www.nintendo.com/kr/games/switch2/aacha/index.html"  # (API) Nintendo Corea: "Nintendo Switch Sports Resort", publisher "한국닌텐도", releaseDatePackage 2026-10-22
+      checked_at: "2026-12-05"
+      fields: ["distributor"]
   verified_at: "2026-09-24"
 - sku_id: "asia-nintendo-switch-sports-resort-standard"
   title_id: "nintendo-switch-sports-resort"
@@ -9647,7 +9680,7 @@
   region: "NA"
   edition: "standard"
   edition_name: null
-  distributor: null
+  distributor: "Shift Up"
   release_date: "2026-11-05"  # (leída) https://indigo-pearl.prezly.com/stellar-blade-complete-edition-confirms-november-5-release-date-on-nintendo-switch-2-unveils-new-trailer-and-bayonetta-collaboration: "simultaneous worldwide release date of 6 November 2026 at 00:00 KST/JST (5 November, 07:00 PST / 15:00 GMT)"; (API) Algolia NA: releaseDate 2026-11-05
   format: "full_cart"
   cart_size_gb: null
@@ -9656,6 +9689,10 @@
   ean: null
   evidence: "official"  # (leída) nota de prensa de SHIFT UP, investigado el 09-10-2026: "The game will be available physically and digitally at $59.99 / £54.99 / €59.99 / ¥7,980 / ₩69,800 MSRP. | Full game on cartridge | The physical version of Stellar Blade Complete Edition on Nintendo Switch 2 ships with the entire game data on the cartridge: no game-key card, no additional download required to play."
   source_url: "https://indigo-pearl.prezly.com/stellar-blade-complete-edition-confirms-november-5-release-date-on-nintendo-switch-2-unveils-new-trailer-and-bayonetta-collaboration"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/stellar-blade-complete-edition-switch-2/"  # (API) Algolia NA: "Stellar Blade™ Complete Edition", softwarePublisher "SHIFT UP"
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
   verified_at: "2026-10-09"
 - sku_id: "kr-stellar-blade-standard"
   title_id: "stellar-blade"
@@ -9841,11 +9878,15 @@
   release_date: "2026-10-08"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 58.5
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) nintendolife.com, guía de game-key cards: "Crew Motorfest (Switch 2) | 8th Oct 2026 / Ubisoft / Ubisoft Ivory Tower"
   source_url: "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release"
+  updates:
+    - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/The-Crew-Motorfest-3207575.html"  # (API) eu.json: "The Crew Motorfest", datasize_readable_txt "58.5 GB"
+      checked_at: "2026-12-06"
+      fields: ["size"]
   verified_at: "2026-09-19"
 - sku_id: "eu-the-legend-of-heroes-trails-beyond-the-horizon-standard"
   title_id: "the-legend-of-heroes-trails-beyond-the-horizon"
@@ -10235,7 +10276,7 @@
   edition: "standard"
   edition_name: null
   distributor: "THQ Nordic Japan"  # (leída) meisakugame, cabecera "【THQジャパン】"
-  release_date: null  # (API) search.nintendo.jp: sin ficha del juego base en Switch 2 (solo un DLC de TATSUJIN EXTREME)
+  release_date: "2026-07-30"
   format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
@@ -10243,6 +10284,10 @@
   ean: null
   evidence: "press_report"  # (leída) meisakugame: "TATSUJIN EXTREME | 2専 | -"
   source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000121870"  # (API) Nintendo Japón: "TATSUJIN EXTREME", sform BEE_DOWNLOADABLE (caja y descarga), sdate 2026.7.30, pprice 5940, maker "THQ Nordic ジャパン"
+      checked_at: "2026-12-06"
+      fields: ["release_date"]
   verified_at: "2026-10-09"
 - sku_id: "eu-xenoblade-chronicles-2-nintendo-switch-2-edition-standard"
   title_id: "xenoblade-chronicles-2-nintendo-switch-2-edition"
@@ -13229,7 +13274,7 @@
   region: "KR"
   edition: "standard"
   edition_name: null
-  distributor: null
+  distributor: "Sega"
   release_date: "2026-09-17"  # (leída) Danawa: "출시일: 2026.09.17."
   format: "game_key_card"
   cart_size_gb: null
@@ -13238,6 +13283,10 @@
   ean: null
   evidence: "retailer_listing"  # (leída) Danawa: "소닉 프론티어 디피니티브 에디션 SWITCH2, 패키지키카드"
   source_url: "https://prod.danawa.com/info/?pcode=122930897"
+  updates:
+    - url: "https://store.nintendo.co.kr/70010000108242"  # (API) Nintendo Corea: "소닉 프론티어 디피니티브 에디션", publisher "SEGA", category ["패키지 버전","다운로드 버전"]
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
   verified_at: "2026-09-24"
 # Sonic Racing CrossWorlds: cartucho completo en JP y KR.
 - sku_id: "jp-sonic-racing-crossworlds-standard"
@@ -14187,7 +14236,7 @@
   region: "KR"
   edition: "standard"
   edition_name: null
-  distributor: null
+  distributor: "Nintendo"
   release_date: "2025-10-16"  # (leída) Danawa: "출시일: 2025.10.16."
   format: "full_cart"
   cart_size_gb: null
@@ -14196,6 +14245,10 @@
   ean: null
   evidence: "retailer_listing"  # (leída) Danawa: "포켓몬 레전드 Z-A SWITCH2, 패키지칩"
   source_url: "https://prod.danawa.com/info/?pcode=96710822"
+  updates:
+    - url: "https://pokemonkorea.co.kr/legends_z-a"  # (API) Nintendo Corea: "Pokémon LEGENDS Z-A Nintendo Switch 2 Edition", publisher "한국닌텐도", category ["패키지 버전","다운로드 버전"]
+      checked_at: "2026-12-05"
+      fields: ["distributor"]
   verified_at: "2026-09-24"
 - sku_id: "asia-pokemon-legends-z-a-standard"
   title_id: "pokemon-legends-z-a"
@@ -15450,11 +15503,15 @@
   release_date: "2026-11-06"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 1.2
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) nintendolife.com, guía de game-key cards: "Hasbro Games Junior Collection (Switch 2) | 6th Nov 2026 / Outright Games / Casual Brothers"
   source_url: "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release"
+  updates:
+    - url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Hasbro-Games-Junior-Collection-3157482.html"  # (API) Nintendo EU: datasize_readable_txt "1.2 GB"
+      checked_at: "2026-12-05"
+      fields: ["size"]
   verified_at: "2026-10-09"
 
 # The Crew Motorfest: game-key card en NA (lista de Nintendo Everything) y en JP (meisakugame).
@@ -15467,11 +15524,15 @@
   release_date: "2026-10-08"  # (API) Algolia NA: releaseDate 2026-10-08 (caja del propio Ubisoft)
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 58.5
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) aparece en la lista de Nintendo Everything de game-key cards: "The Crew Motorfest"
   source_url: "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/the-crew-motorfest-switch-2/"  # (leída) ficha de Nintendo US: "Game file size | 58.5 GB"
+      checked_at: "2026-12-06"
+      fields: ["size"]
   verified_at: "2026-10-09"
 - sku_id: "jp-the-crew-motorfest-standard"
   title_id: "the-crew-motorfest"
@@ -15500,11 +15561,15 @@
   release_date: "2026-10-27"  # (API) Algolia NA: releaseDate 2026-10-27 (caja de NIS America)
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 5.4
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) aparece en la lista de Nintendo Everything de game-key cards: "Village in the Shade"
   source_url: "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/village-in-the-shade-switch-2/"  # (leída) ficha de Nintendo US: "Game file size | 5.4 GB"
+      checked_at: "2026-12-06"
+      fields: ["size"]
   verified_at: "2026-10-09"
 - sku_id: "jp-village-in-the-shade-standard"
   title_id: "village-in-the-shade"
@@ -15545,14 +15610,21 @@
   edition: "standard"
   edition_name: null
   distributor: "Sega"
-  release_date: null
+  release_date: "2026-06-23"
   format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 26.5
   includes_download_code: null
   ean: null
   evidence: "press_report"  # (leída) aparece en la lista de Nintendo Everything de game-key cards: "Sonic Frontiers: Definitive Edition"
   source_url: "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/"
+  updates:
+    - url: "https://www.nintendolife.com/games/nintendo-switch-2/sonic-frontiers-definitive-edition"  # (leída) ficha de Nintendo Life: "Physical Release | Game-Key Card | Release Date | Nintendo Switch 2 | 23rd Jun 2026 — $49.99"
+      checked_at: "2026-12-06"
+      fields: ["release_date"]
+    - url: "https://www.nintendo.com/us/store/products/sonic-frontiers-definitive-edition-switch-2/"  # (leída) ficha de Nintendo US: "Game file size | 26.5 GB"
+      checked_at: "2026-12-06"
+      fields: ["size"]
   verified_at: "2026-10-09"
 
 # Lies of P: Complete Edition: cartucho completo en EU (guía de cartuchos completos de Nintendo Life). Sin fecha de la caja.
@@ -17958,3 +18030,780 @@
       checked_at: "2026-12-05"
       fields: ["release_date"]
   verified_at: "2026-12-05"
+
+# Completado del 05-12-2026: cajas coreanas (API de Nintendo Corea, "패키지 버전") sin formato, porque Danawa sigue sin
+# poder leerse. La API no da la fecha de la caja salvo en LEGO Batman (releaseDatePackage).
+- sku_id: "kr-lego-batman-legacy-of-the-dark-knight-standard"
+  title_id: "lego-batman-legacy-of-the-dark-knight"
+  region: "KR"
+  edition: "standard"
+  edition_name: null
+  distributor: "WB Games"
+  release_date: "2026-09-18"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (API) Nintendo Corea: "LEGO® Batman™: 레거시 오브 더 다크나이트", category ["패키지 버전","다운로드 버전"]; Danawa no se pudo leer
+  source_url: null
+  updates:
+    - url: "https://store.nintendo.co.kr/70010000099708"  # (API) Nintendo Corea: publisher "WB Games", releaseDatePackage 2026-09-18
+      checked_at: "2026-12-05"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-05"
+- sku_id: "kr-minecraft-standard"
+  title_id: "minecraft"
+  region: "KR"
+  edition: "standard"
+  edition_name: null
+  distributor: "Mojang"
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (API) Nintendo Corea: "Minecraft", category ["패키지 버전","다운로드 버전"]; Danawa no se pudo leer
+  source_url: null
+  updates:
+    - url: "https://store.nintendo.co.kr/70010000119404"  # (API) Nintendo Corea: publisher "Mojang", sin releaseDatePackage
+      checked_at: "2026-12-05"
+      fields: ["distributor"]
+  verified_at: "2026-12-05"
+- sku_id: "kr-minecraft-dungeons-ii-standard"
+  title_id: "minecraft-dungeons-ii"
+  region: "KR"
+  edition: "standard"
+  edition_name: null
+  distributor: "Mojang"
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (API) Nintendo Corea: "Minecraft Dungeons II", category ["패키지 버전","다운로드 버전"]; Danawa no se pudo leer
+  source_url: null
+  updates:
+    - url: "https://store.nintendo.co.kr/70010000110909"  # (API) Nintendo Corea: publisher "Mojang", sin releaseDatePackage
+      checked_at: "2026-12-05"
+      fields: ["distributor"]
+  verified_at: "2026-12-05"
+- sku_id: "kr-ratatan-standard"
+  title_id: "ratatan"
+  region: "KR"
+  edition: "standard"
+  edition_name: null
+  distributor: "H2 Interactive"
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (API) Nintendo Corea: "라타탄 (RATATAN)", category ["패키지 버전","다운로드 버전"]; Danawa no se pudo leer
+  source_url: null
+  updates:
+    - url: "https://store.nintendo.co.kr/70010000127985"  # (API) Nintendo Corea: publisher "H2 INTERACTIVE", sin releaseDatePackage
+      checked_at: "2026-12-05"
+      fields: ["distributor"]
+  verified_at: "2026-12-05"
+
+# Completado del 05-12-2026: cajas asiáticas en toyorgame.com.sg (variante "(Asia) Standard Edition"). toyorgame solo marca la
+# key card en el título: Minecraft la lleva; Harvest Moon, LEGO Batman y Minecraft Dungeons II no, así que quedan sin formato.
+- sku_id: "asia-minecraft-standard"
+  title_id: "minecraft"
+  region: "ASIA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "retailer_listing"  # (leída) toyorgame.com.sg: "NS2 Minecraft (Game-Key Card)", variante "(Asia) Standard Edition"
+  source_url: "https://toyorgame.com.sg/products/ns2-minecraft"
+  verified_at: "2026-12-05"
+- sku_id: "asia-harvest-moon-echoes-of-teradea-standard"
+  title_id: "harvest-moon-echoes-of-teradea"
+  region: "ASIA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) toyorgame.com.sg (https://toyorgame.com.sg/products/ns2-harvest-moon-echoes-of-teradea): "NS2 Harvest Moon: Echoes of Teradea (M18)", variante "(Asia) Standard Edition", sin marca de formato
+  source_url: null
+  verified_at: "2026-12-05"
+- sku_id: "asia-lego-batman-legacy-of-the-dark-knight-standard"
+  title_id: "lego-batman-legacy-of-the-dark-knight"
+  region: "ASIA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) toyorgame.com.sg (https://toyorgame.com.sg/products/ns2-lego-batman-legacy-of-the-dark-knight): "NS2 LEGO Batman: Legacy of the Dark Knight", variante "(Asia) Standard Edition", sin marca de formato
+  source_url: null
+  verified_at: "2026-12-05"
+- sku_id: "asia-minecraft-dungeons-ii-standard"
+  title_id: "minecraft-dungeons-ii"
+  region: "ASIA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) toyorgame.com.sg (https://toyorgame.com.sg/products/ns2-minecraft-dungeons-ii): "NS2 Minecraft Dungeons II", variante "(Asia) Standard Edition", sin marca de formato
+  source_url: null
+  verified_at: "2026-12-05"
+
+# RAIDOU Remastered en NA: game-key card según la ficha de la versión estadounidense en toyorgame.com.sg (05-12-2026).
+- sku_id: "na-raidou-remastered-the-mystery-of-the-soulless-army-standard"
+  title_id: "raidou-remastered-the-mystery-of-the-soulless-army"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "retailer_listing"  # (leída) toyorgame.com.sg: "NS2 RAIDOU Remastered: The Mystery of the Soulless Army (NC16) (Game-Key Card)", variante "(US) Standard Edition"
+  source_url: "https://toyorgame.com.sg/products/ns2-raidou-remastered-the-mystery-of-the-soulless-army"
+  verified_at: "2026-12-05"
+
+# Shuten Order en Japón ("終天教団 Nintendo Switch 2 Edition", DMM GAMES): cartucho completo con los datos de las dos consolas
+# (meisakugame "12兼"), el 23-04-2026. En NA, caja de PM Studios el mismo día, sin formato. (leída) RPG Site: "Spike
+# Chunsoft has confirmed that they will release physical packages of the Switch 1 and 2 versions in North America, as well
+# as Switch 2 for Europe through Reef Entertainment, on the same day."
+- sku_id: "jp-shuten-order-standard"
+  title_id: "shuten-order"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "DMM GAMES"  # (leída) meisakugame, cabecera 【DMM GAMES】
+  release_date: "2026-04-23"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) meisakugame, 【DMM GAMES】: "終天教団 SW2 Edition | 12兼"
+  source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000110087"  # (API) Nintendo Japón: "終天教団 Nintendo Switch 2 Edition", entrada BEE_CARD (id 70010000110087-2), sdate 2026.4.23, pprice 7310, maker "DMM GAMES"
+      checked_at: "2026-12-05"
+      fields: ["release_date"]
+  verified_at: "2026-12-05"
+- sku_id: "na-shuten-order-standard"
+  title_id: "shuten-order"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "PM Studios"
+  release_date: "2026-04-23"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"
+  source_url: null
+  updates:
+    - url: "https://www.rpgsite.net/news/19268-shuten-order-nintendo-switch-2-edition-physical-release-date-north-america-japan-europe-english"  # (leída) RPG Site: "will be released on April 23, 2026. | The physical edition of Shuten Order for Nintendo Switch 2 and Nintendo Switch will be distributed in North America by PM Studios."
+      checked_at: "2026-12-05"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-05"
+
+# ---------------------------------------------------------------------------------------------------------
+# Tanda del 2026-12-06: los 30 `pending` más antiguos (SnowRunner … Xenoblade Chronicles X). NA con la ficha de
+# Nintendo Life (campo "Physical Release" y fila de la caja con $) o la lista de game-key cards de Nintendo Everything;
+# KR con el listado de Nintendo Corea ("패키지 버전"; Danawa no se pudo leer); ASIA con toyorgame (variante "(Asia)").
+# ---------------------------------------------------------------------------------------------------------
+# SnowRunner, SpongeBob, Trails beyond the Horizon, Trails from Zero, Trails to Azure, The Rogue Prince of Persia,
+# The Walking Dead: Streets of Survival, The Witch's Bakery y WWE 2K26: game-key card en NA (ficha de Nintendo Life).
+- sku_id: "na-snowrunner-standard"
+  title_id: "snowrunner"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Focus Entertainment"
+  release_date: "2026-06-09"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 48.9
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Game-Key Card | Release Date | Nintendo Switch 2 | ... 9th Jun 2026 — $39.99"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/snowrunner"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/snowrunner-switch-2/"  # (API) Algolia NA: softwarePublisher "Focus Entertainment"; (leída) ficha de Nintendo US: "Game file size | 48.9 GB"
+      checked_at: "2026-12-06"
+      fields: ["distributor", "size"]
+  verified_at: "2026-12-06"
+- sku_id: "na-spongebob-squarepants-titans-of-the-tide-standard"
+  title_id: "spongebob-squarepants-titans-of-the-tide"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "THQ Nordic"
+  release_date: "2025-11-18"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 8.3
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Game-Key Card | Release Date | Nintendo Switch 2 | 18th Nov 2025 — $39.99"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/spongebob-squarepants-titans-of-the-tide"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/spongebob-squarepants-titans-of-the-tide-switch-2/"  # (API) Algolia NA: softwarePublisher "THQ Nordic"; (leída) ficha de Nintendo US: "Game file size | 8.3 GB"
+      checked_at: "2026-12-06"
+      fields: ["distributor", "size"]
+  verified_at: "2026-12-06"
+- sku_id: "na-the-legend-of-heroes-trails-beyond-the-horizon-standard"
+  title_id: "the-legend-of-heroes-trails-beyond-the-horizon"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "NIS America"
+  release_date: "2026-01-15"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 25.6
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Game-Key Card | Release Date | Nintendo Switch 2 | 15th Jan 2026 — $69.99"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/legend-of-heroes-trails-beyond-the-horizon"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/the-legend-of-heroes-trails-beyond-the-horizon-switch-2/"  # (API) Algolia NA: softwarePublisher "NIS America"; (leída) ficha de Nintendo US: "Game file size | 25.6 GB"
+      checked_at: "2026-12-06"
+      fields: ["distributor", "size"]
+  verified_at: "2026-12-06"
+- sku_id: "na-the-legend-of-heroes-trails-from-zero-standard"
+  title_id: "the-legend-of-heroes-trails-from-zero"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "NIS America"
+  release_date: "2026-09-10"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 3.2
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Game-Key Card | Release Date | Nintendo Switch 2 | 10th Sep 2026 — $39.99"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/legend-of-heroes-trails-from-zero"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/the-legend-of-heroes-trails-from-zero-switch-2/"  # (API) Algolia NA: softwarePublisher "NIS America"; (leída) ficha de Nintendo US: "Game file size | 3.2 GB"
+      checked_at: "2026-12-06"
+      fields: ["distributor", "size"]
+  verified_at: "2026-12-06"
+- sku_id: "na-the-legend-of-heroes-trails-to-azure-standard"
+  title_id: "the-legend-of-heroes-trails-to-azure"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "NIS America"
+  release_date: "2026-09-10"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 6.1
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Game-Key Card | Release Date | Nintendo Switch 2 | 10th Sep 2026 — $39.99"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/legend-of-heroes-trails-to-azure"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/the-legend-of-heroes-trails-to-azure-switch-2/"  # (API) Algolia NA: softwarePublisher "NIS America"; (leída) ficha de Nintendo US: "Game file size | 6.1 GB"
+      checked_at: "2026-12-06"
+      fields: ["distributor", "size"]
+  verified_at: "2026-12-06"
+- sku_id: "na-the-rogue-prince-of-persia-standard"
+  title_id: "the-rogue-prince-of-persia"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Ubisoft"
+  release_date: "2026-04-10"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Game-Key Card | Release Date | Nintendo eShop | 16th Dec 2025 — $29.99 | ... | Nintendo Switch 2 | 10th Apr 2026" (la caja sale después que la descarga); la ficha US dice "Edition | Digital" y no da el tamaño
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/rogue-prince-of-persia"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/the-rogue-prince-of-persia-switch-2/"  # (API) Algolia NA: softwarePublisher "Ubisoft"
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "na-the-walking-dead-streets-of-survival-standard"
+  title_id: "the-walking-dead-streets-of-survival"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Trailmark Games"
+  release_date: "2026-10-02"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Game-Key Card | Release Date | Nintendo Switch 2 | 2nd Oct 2026 — $29.99 | ... | Nintendo eShop | 18th Sep 2026 — $19.99"; la ficha US llega sin texto (sin tamaño)
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/walking_dead_streets_of_survival"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/the-walking-dead-streets-of-survival-switch-2/"  # (API) Algolia NA: softwarePublisher "Trailmark Games"
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "na-the-witch-s-bakery-standard"
+  title_id: "the-witch-s-bakery"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Silver Lining Interactive"
+  release_date: "2026-10-14"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 2.9
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Game-Key Card | Release Date | Nintendo Switch 2 | 14th Oct 2026 — $34.99"; también toyorgame (importación): "NS2 The Witch's Bakery (Game-Key Card) (M18)", variante "(US) Standard Edition"; la ficha US dice "Edition | Digital"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/witchs-bakery"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/the-witchs-bakery-switch-2/"  # (API) Algolia NA: softwarePublisher "Silver Lining Interactive"; (leída) ficha de Nintendo US: "Game file size | 2.9 GB"
+      checked_at: "2026-12-06"
+      fields: ["distributor", "size"]
+  verified_at: "2026-12-06"
+- sku_id: "na-wwe-2k26-standard"
+  title_id: "wwe-2k26"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "2K"
+  release_date: "2026-03-13"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 90.6
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Game-Key Card | Release Date | Nintendo Switch 2 | 13th Mar 2026 — $69.99"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/wwe-2k26"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/wwe-2k26-standard-edition-switch-2/"  # (API) Algolia NA: softwarePublisher "2K"; (leída) ficha de Nintendo US: "Game file size | 90.6 GB"
+      checked_at: "2026-12-06"
+      fields: ["distributor", "size"]
+  verified_at: "2026-12-06"
+# Starship Troopers: Ultimate Bug War!: game-key card en NA (lista de Nintendo Everything). La ficha de Nintendo Life solo trae las
+# filas de la eShop y la ficha US llega sin texto: sin fecha ni tamaño de la caja.
+- sku_id: "na-starship-troopers-ultimate-bug-war-standard"
+  title_id: "starship-troopers-ultimate-bug-war"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Dotemu"
+  release_date: null
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) aparece en la lista de Nintendo Everything de game-key cards: "Starship Troopers: Ultimate Bug War"
+  source_url: "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/starship-troopers-ultimate-bug-war-switch-2/"  # (API) Algolia NA: softwarePublisher "Dotemu"
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
+  verified_at: "2026-12-06"
+# Oblivion Remastered, Trails in the Sky 2nd Chapter, Truxton Extreme y Xenoblade Chronicles 2, 3 y X: cartucho completo en NA
+# (ficha de Nintendo Life, "Standard Game Card" con la fila de la caja en $).
+- sku_id: "na-the-elder-scrolls-iv-oblivion-remastered-standard"
+  title_id: "the-elder-scrolls-iv-oblivion-remastered"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Bethesda Softworks"
+  release_date: "2026-08-11"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Standard Game Card | Release Date | Nintendo Switch 2 | 11th Aug 2026 — $49.99"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/elder_scrolls_iv_oblivion_remastered"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/the-elder-scrolls-iv-oblivion-remastered-switch-2/"  # (API) Algolia NA: softwarePublisher "Bethesda"
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "na-trails-in-the-sky-2nd-chapter-standard"
+  title_id: "trails-in-the-sky-2nd-chapter"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "GungHo America"
+  release_date: "2026-09-17"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Standard Game Card | Release Date | Nintendo Switch 2 | 17th Sep 2026 — $64.99"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/trails-in-the-sky-2nd-chapter-nintendo-switch-2-edition"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/trails-in-the-sky-2nd-chapter-nintendo-switch-2-edition-switch-2/"  # (API) Algolia NA: softwarePublisher "GungHo America"
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "na-truxton-extreme-standard"
+  title_id: "truxton-extreme"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Clear River Games"
+  release_date: "2026-07-30"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Standard Game Card | Release Date | Nintendo Switch 2 | 30th Jul 2026 — $49.99 | Nintendo eShop | 30th Jul 2026 — $24.99"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/truxton-extreme"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/truxton-extreme-switch-2/"  # (API) Algolia NA: softwarePublisher "Clear River Games"
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "na-xenoblade-chronicles-2-nintendo-switch-2-edition-standard"
+  title_id: "xenoblade-chronicles-2-nintendo-switch-2-edition"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nintendo"
+  release_date: "2026-10-01"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Standard Game Card | Release Date | Nintendo eShop | 30th Jul 2026 | ... | Nintendo Switch 2 | 1st Oct 2026"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/xenoblade-chronicles-2-nintendo-switch-2-edition"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/xenoblade-chronicles-2-nintendo-switch-2-edition-switch-2/"  # (API) Algolia NA: softwarePublisher "Nintendo"
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "na-xenoblade-chronicles-3-nintendo-switch-2-edition-standard"
+  title_id: "xenoblade-chronicles-3-nintendo-switch-2-edition"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nintendo"
+  release_date: "2026-12-03"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Standard Game Card | Release Date | Nintendo Switch 2 | 3rd Dec 2026 — $69.99"; lista de reservas de EE. UU. del 29-11-2026: "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition – December 3 – Amazon, Best Buy, GameStop"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/xenoblade-chronicles-3-nintendo-switch-2-edition"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/xenoblade-chronicles-3-nintendo-switch-2-edition-switch-2/"  # (API) Algolia NA: softwarePublisher "Nintendo"
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "na-xenoblade-chronicles-x-definitive-edition-standard"
+  title_id: "xenoblade-chronicles-x-definitive-edition"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nintendo"
+  release_date: "2026-04-16"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de Nintendo Life: "Physical Release | Standard Game Card | Release Date | Nintendo eShop | 19th Feb 2026 — $64.99 | ... | Nintendo Switch 2 | 16th Apr 2026 — $64.99"
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-switch-2/"  # (API) Algolia NA: softwarePublisher "Nintendo"
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
+  verified_at: "2026-12-06"
+# Cajas coreanas sin cita del formato (Nintendo Corea las marca con "패키지 버전"; Danawa no se pudo leer).
+- sku_id: "kr-xenoblade-chronicles-2-nintendo-switch-2-edition-standard"
+  title_id: "xenoblade-chronicles-2-nintendo-switch-2-edition"
+  region: "KR"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nintendo"
+  release_date: "2026-10-01"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (API) Nintendo Corea: "제노블레이드 크로니클스 2 Nintendo Switch 2 Edition", category ["패키지 버전","다운로드 버전"]; Danawa no se pudo leer
+  source_url: null
+  updates:
+    - url: "https://store.nintendo.co.kr/70010000122693"  # (API) Nintendo Corea: publisher "한국닌텐도", releaseDatePackage 2026-10-01
+      checked_at: "2026-12-06"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "kr-xenoblade-chronicles-3-nintendo-switch-2-edition-standard"
+  title_id: "xenoblade-chronicles-3-nintendo-switch-2-edition"
+  region: "KR"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nintendo"
+  release_date: "2026-12-03"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (API) Nintendo Corea: "제노블레이드 크로니클스 3 Nintendo Switch 2 Edition", category ["패키지 버전","다운로드 버전"]; Danawa no se pudo leer
+  source_url: null
+  updates:
+    - url: "https://store.nintendo.co.kr/70050000075169"  # (API) Nintendo Corea: publisher "한국닌텐도", releaseDatePackage 2026-12-03
+      checked_at: "2026-12-06"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "kr-xenoblade-chronicles-x-definitive-edition-standard"
+  title_id: "xenoblade-chronicles-x-definitive-edition"
+  region: "KR"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nintendo"
+  release_date: "2026-04-16"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (API) Nintendo Corea: "제노블레이드 크로니클스 크로스 디피니티브 에디션 Nintendo Switch 2 Edition", category ["패키지 버전","다운로드 버전"]; Danawa no se pudo leer
+  source_url: null
+  updates:
+    - url: "https://store.nintendo.co.kr/70010000116671"  # (API) Nintendo Corea: publisher "한국닌텐도", releaseDatePackage 2026-04-16
+      checked_at: "2026-12-06"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "kr-the-crew-motorfest-standard"
+  title_id: "the-crew-motorfest"
+  region: "KR"
+  edition: "standard"
+  edition_name: null
+  distributor: "Ubisoft"
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (API) Nintendo Corea: "The Crew Motorfest", category ["패키지 버전","다운로드 버전"], sin releaseDatePackage; Danawa no se pudo leer
+  source_url: null
+  updates:
+    - url: "https://store.nintendo.co.kr/70010000100035"  # (API) Nintendo Corea: publisher "Ubisoft"
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
+  verified_at: "2026-12-06"
+# Cajas asiáticas sin cita del formato (toyorgame, variante "(Asia)", que no marca el cartucho completo). Fecha y
+# distribuidora de los Xenoblade, del listado de Nintendo Hong Kong ("盒裝版").
+- sku_id: "asia-xenoblade-chronicles-2-nintendo-switch-2-edition-standard"
+  title_id: "xenoblade-chronicles-2-nintendo-switch-2-edition"
+  region: "ASIA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nintendo"
+  release_date: "2026-10-01"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) toyorgame.com.sg (https://toyorgame.com.sg/products/ns2-xenoblade-chronicles-2-nintendo-switch-2-edition): "NS2 Xenoblade Chronicles 2 - Nintendo Switch 2 Edition", variante "(Asia) Standard Edition", sin marca de formato
+  source_url: null
+  updates:
+    - url: "https://www.nintendo.com/hk/search?k=%E7%95%B0%E5%BA%A6%E7%A5%9E%E5%8A%8D2"  # (API) Nintendo Hong Kong: "異度神劍2 Nintendo Switch 2 Edition", category ["盒裝版","下載版"], publisher "Nintendo", releaseDatePackage 2026-10-01
+      checked_at: "2026-12-06"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "asia-xenoblade-chronicles-3-nintendo-switch-2-edition-standard"
+  title_id: "xenoblade-chronicles-3-nintendo-switch-2-edition"
+  region: "ASIA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nintendo"
+  release_date: "2026-12-03"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) toyorgame.com.sg (https://toyorgame.com.sg/products/ns2-xenoblade-chronicles-3-nintendo-switch-2-edition): "NS2 Xenoblade Chronicles 3: Nintendo Switch 2 Edition (NC16)", variante "(Asia) Standard Edition", sin marca de formato
+  source_url: null
+  updates:
+    - url: "https://www.nintendo.com/hk/search?k=%E7%95%B0%E5%BA%A6%E7%A5%9E%E5%8A%8D3"  # (API) Nintendo Hong Kong: "異度神劍3 Nintendo Switch 2 Edition", category ["盒裝版","下載版"], publisher "Nintendo", releaseDatePackage 2026-12-03
+      checked_at: "2026-12-06"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "asia-xenoblade-chronicles-x-definitive-edition-standard"
+  title_id: "xenoblade-chronicles-x-definitive-edition"
+  region: "ASIA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nintendo"
+  release_date: "2026-04-16"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) toyorgame.com.sg (https://toyorgame.com.sg/products/ns2-xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition): "NS2 Xenoblade Chronicles X: Definitive Edition - Nintendo Switch 2 Edition", variante "(Asia) Standard Edition", sin marca de formato
+  source_url: null
+  updates:
+    - url: "https://www.nintendo.com/hk/games/switch2/bas6a/index.html"  # (API) Nintendo Hong Kong: "異度神劍X 終極版 Nintendo Switch 2 Edition", category ["盒裝版","下載版"], publisher "Nintendo", releaseDatePackage 2026-04-16
+      checked_at: "2026-12-06"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "asia-tamagotchi-plaza-nintendo-switch-2-edition-standard"
+  title_id: "tamagotchi-plaza-nintendo-switch-2-edition"
+  region: "ASIA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) toyorgame.com.sg (https://toyorgame.com.sg/products/ns2-tamagotchi-plaza-nintendo-switch-2-edition): "NS2 Tamagotchi Plaza - Nintendo Switch 2 Edition", variante "(Asia) Standard Edition", sin marca de formato
+  source_url: null
+  verified_at: "2026-12-06"
+# The Elder Scrolls IV: Oblivion Remastered: la caja de Japón y la de Asia son la Deluxe Edition. JP en cartucho completo
+# (meisakugame); ASIA sin cita del formato.
+- sku_id: "jp-the-elder-scrolls-iv-oblivion-remastered-deluxe"
+  title_id: "the-elder-scrolls-iv-oblivion-remastered"
+  region: "JP"
+  edition: "deluxe"
+  edition_name: "Deluxe Edition"
+  distributor: "Bethesda Softworks"
+  release_date: "2026-08-11"
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) meisakugame, 【Microsoft】: "The Elder Scrolls IV: Oblivion Remastered - Deluxe Edition | 2専"
+  source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000103531"  # (API) Nintendo Japón: "The Elder Scrolls IV: Oblivion Remastered", entrada BEE_CARD (id 70010000103531-2), sdate 2026.8.11, pprice 6050, maker "ベセスダ・ソフトワークス"
+      checked_at: "2026-12-06"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "asia-the-elder-scrolls-iv-oblivion-remastered-deluxe"
+  title_id: "the-elder-scrolls-iv-oblivion-remastered"
+  region: "ASIA"
+  edition: "deluxe"
+  edition_name: "Deluxe Edition"
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) toyorgame.com.sg (https://toyorgame.com.sg/products/ns2-the-elder-scrolls-iv-oblivion-remastered-deluxe-edition): "NS2 The Elder Scrolls IV: Oblivion Remastered [Deluxe Edition]", variante "(Asia) Deluxe Edition", sin marca de formato
+  source_url: null
+  verified_at: "2026-12-06"
+# Village in the Shade: Deluxe Edition NA en game-key card (toyorgame, importación de EE. UU.).
+- sku_id: "na-village-in-the-shade-deluxe"
+  title_id: "village-in-the-shade"
+  region: "NA"
+  edition: "deluxe"
+  edition_name: "Deluxe Edition"
+  distributor: null
+  release_date: null
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "retailer_listing"  # (leída) toyorgame.com.sg: "NS2 Village in the Shade [Deluxe Edition] (Game-Key Card) (NC16)", variante "(US) Deluxe Edition"
+  source_url: "https://toyorgame.com.sg/products/ns2-village-in-the-shade-deluxe-edition-game-key-card"
+  verified_at: "2026-12-06"
+# Virtua Fighter 5 R.E.V.O. World Stage: la caja NA es la 30th Anniversary Edition (título de Best Buy en el buscador, que no
+# se deja abrir), sin cita del formato. La ficha US de la edición estándar dice "Edition | Digital".
+- sku_id: "na-virtua-fighter-5-r-e-v-o-deluxe"
+  title_id: "virtua-fighter-5-r-e-v-o"
+  region: "NA"
+  edition: "deluxe"
+  edition_name: "30th Anniversary Edition"
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (listado) Best Buy (https://www.bestbuy.com/product/virtua-fighter-5-r-e-v-o-world-stage-30th-anniversary-edition-nintendo-switch-2/J7JHG52GKQ): "Virtua Fighter 5 R.E.V.O. World Stage 30th Anniversary Edition - Nintendo Switch 2"
+  source_url: null
+  verified_at: "2026-12-06"
+# Wanderstop y Unbeatable: caja europea sin cita del formato.
+- sku_id: "eu-wanderstop-standard"
+  title_id: "wanderstop"
+  region: "EU"
+  edition: "standard"
+  edition_name: null
+  distributor: "iam8bit"
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: "5056635628688"
+  evidence: "unconfirmed"  # (leída) DataBlitz (https://ecommerce.datablitz.com.ph/products/nintendo-switch-2-wanderstop-eng-eu): "Nintendo Switch 2 Wanderstop (Eng/EU)", vendor "iam8bit", barcode "5056635628688"; sin formato ni fecha
+  source_url: null
+  updates:
+    - url: "https://ecommerce.datablitz.com.ph/products/nintendo-switch-2-wanderstop-eng-eu"  # (leída) DataBlitz: vendor "iam8bit"
+      checked_at: "2026-12-06"
+      fields: ["distributor"]
+  verified_at: "2026-12-06"
+- sku_id: "eu-unbeatable-deluxe"
+  title_id: "unbeatable"
+  region: "EU"
+  edition: "deluxe"
+  edition_name: "Breakout Edition"
+  distributor: null
+  release_date: "2026-10-30"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) Noisy Pixel: "iam8bit and Playstack have opened pre-orders for the UNBEATABLE Breakout Edition , bringing a physical version ... to PlayStation 5, Xbox Series X | S, and Nintendo Switch 2 ahead of its worldwide retail launch on October 30, 2026"; sin distribuidora europea ni formato (la ficha de iam8bit "Full Game on Cartridge" es la de su tienda de EE. UU.)
+  source_url: null
+  updates:
+    - url: "https://noisypixel.net/unbeatable-breakout-edition-physical-release-ps5-xbox-switch-2/"  # (leída) Noisy Pixel: "worldwide retail launch on October 30, 2026"
+      checked_at: "2026-12-06"
+      fields: ["release_date"]
+  verified_at: "2026-12-06"
