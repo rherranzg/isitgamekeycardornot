@@ -561,9 +561,9 @@
   checked_at: "2026-10-21"
 - title_id: "cassette-beasts-2002"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: sin anuncio de caja (la del primer juego, de Super Rare Games, es de Switch 1); sale en marzo de 2027
-  source_url: null
-  checked_at: "2026-10-21"
+  evidence: "press_report"  # (leída) Nintendo Insider, 08-12-2026: "Cassette Beasts 2002 will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 4 March 2027."
+  source_url: "https://www.nintendo-insider.com/cassette-beasts-2002-release-date-nintendo-switch-2/"
+  checked_at: "2026-12-16"
 - title_id: "cozy-grove"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Cozy Grove – Nintendo Switch™ 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "Cozy Grove – Nintendo Switch 2 Edition", icode A2FKC, sdate "2026.3.12", sform BEE_DL, pprice: null; sin fila en meisakugame; Danawa sin caja de Switch 2; toyorgame y VideoGamesPlus.ca, ninguna
@@ -2153,7 +2153,7 @@
   has_physical_release: false
   evidence: "press_report"  # (leída) Nintendo Insider: "MECHBORN will be released digitally on the Nintendo eShop for Nintendo Switch 2 and Nintendo Switch worldwide in late 2026."
   source_url: "https://www.nintendo-insider.com/slay-kaiju-in-mechborn-on-nintendo-switch-2/"
-  checked_at: "2026-10-13"
+  checked_at: "2026-12-16"
 - title_id: "n-plus-infinity-times-two"
   has_physical_release: false
   evidence: "press_report"  # (leída) Nintendo Insider: "N Plus Infinity Times Two will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide in 2027."
@@ -3200,3 +3200,64 @@
   evidence: "official"  # (leída) ficha de Nintendo US: "Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | ... | Edition | Digital"; Bandai Namco lo publica sin distribuidor externo en NA
   source_url: "https://www.nintendo.com/us/store/products/tamagotchi-plaza-nintendo-switch-2-edition-switch-2/"
   checked_at: "2026-12-06"
+# Novedades del 06-12 al 16-12-2026.
+- title_id: "acornia-mirror-worlds"
+  has_physical_release: false
+  evidence: "press_report"  # (leída) Nintendo Insider, 08-12-2026: "Acornia: Mirror Worlds will be released digitally on the Nintendo eShop for Nintendo Switch 2 on 4 March 2027."
+  source_url: "https://www.nintendo-insider.com/cosy-shop-sim-dungeon-crawler-acornia-mirror-worlds-sets-switch-2-release-date/"
+  checked_at: "2026-12-16"
+- title_id: "storyteller"
+  has_physical_release: false
+  evidence: "press_report"  # (leída) Nintendo Everything, 09-12-2026: "Storyteller: Special Edition has been announced for Nintendo Switch 2. Look for it on January 20, 2027. ... The game will be sold as a digital download."
+  source_url: "https://nintendoeverything.com/storyteller-special-edition-heading-to-nintendo-switch-2/"
+  checked_at: "2026-12-16"
+- title_id: "arcade-archives-2-front-line"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Arcade Archives 2 FRONT LINE | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 フロントライン", sform BEE_DL, sdate "2026.12.10", pprice null
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-front-line-switch-2/"
+  checked_at: "2026-12-16"
+- title_id: "arcade-archives-2-space-chaser"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Arcade Archives 2 SPACE CHASER | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 スペースチェイサー", sform BEE_DL, sdate "2026.12.10", pprice null
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-space-chaser-switch-2/"
+  checked_at: "2026-12-16"
+- title_id: "warhammer-40-000-boltgun"
+  has_physical_release: false
+  evidence: "press_report"  # (leída) Nintendo Everything, 14-10-2026: "Focus Entertainment and Auroch Digital just dropped a new Nintendo Switch 2 version of Warhammer 40,000: Boltgun. You can find it as a digital download."; la caja de 2023 es de Switch 1; (API) search.nintendo.jp: sform BEE_DL, pprice null
+  source_url: "https://nintendoeverything.com/warhammer-40000-boltgun-just-got-a-nintendo-switch-2-version/"
+  checked_at: "2026-12-16"
+- title_id: "soma"
+  has_physical_release: false
+  evidence: "unconfirmed"  # (leída) https://www.relyonhorror.com/latest-news/soma-10th-anniversary-collectors-edition-and-physical-edition-revealed: la Collector's de Kickstarter trae un "16 GB cart containing full SOMA game for Nintendo Switch, Switch 2 compatible" (cartucho de Switch 1); "a regular physical edition of SOMA will be available for the Switch and Switch 2" sin decir si hay cartucho propio de Switch 2; (API) search.nintendo.jp: "SOMA - Nintendo Switch 2 Edition", sform BEE_DL, pprice null
+  source_url: null
+  checked_at: "2026-12-16"
+- title_id: "parasocial"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "PARASOCIAL | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/parasocial-switch-2/"
+  checked_at: "2026-12-16"
+- title_id: "parasocial"
+  has_physical_release: false
+  region: "JP"
+  evidence: "official"  # (API) search.nintendo.jp: "パラソーシャル", maker "レジスタ", sform BEE_DL, sdate "2026.11.12", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://store-jp.nintendo.com/item/software/D70010000139038"
+  checked_at: "2026-12-16"
+- title_id: "alphadia-f"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | ... | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/alphadia-f-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-16"
+- title_id: "alphadia-f"
+  has_physical_release: false
+  region: "JP"
+  evidence: "official"  # (API) search.nintendo.jp: "アルファディアF Nintendo Switch 2 Edition", maker "ケムコ", sform BEE_DL, sdate "2026.12.11", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://store-jp.nintendo.com/item/software/D70010000142144"
+  checked_at: "2026-12-16"
+- title_id: "brew-dash"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Brew & Dash | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/brew-and-dash-switch-2/"
+  checked_at: "2026-12-16"

@@ -25,10 +25,11 @@ NA_HEADERS = {
     "X-Algolia-Application-Id": "U3B6GR4UA3",
     "X-Algolia-API-Key": "a29c6927638bfd8cee23993e51e721c9",
 }
-# Games only: single DLC, bundles and upgrade packs are left out (the latter by isUpgrade, client side).
+# Games only: single DLC, bundles and upgrade packs are left out. Upgrade packs are filtered on the server
+# (topLevelFilters, to stay under the Algolia limit) and again by isUpgrade, client side.
 NA_FILTER = (
     'corePlatforms:"Nintendo Switch 2" AND NOT dlcType:"Individual" AND NOT dlcType:"Bundle" '
-    'AND NOT dlcType:"ROM Bundle"'
+    'AND NOT dlcType:"ROM Bundle" AND NOT topLevelFilters:"Upgrade pack"'
 )
 NA_HITS_PER_PAGE = 500
 # Algolia never returns more than 1000 hits for one query: beyond that the filter must be split.

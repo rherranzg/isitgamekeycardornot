@@ -2188,18 +2188,18 @@
   edition_name: null
   distributor: "Marvelous"
   release_date: null
-  format: "unknown"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (API) Nintendo Corea: "DAEMON X MACHINA TITANIC SCION", category ["패키지 버전","다운로드 버전","체험판"]; Danawa sin resultado
-  source_url: null
+  evidence: "retailer_listing"  # (leída) Enuri: "마벨러스 엔터테인먼트 데몬 엑스 마키나 타이타닉 사이언 [SWITCH2, 패키지키카드]"; tiendas sin importación ("isOverseas":false), p. ej. "닌텐도 스위치2 데몬 엑스 마키나 타이타닉 사이언 한글판"
+  source_url: "https://price.enuri.com/catalog/136254687"
   updates:
     - url: "https://store.nintendo.co.kr/70010000096317"  # (API) Nintendo Corea: publisher "Marvelous Entertainment", 패키지 버전
       checked_at: "2026-10-16"
       fields: ["distributor"]
-  verified_at: "2026-10-16"
+  verified_at: "2026-12-06"
 # Citizen Sleeper 2: cartucho completo en EU y NA, distribuido por Fangamer (caja PEGI y USK en EU). Sin caja conocida en JP, KR ni ASIA.
 - sku_id: "eu-citizen-sleeper-2-starward-vector-standard"
   title_id: "citizen-sleeper-2-starward-vector"
@@ -5782,14 +5782,14 @@
   edition_name: null
   distributor: "Arc System Works Asia"  # (leída) Inven Global, ver arriba
   release_date: "2026-05-28"  # (leída) Inven Global, ver arriba
-  format: "unknown"
+  format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # la nota no dice si es cartucho completo o key card
-  source_url: null
-  verified_at: "2026-10-09"
+  evidence: "retailer_listing"  # (leída) Enuri: "ARC SYSTEM WORKS 롤리팝 체인소 리팝 [SWITCH2, 패키지칩]"; tiendas sin importación ("isOverseas":false), p. ej. "닌텐도 스위치2 롤리팝 체인소 리팝 RePOP 한글판"
+  source_url: "https://price.enuri.com/catalog/147017928"
+  verified_at: "2026-12-06"
 
 # LoveR Kiss: Endless Memories — Nintendo Switch 2 Edition, solo confirmado en Japón (no aparece en el
 # catálogo EU). Misma aclaración oficial de Dragami Games que Lollipop Chainsaw RePOP.
@@ -6679,18 +6679,18 @@
   edition_name: null
   distributor: "Capcom"
   release_date: null
-  format: "unknown"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (API) Nintendo Corea: "몬스터헌터 스토리즈 3 엇갈린 운명 (Monster Hunter Stories 3: Twisted Reflection)", 패키지 버전; sin fuente de formato
-  source_url: null
+  evidence: "retailer_listing"  # (leída) Enuri: "CAPCOM 몬스터헌터 스토리즈 3 엇갈린 운명 [SWITCH2, 패키지키카드]"; tiendas sin importación ("isOverseas":false), p. ej. "스위치2 Switch2 몬스터헌터 스토리즈 3 / 한글판 / 새상품"
+  source_url: "https://price.enuri.com/catalog/142931159"
   updates:
     - url: "https://store.nintendo.co.kr/70010000097759"  # (API) Nintendo Corea: publisher "CAPCOM", 패키지 버전
       checked_at: "2026-10-16"
       fields: ["distributor"]
-  verified_at: "2026-10-16"
+  verified_at: "2026-12-06"
 
 # Monster Hunter Wilds (Capcom): la única edición física confirmada es la Deluxe Edition (base game + Deluxe
 # Pack voucher), en Game-Key Card. La edición Standard es solo digital según la web oficial.
@@ -7109,18 +7109,18 @@
   edition_name: null
   distributor: "Bandai Namco Entertainment"
   release_date: null
-  format: "unknown"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (API) Nintendo Corea: "나의 히어로 아카데미아 올즈 저스티스", 패키지 버전; sin fuente de formato
-  source_url: null
+  evidence: "retailer_listing"  # (leída) Enuri: "반다이남코 나의 히어로 아카데미아 올즈 저스티스 [SWITCH2, 패키지키카드]"; tiendas sin importación ("isOverseas":false), p. ej. "닌텐도 스위치2 나의 히어로 아카데미아 올즈 저스티스 한글판"
+  source_url: "https://price.enuri.com/catalog/148337648"
   updates:
     - url: "https://store.nintendo.co.kr/70010000103759"  # (API) Nintendo Corea: publisher "Bandai Namco Entertainment", 패키지 버전
       checked_at: "2026-10-16"
       fields: ["distributor"]
-  verified_at: "2026-10-16"
+  verified_at: "2026-12-06"
 
 # NBA 2K26 (2K): ficha de Nintendo Life confirma Game-Key Card en EU y NA a la vez, corroborado por varios
 # listados de tiendas NA (eBay, Macy's, QVC) con "(Game-Key Card)" en el título.
@@ -11302,18 +11302,18 @@
   edition_name: null
   distributor: "Nintendo"
   release_date: "2026-11-12"
-  format: "unknown"
+  format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (API) Nintendo Corea: "피크민 4 Nintendo Switch 2 Edition + 누구나 도전! 계획력 테스트", 패키지 버전; Danawa sin resultado
-  source_url: null
+  evidence: "retailer_listing"  # (leída) Enuri: "Nintendo 피크민 4 + 누구나 도전! 계획력 테스트 [SWITCH2, 패키지칩]"; tiendas sin importación ("isOverseas":false), p. ej. "스위치2 피크민4 + 누구나 도전 계획력 테스트 한글판 새제품"
+  source_url: "https://price.enuri.com/catalog/148758815"
   updates:
     - url: "https://www.nintendo.com/kr/games/switch2/ampyc/"  # (API) Nintendo Corea: publisher "한국닌텐도", releaseDatePackage "2026-11-12T00:00:00Z"
       checked_at: "2026-10-16"
       fields: ["distributor", "release_date"]
-  verified_at: "2026-10-16"
+  verified_at: "2026-12-06"
 
 # R-Type Tactics I • II Cosmos (Granzella / NIS America): game-key card en Japón. En Occidente la versión de
 # Switch 2 es solo digital (RPG Site: "The Western release will be available physically on PS5, PS4, and
@@ -11688,18 +11688,18 @@
   edition_name: null
   distributor: "H2 Interactive"
   release_date: null
-  format: "unknown"
+  format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (API) Nintendo Corea: "러싱 비트 X: 리턴 오브 브롤 브라더스 (RUSHING BEAT X: Return Of Brawl Brothers)", 패키지 버전; sin fuente de formato
-  source_url: null
+  evidence: "retailer_listing"  # (leída) Enuri: "CITY 러싱 비트X 리턴 오브 브롤 브라더스 [SWITCH2, 패키지칩]"; tiendas sin importación ("isOverseas":false), p. ej. "닌텐도 스위치2 러싱 비트X 리턴 오브 브롤 브라더스 한글판"
+  source_url: "https://price.enuri.com/catalog/142551272"
   updates:
     - url: "https://store.nintendo.co.kr/70010000107353"  # (API) Nintendo Corea: publisher "H2 INTERACTIVE", 패키지 버전
       checked_at: "2026-10-16"
       fields: ["distributor"]
-  verified_at: "2026-10-16"
+  verified_at: "2026-12-06"
 
 # Squirrel with a Gun (Maximum Entertainment): game-key card en NA (lista de Nintendo Everything). Sin caja
 # encontrada en EU (la ficha de Nintendo Life solo trae la fecha de la eShop).
@@ -12095,18 +12095,18 @@
   edition_name: null
   distributor: "한국닌텐도"
   release_date: "2026-11-05"
-  format: "unknown"
+  format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
+  evidence: "retailer_listing"  # (leída) Enuri: "Nintendo 젤다의 전설 시간의 오카리나 [SWITCH2, 패키지칩]"; tiendas sin importación ("isOverseas":false), p. ej. "닌텐도 스위치2 젤다의 전설 시간의 오카리나 한글판"
+  source_url: "https://price.enuri.com/catalog/148659402"
   updates:
     - url: "https://www.nintendo.com/kr/games/switch2/aa9ja/"  # (API) Nintendo Corea: "젤다의 전설 시간의 오카리나", hardwareCategory "Nintendo Switch 2", category ["패키지 버전", "다운로드 버전"], releaseDatePackage 2026-11-05, publisher "한국닌텐도"
       checked_at: "2026-10-14"
       fields: ["release_date", "distributor"]
-  verified_at: "2026-10-14"
+  verified_at: "2026-12-06"
 
 # The Midnight Walk (Fast Travel Games): cartucho completo, edición física de Super Rare Games (Sw2#02,
 # 5.000 copias de la estándar).
@@ -12779,18 +12779,18 @@
   edition_name: null
   distributor: "Square Enix"
   release_date: "2026-12-03"
-  format: "unknown"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (API) Nintendo Corea: "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라", category ["패키지 버전","다운로드 버전","체험판"]; Danawa sin resultado
-  source_url: null
+  evidence: "retailer_listing"  # (leída) Enuri: "스퀘어에닉스 드래곤 퀘스트 몬스터즈 4: 메마른 나라의 비앙카와 플로라 [SWITCH2, 패키지키카드]"; tiendas sin importación ("isOverseas":false), p. ej. "닌텐도 스위치2 드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라 (한글판)"
+  source_url: "https://price.enuri.com/catalog/149016983"
   updates:
     - url: "https://www.nintendo.com/kr/search?k=%EB%93%9C%EB%9E%98%EA%B3%A4+%ED%80%98%EC%8A%A4%ED%8A%B8+%EB%AA%AC%EC%8A%A4%ED%84%B0%EC%A6%88+4+%EB%A9%94%EB%A7%88%EB%A5%B8+%EB%82%98%EB%9D%BC%EC%9D%98+%EB%B9%84%EC%95%99%EC%B9%B4%EC%99%80+%ED%94%8C%EB%A1%9C%EB%9D%BC"  # (API) Nintendo Corea: publisher "Square Enix", releaseDatePackage "2026-12-03T00:00:00Z"
       checked_at: "2026-10-16"
       fields: ["distributor", "release_date"]
-  verified_at: "2026-10-16"
+  verified_at: "2026-12-06"
 # Dragon Quest XI S: game-key card en JP, KR.
 - sku_id: "jp-dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition-standard"
   title_id: "dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition"
@@ -15789,14 +15789,14 @@
   edition_name: null
   distributor: "Gamepia"  # (leída) Inven Global, ver arriba
   release_date: "2026-09-17"  # (leída) Inven Global, ver arriba
-  format: "unknown"
+  format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # la nota no dice si es cartucho completo o key card
-  source_url: null
-  verified_at: "2026-10-09"
+  evidence: "retailer_listing"  # (leída) Enuri: "팔콤 하늘의 궤적 the 2nd [SWITCH2, 패키지칩]"; tiendas sin importación ("isOverseas":false), p. ej. "닌텐도 스위치 2 하늘의 궤적 the 2nd 한글판"
+  source_url: "https://price.enuri.com/catalog/148417465"
+  verified_at: "2026-12-06"
 
 # It Takes Two: game-key card en KR (Gamepia, salida el 15-10-2026).
 - sku_id: "kr-it-takes-two-standard"
@@ -16165,7 +16165,7 @@
   edition: "standard"
   edition_name: null
   distributor: null
-  release_date: null
+  release_date: "2027-04-29"
   format: "unknown"
   cart_size_gb: null
   download_size_gb: null
@@ -16173,6 +16173,10 @@
   ean: null
   evidence: "unconfirmed"
   source_url: null
+  updates:
+    - url: "https://www.nintendo-insider.com/lords-of-the-fallen-2-release-date-confirmed-nintendo-switch-2/"  # (leída) Nintendo Insider, 11-12-2026: "Lords of the Fallen II will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 29 April 2027."
+      checked_at: "2026-12-16"
+      fields: ["release_date"]
   verified_at: "2026-10-13"
 - sku_id: "na-lords-of-the-fallen-ii-standard"
   title_id: "lords-of-the-fallen-ii"
@@ -16180,7 +16184,7 @@
   edition: "standard"
   edition_name: null
   distributor: null
-  release_date: null
+  release_date: "2027-04-29"
   format: "unknown"
   cart_size_gb: null
   download_size_gb: null
@@ -16188,7 +16192,26 @@
   ean: null
   evidence: "unconfirmed"
   source_url: null
+  updates:
+    - url: "https://nintendoeverything.com/nintendo-pre-order-updates-december-13-2026/"  # (listado) reservas de EE. UU. de la semana del 13-12-2026, Switch 2: "Lords of the Fallen 2 (new) – April 29 – Amazon , Best Buy"
+      checked_at: "2026-12-16"
+      fields: ["release_date"]
   verified_at: "2026-10-13"
+- sku_id: "jp-lords-of-the-fallen-ii-standard"
+  title_id: "lords-of-the-fallen-ii"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "PLAION"  # (leída) cabecera del grupo en meisakugame: "【PLAION】"
+  release_date: null
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) meisakugame (marcada como novedad): "【PLAION】 | 形式 | 容量 | SnowRunner | Key | 50GB | ... | ★ロード オブ ザ フォールン II | Key"
+  source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
+  verified_at: "2026-12-16"
 
 # Next: The Portopia Serial Murder Case (G-MODE): caja japonesa anunciada sin formato. (leída) Nota de prensa vía
 # inside-games: "プラットフォーム：Nintendo Switch(TM) / Nintendo Switch 2 / PC（Steam） | ... | 販売形態：ダウンロード版／パッケージ版"
@@ -16587,6 +16610,25 @@
       checked_at: "2026-10-13"
       fields: ["release_date"]
   verified_at: "2026-10-13"
+- sku_id: "jp-tropico-7-collectors"
+  title_id: "tropico-7"
+  region: "JP"
+  edition: "collectors"
+  edition_name: "Special Edition"  # (API) search.nintendo.jp: "トロピコ 7 スペシャルエディション", única entrada del juego en JP
+  distributor: "Kalypso Media"  # (leída) misma lista: "(KalypsoMediaGroup)"; cabecera de meisakugame "【Kalypso Media】"
+  release_date: "2027-01-28"  # (leída) misma lista: "[out on January 28th]"; (API) search.nintendo.jp: sform BEE_DOWNLOADABLE, sdate "2027.1.28", pprice 9780
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 15
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Perfectly Nintendo, lista de juegos con inglés en las tiendas de Japón (14-12-2026): "Tropico 7 Special Edition [Game Key Card] (KalypsoMediaGroup): 10,980 Yen [out on January 28th]"
+  source_url: "https://www.perfectly-nintendo.com/nintendo-switch-2-list-of-games-with-english-option-in-japan-retail/"
+  updates:
+    - url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"  # (leída) meisakugame: "【Kalypso Media】 | 形式 | 容量 | トロピコ 7 スペシャルエディション | Key | 15GB"
+      checked_at: "2026-12-16"
+      fields: ["size"]
+  verified_at: "2026-12-16"
 
 # Wo Long 2: Wings of Ember (Koei Tecmo): game-key card en JP y NA (lista de Nintendo Everything); caja EU sin formato. (leída) Nintendo
 # Insider: "Wo Long 2: Wings of Ember will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2
@@ -16647,13 +16689,16 @@
 
 # Spyro: A Realm Beyond (Activision): caja confirmada sin formato. (leída) Nintendo Insider: "Spyro: A Realm Beyond will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 worldwide in Spring 2027."
 # (https://www.nintendo-insider.com/spyro-a-realm-beyond-announced/).
+# Formato sin cita firme (16-12-2026): Nintendo Everything dijo el 10-12 "we’ll be getting the full game on cartridge" y el
+# 12-12 lo rectificó ("Activision may have misled us here. VGP is now claiming that it has confirmed plans for a game-key
+# card"; Activision: "We confirmed ‘yes to physical,’ but more specific details will be announced soon").
 - sku_id: "eu-spyro-a-realm-beyond-standard"
   title_id: "spyro-a-realm-beyond"
   region: "EU"
   edition: "standard"
   edition_name: null
   distributor: null
-  release_date: null
+  release_date: "2027-04-02"
   format: "unknown"
   cart_size_gb: null
   download_size_gb: null
@@ -16661,6 +16706,10 @@
   ean: null
   evidence: "unconfirmed"
   source_url: null
+  updates:
+    - url: "https://www.nintendo-insider.com/spyro-a-realm-beyond-release-date-confirmed-nintendo-switch-2/"  # (leída) Nintendo Insider, 11-12-2026: "Spyro: A Realm Beyond will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 2 April 2027."
+      checked_at: "2026-12-16"
+      fields: ["release_date"]
   verified_at: "2026-10-13"
 - sku_id: "na-spyro-a-realm-beyond-standard"
   title_id: "spyro-a-realm-beyond"
@@ -16668,7 +16717,7 @@
   edition: "standard"
   edition_name: null
   distributor: null
-  release_date: null
+  release_date: "2027-04-02"
   format: "unknown"
   cart_size_gb: null
   download_size_gb: null
@@ -16676,6 +16725,10 @@
   ean: null
   evidence: "unconfirmed"
   source_url: null
+  updates:
+    - url: "https://nintendoeverything.com/nintendo-pre-order-updates-december-13-2026/"  # (listado) reservas de EE. UU. de la semana del 13-12-2026, Switch 2: "Spyro: A Realm Beyond (new) – April 2 – Amazon , Best Buy"
+      checked_at: "2026-12-16"
+      fields: ["release_date"]
   verified_at: "2026-10-13"
 - sku_id: "jp-spyro-a-realm-beyond-standard"
   title_id: "spyro-a-realm-beyond"
@@ -16683,7 +16736,7 @@
   edition: "standard"
   edition_name: null
   distributor: "Activision"
-  release_date: null
+  release_date: "2027-04-02"
   format: "unknown"
   cart_size_gb: null
   download_size_gb: null
@@ -16692,62 +16745,84 @@
   evidence: "unconfirmed"
   source_url: null
   updates:
-    - url: "https://store-jp.nintendo.com/item/software/D70010000128121"  # (API) search.nintendo.jp: "Spyro™: A Realm Beyond", icode ACHPA, sform BEE_DOWNLOADABLE, maker "Activision", sdate "2027"
-      checked_at: "2026-10-13"
-      fields: ["distributor"]
+    - url: "https://store-jp.nintendo.com/item/software/D70010000128121"  # (API) search.nintendo.jp, 16-12-2026: "スパイロ™ 遥かなる世界へ", icode ACHPA, sform BEE_DOWNLOADABLE, maker "Activision", sdate "2027.4.2", pprice 7200
+      checked_at: "2026-12-16"
+      fields: ["distributor", "release_date"]
   verified_at: "2026-10-13"
 
-# The Duskbloods (FromSoftware / Nintendo): caja confirmada sin formato. (leída) Nintendo Insider: "The Duskbloods will be released at retail and digitally on the Nintendo eShop exclusively for Nintendo Switch 2 worldwide in 2026."
-# (https://www.nintendo-insider.com/fromsoftwares-the-duskbloods-exclusive-to-nintendo-switch-2/).
+# The Duskbloods (FromSoftware / Nintendo): game-key card en EU (ficha de Nintendo UK), NA (Nintendo Everything) y JP
+# (Perfectly Nintendo y meisakugame). Salida mundial el 18-03-2027. Collector's Edition solo en NA (Best Buy y la tienda de Nintendo).
 - sku_id: "eu-the-duskbloods-standard"
   title_id: "the-duskbloods"
   region: "EU"
   edition: "standard"
   edition_name: null
   distributor: null
-  release_date: null
-  format: "unknown"
+  release_date: "2027-03-18"  # (leída) misma ficha: "System: Nintendo Switch 2 Release date: 18/03/2027"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
-  verified_at: "2026-10-13"
+  evidence: "official"  # (leída) ficha de Nintendo UK: "The software will download when launching the game for the first time using the game-key card version. Full game download via internet required."
+  source_url: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/The-Duskbloods-2789410.html"
+  verified_at: "2026-12-16"
 - sku_id: "na-the-duskbloods-standard"
   title_id: "the-duskbloods"
   region: "NA"
   edition: "standard"
   edition_name: null
   distributor: null
-  release_date: null
-  format: "unknown"
+  release_date: "2027-03-18"  # (leída) mismo artículo: "The title hits Nintendo Switch 2 on March 18, 2027."
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
-  verified_at: "2026-10-13"
+  evidence: "press_report"  # (leída) Nintendo Everything, 11-12-2026: "If you pick up The Duskbloods at retail or on the Nintendo eShop, it’ll set you back $69.99. | The Duskbloods will be a game-key card on Nintendo Switch 2"
+  source_url: "https://nintendoeverything.com/the-duskbloods-details-pricing-on-nintendo-switch-2-console-retailer-exclusivity/"
+  verified_at: "2026-12-16"
+- sku_id: "na-the-duskbloods-collectors"
+  title_id: "the-duskbloods"
+  region: "NA"
+  edition: "collectors"
+  edition_name: "Collector's Edition"  # (leída) mismo artículo: "The collector’s edition for The Duskbloods will cost $189.99."
+  distributor: null
+  release_date: "2027-03-18"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Nintendo Everything, 11-12-2026: "The package contains the digital artbook and Sound Selection featured in the Digital Deluxe Edition, plus the title on a game-key card, a sound selection vinyl record, a figurine, hardcover art book, steel game case, art card set, and pin set. The collector’s edition will only be sold at Best Buy and on Nintendo’s store."
+  source_url: "https://nintendoeverything.com/the-duskbloods-details-pricing-on-nintendo-switch-2-console-retailer-exclusivity/"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/the-duskbloods-collectors-edition-128779/"  # (API) tienda de Nintendo of America, 16-12-2026: "The Duskbloods Collector's Edition", releaseDate 2027-03-18
+      checked_at: "2026-12-16"
+      fields: ["release_date"]
+  verified_at: "2026-12-16"
 - sku_id: "jp-the-duskbloods-standard"
   title_id: "the-duskbloods"
   region: "JP"
   edition: "standard"
   edition_name: null
   distributor: "フロム・ソフトウェア"
-  release_date: null
-  format: "unknown"
+  release_date: "2027-03-18"  # (leída) misma lista: "[out on March 18th]"; (API) search.nintendo.jp: sdate "2027.3.18", pprice 9020
+  format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 40
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
+  evidence: "press_report"  # (leída) Perfectly Nintendo, lista de juegos con inglés en las tiendas de Japón (14-12-2026): "The Duskbloods [Game Key Card] (From Software): 9,020 Yen [out on March 18th]"
+  source_url: "https://www.perfectly-nintendo.com/nintendo-switch-2-list-of-games-with-english-option-in-japan-retail/"
   updates:
     - url: "https://store-jp.nintendo.com/item/software/D70010000096715"  # (API) search.nintendo.jp: "The Duskbloods", icode AAKPA, sform BEE_DOWNLOADABLE, maker "フロム・ソフトウェア", sdate "2026"
       checked_at: "2026-10-13"
       fields: ["distributor"]
-  verified_at: "2026-10-13"
+    - url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"  # (leída) meisakugame (marcada como novedad): "【フロム・ソフトウェア】 | 形式 | 容量 | ELDEN RING Tarnished Edition | Key | 50GB | ★The Duskbloods | Key | 40GB"
+      checked_at: "2026-12-16"
+      fields: ["size"]
+  verified_at: "2026-12-16"
 
 # The Apothecary Diaries: The False Imperial Brother (Koei Tecmo): game-key card en Switch 2 (Inven Global, 21-10-2026). (leída) Nintendo Insider: "The Apothecary Diaries: The False Imperial Brother will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 and Nintendo Switch worldwide in early 2027."
 # (https://www.nintendo-insider.com/the-apothecary-diaries-the-false-imperial-brother-announced/).
@@ -17119,6 +17194,25 @@
   evidence: "press_report"  # (leída) https://nintendoeverything.com/go-go-town-reveals-nintendo-switch-2-physical-release/: "The full game is included on the cartridge."
   source_url: "https://nintendoeverything.com/go-go-town-reveals-nintendo-switch-2-physical-release/"
   verified_at: "2026-10-20"
+- sku_id: "na-go-go-town-standard"
+  title_id: "go-go-town"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Silver Lining Interactive"  # (leída) mismo artículo: "according to Silver Lining Interactive and Prideful Sloth"
+  release_date: "2027-02-26"  # (leída) mismo artículo: "The game hits store shelves on February 26, 2027."
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Nintendo Everything, anuncio de la caja (sin región): "The full game is included on the cartridge."
+  source_url: "https://nintendoeverything.com/go-go-town-reveals-nintendo-switch-2-physical-release/"
+  updates:
+    - url: "https://nintendoeverything.com/nintendo-pre-order-updates-december-6-2026/"  # (listado) reservas de EE. UU. de la semana del 06-12-2026, Switch 2: "Go-Go Town (new) – February 26 – Amazon , Best Buy"
+      checked_at: "2026-12-16"
+      fields: ["release_date"]
+  verified_at: "2026-12-16"
 
 # Novedades del 28-10-2026: cajas nuevas de Hitman: Absolution (Limited Run Games), Haste (Super Rare Games, sin formato),
 # Order of the Sinking Star (PM Studios), la Legendary Edition de TMNT: Splintered Fate, Kitaria Fables 2 en NA y la caja
@@ -18078,18 +18172,18 @@
   edition_name: null
   distributor: "Mojang"
   release_date: null
-  format: "unknown"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (API) Nintendo Corea: "Minecraft Dungeons II", category ["패키지 버전","다운로드 버전"]; Danawa no se pudo leer
-  source_url: null
+  evidence: "retailer_listing"  # (leída) Enuri: "MOJANG 마인크래프트 던전스 2 [SWITCH2, 패키지키카드]"; tiendas sin importación ("isOverseas":false), p. ej. "닌텐도 스위치2 마인크래프트 던전스2 한글판"
+  source_url: "https://price.enuri.com/catalog/148436266"
   updates:
     - url: "https://store.nintendo.co.kr/70010000110909"  # (API) Nintendo Corea: publisher "Mojang", sin releaseDatePackage
       checked_at: "2026-12-05"
       fields: ["distributor"]
-  verified_at: "2026-12-05"
+  verified_at: "2026-12-06"
 - sku_id: "kr-ratatan-standard"
   title_id: "ratatan"
   region: "KR"
@@ -18097,18 +18191,18 @@
   edition_name: null
   distributor: "H2 Interactive"
   release_date: null
-  format: "unknown"
+  format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (API) Nintendo Corea: "라타탄 (RATATAN)", category ["패키지 버전","다운로드 버전"]; Danawa no se pudo leer
-  source_url: null
+  evidence: "retailer_listing"  # (leída) Enuri: "Tokyo Virtual Theory 라타탄 [SWITCH2, 패키지칩]"; tiendas sin importación ("isOverseas":false), p. ej. "닌텐도 스위치2 라타탄 데이원 에디션 한글판"
+  source_url: "https://price.enuri.com/catalog/148637354"
   updates:
     - url: "https://store.nintendo.co.kr/70010000127985"  # (API) Nintendo Corea: publisher "H2 INTERACTIVE", sin releaseDatePackage
       checked_at: "2026-12-05"
       fields: ["distributor"]
-  verified_at: "2026-12-05"
+  verified_at: "2026-12-06"
 
 # Completado del 05-12-2026: cajas asiáticas en toyorgame.com.sg (variante "(Asia) Standard Edition"). toyorgame solo marca la
 # key card en el título: Minecraft la lleva; Harvest Moon, LEGO Batman y Minecraft Dungeons II no, así que quedan sin formato.
@@ -18556,13 +18650,13 @@
   edition_name: null
   distributor: "Nintendo"
   release_date: "2026-10-01"
-  format: "unknown"
+  format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (API) Nintendo Corea: "제노블레이드 크로니클스 2 Nintendo Switch 2 Edition", category ["패키지 버전","다운로드 버전"]; Danawa no se pudo leer
-  source_url: null
+  evidence: "retailer_listing"  # (leída) Enuri: "Nintendo 제노블레이드 크로니클스 2 [SWITCH2, 패키지칩]"; tiendas sin importación ("isOverseas":false), p. ej. "Switch 2(스위치 2) 제노블레이드 크로니클스 2 Nintendo Switch 2 Edition"
+  source_url: "https://price.enuri.com/catalog/148417399"
   updates:
     - url: "https://store.nintendo.co.kr/70010000122693"  # (API) Nintendo Corea: publisher "한국닌텐도", releaseDatePackage 2026-10-01
       checked_at: "2026-12-06"
@@ -18575,13 +18669,13 @@
   edition_name: null
   distributor: "Nintendo"
   release_date: "2026-12-03"
-  format: "unknown"
+  format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (API) Nintendo Corea: "제노블레이드 크로니클스 3 Nintendo Switch 2 Edition", category ["패키지 버전","다운로드 버전"]; Danawa no se pudo leer
-  source_url: null
+  evidence: "retailer_listing"  # (leída) Enuri: "Nintendo 제노블레이드 크로니클스 3 [SWITCH2, 패키지칩]"; tiendas sin importación ("isOverseas":false), p. ej. "닌텐도 스위치2 제노블레이드 크로니클스3 닌텐도 스위치2 에디션 한글판"
+  source_url: "https://price.enuri.com/catalog/148894154"
   updates:
     - url: "https://store.nintendo.co.kr/70050000075169"  # (API) Nintendo Corea: publisher "한국닌텐도", releaseDatePackage 2026-12-03
       checked_at: "2026-12-06"
@@ -18613,13 +18707,13 @@
   edition_name: null
   distributor: "Ubisoft"
   release_date: null
-  format: "unknown"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (API) Nintendo Corea: "The Crew Motorfest", category ["패키지 버전","다운로드 버전"], sin releaseDatePackage; Danawa no se pudo leer
-  source_url: null
+  evidence: "retailer_listing"  # (leída) Enuri: "유비소프트 더 크루: 모터패스트 [SWITCH2, 패키지키카드]"; tiendas sin importación ("isOverseas":false), p. ej. "닌텐도 스위치2 더크루 모터페스트 한글판 새상품"
+  source_url: "https://price.enuri.com/catalog/149017069"
   updates:
     - url: "https://store.nintendo.co.kr/70010000100035"  # (API) Nintendo Corea: publisher "Ubisoft"
       checked_at: "2026-12-06"
@@ -18807,3 +18901,208 @@
       checked_at: "2026-12-06"
       fields: ["release_date"]
   verified_at: "2026-12-06"
+
+# Novedades del 06-12 al 16-12-2026: títulos recién importados con caja anunciada dentro de la ventana.
+
+# Final Fantasy X/X-2 HD Remaster (Square Enix): en Switch 2, un solo producto con los dos juegos. Game-key card en JP y ASIA.
+# En NA la ficha US dice "Edition | Digital", aunque la lista de key cards de Nintendo Everything trae "Final Fantasy 10 /
+# 10-2 HD Remaster" (VideoGamesPlus.ca vende la caja japonesa de importación): sin escribir.
+- sku_id: "jp-final-fantasy-x-x-2-hd-remaster-standard"
+  title_id: "final-fantasy-x-x-2-hd-remaster"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "Square Enix"  # (leída) cabecera del grupo en meisakugame: "【スクウェア・エニックス】"; (API) search.nintendo.jp: maker "スクウェア・エニックス"
+  release_date: "2026-08-27"  # (API) search.nintendo.jp: "FINAL FANTASY X/X-2 HD Remaster", id 70010000113867-2, sform BEE_CARD, sdate "2026.8.27", pprice 7480
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 30
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) meisakugame: "【スクウェア・エニックス】 | 形式 | 容量 | ... | FINAL FANTASY X/X-2 HD Remaster | Key | 30GB"
+  source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
+  updates:
+    - url: "https://www.gematsu.com/2026/06/final-fantasy-x-x-2-hd-remaster-coming-to-switch-2-on-july-23"  # (leída) Gematsu: "In Asia, a game-key card physical edition will be available on the same date, while in Japan it will launch on August 27."
+      checked_at: "2026-12-16"
+      fields: ["release_date"]
+  verified_at: "2026-12-16"
+- sku_id: "asia-final-fantasy-x-x-2-hd-remaster-standard"
+  title_id: "final-fantasy-x-x-2-hd-remaster"
+  region: "ASIA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: "2026-07-23"  # (leída) mismo artículo: "Square Enix will release Final Fantasy X | X-2 HD Remaster on July 23 via Nintendo eShop ... In Asia, a game-key card physical edition will be available on the same date"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Gematsu: "In Asia, a game-key card physical edition will be available on the same date, while in Japan it will launch on August 27."
+  source_url: "https://www.gematsu.com/2026/06/final-fantasy-x-x-2-hd-remaster-coming-to-switch-2-on-july-23"
+  verified_at: "2026-12-16"
+
+# Injustice 3 (Warner Bros. Games): caja sin formato. (leída) My Nintendo News, 11-12-2026: "Those who pre-order the game,
+# available physically and digitally as standard, premium, and collector's editions" (sin región). Cajas NA estándar y Premium
+# en las reservas de EE. UU. ("April 22" en las dos, cuando la tienda de Nintendo pone la estándar el 27-04 y la Premium
+# el 22-04 por el acceso anticipado: sin fecha). Caja JP con la API.
+- sku_id: "na-injustice-3-standard"
+  title_id: "injustice-3"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (listado) https://nintendoeverything.com/nintendo-pre-order-updates-december-13-2026/: "Injustice 3 (new) – April 22 – Amazon , Best Buy"
+  source_url: null
+  verified_at: "2026-12-16"
+- sku_id: "na-injustice-3-collectors"
+  title_id: "injustice-3"
+  region: "NA"
+  edition: "collectors"
+  edition_name: "Premium Edition"
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (listado) https://nintendoeverything.com/nintendo-pre-order-updates-december-13-2026/: "Injustice 3: Premium Edition (new) – April 22 – Amazon , Best Buy"
+  source_url: null
+  updates:
+    - url: "https://nintendoeverything.com/nintendo-pre-order-updates-december-13-2026/"  # (listado) reservas de EE. UU. de la semana del 13-12-2026, Switch 2: "Injustice 3: Premium Edition (new) – April 22 – Amazon , Best Buy"
+      checked_at: "2026-12-16"
+      fields: ["edition"]
+  verified_at: "2026-12-16"
+- sku_id: "jp-injustice-3-standard"
+  title_id: "injustice-3"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "WB Games"
+  release_date: "2027-04-27"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # sin fila en meisakugame; Perfectly Nintendo la lista sin la marca de key card: "Injustice 3 (WB Games): 7,040 Yen [out on April 27th]"
+  source_url: null
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000114587"  # (API) search.nintendo.jp: "インジャスティス™ 3 / Injustice™ 3", icode ABRMA, sform BEE_DOWNLOADABLE, maker "WB Games", sdate "2027.4.27", pprice 7040
+      checked_at: "2026-12-16"
+      fields: ["distributor", "release_date"]
+  verified_at: "2026-12-16"
+
+# Tales of the Abyss Reprise (Bandai Namco): caja sin formato en NA (reservas de EE. UU., "TBA 2027") y en JP (API).
+- sku_id: "na-tales-of-the-abyss-reprise-standard"
+  title_id: "tales-of-the-abyss-reprise"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (listado) https://nintendoeverything.com/nintendo-pre-order-updates-december-13-2026/: "Tales of the Abyss: Reprise (new) – TBA 2027 – Amazon , Best Buy"
+  source_url: null
+  verified_at: "2026-12-16"
+- sku_id: "jp-tales-of-the-abyss-reprise-standard"
+  title_id: "tales-of-the-abyss-reprise"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "バンダイナムコエンターテインメント"
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"
+  source_url: null
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000111001"  # (API) search.nintendo.jp: "テイルズ オブ ジ アビス リプライズ", icode ABK7A, sform BEE_DOWNLOADABLE, maker "バンダイナムコエンターテインメント", sdate "2027", pprice null
+      checked_at: "2026-12-16"
+      fields: ["distributor"]
+  verified_at: "2026-12-16"
+
+# Nickelodeon Cozy Adventures (Trailmark Games): game-key card.
+- sku_id: "na-nickelodeon-cozy-adventures-standard"
+  title_id: "nickelodeon-cozy-adventures"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: "2027-03-12"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Nintendo Everything, 08-12-2026: "This one will be sold at retail, but on Nintendo Switch 2, it’ll be a game-key card."
+  source_url: "https://nintendoeverything.com/nickelodeon-cozy-adventures-revealed-for-nintendo-switch-2-and-switch/"
+  updates:
+    - url: "https://nintendoeverything.com/nintendo-pre-order-updates-december-13-2026/"  # (listado) reservas de EE. UU. de la semana del 13-12-2026, Switch 2: "Nickelodeon Cozy Adventures (new) – March 12 – Amazon , Best Buy"
+      checked_at: "2026-12-16"
+      fields: ["release_date"]
+  verified_at: "2026-12-16"
+
+# Winning Post DREAMS (Koei Tecmo): game-key card en JP.
+- sku_id: "jp-winning-post-dreams-standard"
+  title_id: "winning-post-dreams"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "コーエーテクモゲームス"  # (leída) cabecera del grupo en meisakugame: "【コーエーテクモゲームス】"
+  release_date: null
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 19
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) meisakugame: "【コーエーテクモゲームス】 | 形式 | 容量 | ... | Winning Post 10 2026 | Key | 20GB | Winning Post DREAMS | Key | 19GB"
+  source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
+  verified_at: "2026-12-16"
+
+# Warhammer 40,000: Dark Heresy (Owlcat Games): cartucho completo de Silver Lining Interactive en EU y NA (precio en £, $ y €),
+# el 30-04-2027. La versión digital de Switch 2 aún no tiene fecha.
+- sku_id: "eu-warhammer-40-000-dark-heresy-standard"
+  title_id: "warhammer-40-000-dark-heresy"
+  region: "EU"
+  edition: "standard"
+  edition_name: null
+  distributor: "Silver Lining Interactive"  # (leída) mismo artículo: "Silver Lining Interactive has announced that it will release Warhammer 40,000: Dark Heresy physically on PS5 and Nintendo Switch 2 on April 30, 2027."
+  release_date: "2027-04-30"  # (leída) mismo artículo: "It will launch physically on April 30 alongside the PS5 physical edition."
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) RPG Site: "Switch 2 collectors take note: the game arrives complete on a physical cartridge. ... the Switch 2 full-cartridge edition set at £59.99 / $69.99 / €69.99"
+  source_url: "https://www.rpgsite.net/news/21747-warhammer-40000-dark-heresy-switch-2-physical-release-date-cartridge-ps5"
+  verified_at: "2026-12-16"
+- sku_id: "na-warhammer-40-000-dark-heresy-standard"
+  title_id: "warhammer-40-000-dark-heresy"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Silver Lining Interactive"  # (leída) mismo artículo: "Silver Lining Interactive has announced that it will release Warhammer 40,000: Dark Heresy physically on PS5 and Nintendo Switch 2 on April 30, 2027."
+  release_date: "2027-04-30"  # (leída) mismo artículo: "It will launch physically on April 30 alongside the PS5 physical edition."
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) RPG Site: "Switch 2 collectors take note: the game arrives complete on a physical cartridge. ... the Switch 2 full-cartridge edition set at £59.99 / $69.99 / €69.99"
+  source_url: "https://www.rpgsite.net/news/21747-warhammer-40000-dark-heresy-switch-2-physical-release-date-cartridge-ps5"
+  verified_at: "2026-12-16"

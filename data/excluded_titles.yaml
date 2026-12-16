@@ -20,6 +20,12 @@
   reason: "Solo en caja dentro de Yakuza Kiwami 3 & Dark Ties (yakuza-kiwami-3-dark-ties): una sola caja en EU, NA, JP y KR"
   former_title_id: "dark-ties"
   merged_into: "yakuza-kiwami-3-dark-ties"
+- igdb_id: 21899
+  name: "Final Fantasy X HD Remaster"
+  reason: "En Switch 2 solo se vende dentro de Final Fantasy X/X-2 HD Remaster (final-fantasy-x-x-2-hd-remaster): un solo producto en las tiendas de Nintendo EU, NA y JP"
+- igdb_id: 21880
+  name: "Final Fantasy X-2 HD Remaster"
+  reason: "En Switch 2 solo se vende dentro de Final Fantasy X/X-2 HD Remaster (final-fantasy-x-x-2-hd-remaster): un solo producto en las tiendas de Nintendo EU, NA y JP"
 - igdb_id: 212758
   name: "Kingdom Hearts Final Mix"
   reason: "Solo en caja dentro de Kingdom Hearts Collection [I-III] (kingdom-hearts-collection-i-iii)"
