@@ -494,7 +494,7 @@
   edition: "standard"
   edition_name: null
   distributor: "H2 Interactive"
-  release_date: null
+  release_date: "2027-03-18"
   format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
@@ -506,7 +506,29 @@
     - url: "https://www.nintendo.com/jp/search/index.html?q=007+%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B9%E3%83%88%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%88"  # (API) search.nintendo.jp: "007 ファースト・ライト", sform BEE_CARD, maker "H2 INTERACTIVE", sdate "未定"; meisakugame la pone bajo "【H2 Interactive】"
       checked_at: "2026-10-13"
       fields: ["distributor"]
+    - url: "https://www.famitsu.com/article/202610/92170"  # (leída) Famitsu, 27-10-2026: "H2 INTERACTIVE Co., Ltd.は『 007 ファースト・ライト 』Nintendo Switch 2パッケージ版を2027年3月18日（木）に発売する。"
+      checked_at: "2026-12-23"
+      fields: ["release_date"]
   verified_at: "2026-09-15"
+- sku_id: "jp-007-first-light-deluxe"
+  title_id: "007-first-light"
+  region: "JP"
+  edition: "deluxe"
+  edition_name: "Specialist Edition"
+  distributor: "H2 Interactive"
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # Famitsu no da el formato ni la fecha de esta edición
+  source_url: null
+  updates:
+    - url: "https://www.famitsu.com/article/202610/92170"  # (leída) Famitsu, 27-10-2026: "Amazonでのみ発売される『 007 ファースト・ライト スペシャリストエディション 』にはクラシックタキシードスキンが付属する。 | スペシャリストエディション（Switch2）を購入(Amazon)"
+      checked_at: "2026-12-23"
+      fields: ["edition", "distributor"]
+  verified_at: "2026-12-23"
 - sku_id: "asia-007-first-light-standard"
   title_id: "007-first-light"
   region: "ASIA"
@@ -6907,7 +6929,7 @@
   edition: "standard"
   edition_name: null
   distributor: "Sega"
-  release_date: "2026-12-10"
+  release_date: "2027-01-21"
   format: "unknown"
   cart_size_gb: null
   download_size_gb: null
@@ -6919,7 +6941,10 @@
     - url: "https://haveagood-holiday.com/en/articles/moonlighter-2-endless-vault-ps5-switch-2-physical-edition"  # (leída) 02-09-2026: "Sega has set Thursday, December 10, 2026, as the release date for physical PlayStation®5 and Nintendo Switch™ 2 versions" / "Sega ... will handle manufacturing and sales of the domestic Japanese physical edition."
       checked_at: "2026-11-12"
       fields: ["distributor", "release_date"]
-  verified_at: "2026-11-12"
+    - url: "https://www.perfectly-nintendo.com/nintendo-switch-2-list-of-games-with-english-option-in-japan-retail/"  # (leída) Perfectly Nintendo, lista republicada el 21-12-2026, en "Coming soon | January 2027": "Moonlighter 2: The Endless Vault (SEGA): 5,940 Yen [out on January 21st]" (retraso respecto al 10-12-2026; sin la marca de key card)
+      checked_at: "2026-12-23"
+      fields: ["release_date"]
+  verified_at: "2026-12-23"
 
 # Mouse: P.I. For Hire (PlaySide / Fumi Games): Standard Edition confirmada en cartucho completo (no Game-Key
 # Card) con el mismo lanzamiento global el 10-07-2026, precio en $/£/€.
@@ -9277,14 +9302,14 @@
   source_url: "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart"
   verified_at: "2026-10-16"
 
-# Shuten Order: cartucho completo en EU (guía de Nintendo Life).
+# Shuten Order: cartucho completo en EU (guía de Nintendo Life; caja de Reef Entertainment del 23-04-2026).
 - sku_id: "eu-shuten-order-standard"
   title_id: "shuten-order"
   region: "EU"
   edition: "standard"
   edition_name: null
-  distributor: "Spike Chunsoft"  # (leída) nintendolife.com: "Spike Chunsoft"
-  release_date: "2025-11-27"
+  distributor: "Reef Entertainment"
+  release_date: "2026-04-23"
   format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
@@ -9292,6 +9317,10 @@
   ean: null
   evidence: "press_report"  # (leída) nintendolife.com, guía de cartuchos completos: "SHUTEN ORDER - Nintendo Switch 2 Edition (Switch 2) | 27th Nov 2025 / Spike Chunsoft"
   source_url: "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart"
+  updates:
+    - url: "https://www.rpgsite.net/news/20063-shuten-order-nintendo-switch-2-edition-physical-release-date-delay-north-america-price"  # (leída) RPG Site, 08-04-2026: "This delay does not affect the European release handled by Reef Entertainment for Switch 2." / "the European release of the Nintendo Switch 2 physical edition, which remains scheduled for April 23, 2026" (la guía da el 27-11-2025, la salida digital)
+      checked_at: "2026-12-23"
+      fields: ["distributor", "release_date"]
   verified_at: "2026-09-19"
 
 # Sonic Racing: CrossWorlds: cartucho completo en EU (guía de Nintendo Life).
@@ -15898,7 +15927,8 @@
   evidence: "press_report"  # (leída) Nintendo Everything: "Both are full cartridge titles. With The Séance of Blake Manor, you don’t have to worry about it being a game-key card."
   source_url: "https://nintendoeverything.com/the-seance-of-blake-manor-getting-nintendo-switch-2-physical-release-morsels-switch-1-physical-release/"
   verified_at: "2026-10-09"
-# Armatus: game-key card en ASIA (DataBlitz, Filipinas). Sin caja localizada en EU, NA, JP ni KR.
+# Armatus: cartucho completo en NA (reservas en Amazon EE. UU.), game-key card en ASIA (DataBlitz, Filipinas) y caja JP de
+# Fictions sin formato, retrasada al 22-04-2027. Sin caja localizada en EU ni KR.
 - sku_id: "asia-armatus-standard"
   title_id: "armatus"
   region: "ASIA"
@@ -15920,19 +15950,34 @@
   edition: "standard"
   edition_name: null
   distributor: "Fictions"
-  release_date: "2027-01-07"
+  release_date: "2027-04-22"
   format: "unknown"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # buscado en meisakugame (02-11-2026): no está en la lista
+  evidence: "unconfirmed"  # buscado en meisakugame (02-11-2026 y 23-12-2026): no está en la lista; Perfectly Nintendo la lista sin la marca de key card: "Armatus (Fictions): 8,910 Yen [out on April 22nd]"
   source_url: null
   updates:
-    - url: "https://store-jp.nintendo.com/item/software/D70010000112021"  # (API) Nintendo Japón, 02-11-2026: entrada de la caja "Armatus", id "70010000112021-2", sform BEE_CARD, maker "Fictions", sdate "2027.1.7", pprice 5980 (la descarga, BEE_DL, sale el 2027.1.8)
-      checked_at: "2026-11-02"
+    - url: "https://store-jp.nintendo.com/item/software/D70010000112021"  # (API) Nintendo Japón, 23-12-2026: entrada de la caja "Armatus", id "70010000112021-2", sform BEE_CARD, maker "Fictions", sdate "2027.4.22" (antes "2027.1.7"), pprice 5980 (la descarga, BEE_DL, sigue el 2027.1.8)
+      checked_at: "2026-12-23"
       fields: ["release_date", "distributor"]
-  verified_at: "2026-11-02"
+  verified_at: "2026-12-23"
+- sku_id: "na-armatus-standard"
+  title_id: "armatus"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: "2027-01-07"  # (leída) Nintendo Everything: "You can pre-order the Armatus Nintendo Switch 2 physical release here . The game launches on January 7, 2027."
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Nintendo Everything, 22-12-2026: "The title will indeed have an actual cartridge launch, meaning it’s not a game-key card." (enlace de reserva a amazon.com; GoNintendo: "it’s not a Game-Key Card release")
+  source_url: "https://nintendoeverything.com/armatus-getting-nintendo-switch-2-physical-release-pre-orders-open/"
+  verified_at: "2026-12-23"
 
 # Caves of Qud: edición física de Switch 2 de Lost in Cult (Reino Unido, 1.500 copias); la Switch 2 Edition es
 # mejora gratuita de la versión de Switch 1. Sin cita del formato ni fecha de envío.
@@ -16248,24 +16293,61 @@
   source_url: "https://www.gematsu.com/2026/10/next-the-portopia-serial-murder-case-launches-march-4-2027-in-japan"
   verified_at: "2026-10-28"
 
-# Mega Man: Dual Override (Capcom): caja japonesa prevista sin formato. (API) search.nintendo.jp: "ロックマン: デュアル
-# オーバーライド", sdate "2027.春", maker "カプコン", sform BEE_DOWNLOADABLE. Nintendo Insider dice "will be released digitally
-# on the Nintendo eShop for Nintendo Switch 2 and Nintendo Switch in Spring 2027", sin "worldwide": no se toma como "sin caja".
+# Mega Man: Dual Override (Capcom): game-key card en NA y en JP, donde también hay caja de la Deluxe Edition. Sin caja
+# localizada en EU.
+- sku_id: "na-mega-man-dual-override-standard"
+  title_id: "mega-man-dual-override"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Capcom"  # (leída) Notebookcheck: "Capcom has opened pre-orders for the 12th mainline entry in its famous platformer series."
+  release_date: "2027-04-23"  # (leída) Notebookcheck: "Capcom has announced the Mega Man: Dual Override release date as April 23rd, 2027."
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 9.1
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Notebookcheck, 17-12-2026: "Buyers on all platforms can choose between a $39.99 Standard Edition and a $49.99 Deluxe Edition." / "Meanwhile, Switch 2 physical supporters must settle for a Game-Key Card."
+  source_url: "https://www.notebookcheck.net/Mega-Man-Dual-Override-physical-pre-orders-disappoint-on-Switch-2-with-Game-Key-Card.1481035.0.html"
+  updates:
+    - url: "https://news.instant-gaming.com/en/articles/23665-mega-man-dual-override-on-switch-2-will-be-a-game-key-card"  # (leída) Instant Gaming News, 18-12-2026: "Mega Man: Dual Override will be available as a game key card for the Nintendo console. | As a result, players will need to download the entire game, which will only take up 9.1 GB on the Switch 2."
+      checked_at: "2026-12-23"
+      fields: ["size"]
+  verified_at: "2026-12-23"
 - sku_id: "jp-mega-man-dual-override-standard"
   title_id: "mega-man-dual-override"
   region: "JP"
   edition: "standard"
   edition_name: null
-  distributor: null
-  release_date: null
-  format: "unknown"
+  distributor: "Capcom"  # (leída) meisakugame, cabecera 【カプコン】
+  release_date: "2027-04-23"
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 9  # (leída) meisakugame, columna 容量
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) meisakugame (actualizada el 18-12-2026), 【カプコン】: "ロックマン: デュアル オーバーライド | Key | 9GB"
+  source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000133890"  # (API) search.nintendo.jp: "ロックマン: デュアル オーバーライド", icode ACW5A, sform BEE_DOWNLOADABLE, maker "カプコン", sdate "2027.4.23", pprice 5490
+      checked_at: "2026-12-23"
+      fields: ["release_date"]
+  verified_at: "2026-12-23"
+- sku_id: "jp-mega-man-dual-override-deluxe"
+  title_id: "mega-man-dual-override"
+  region: "JP"
+  edition: "deluxe"
+  edition_name: "Deluxe Edition"
+  distributor: "Capcom"  # (leída) Perfectly Nintendo: "(CAPCOM)"
+  release_date: "2027-04-23"  # (leída) Perfectly Nintendo: "[out on April 23rd]"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
-  verified_at: "2026-10-13"
+  evidence: "press_report"  # (leída) Perfectly Nintendo, lista republicada el 21-12-2026: "Mega Man: Dual Override Deluxe Edition [Game Key Card] (CAPCOM): 6,490 Yen [out on April 23rd]"
+  source_url: "https://www.perfectly-nintendo.com/nintendo-switch-2-list-of-games-with-english-option-in-japan-retail/"
+  verified_at: "2026-12-23"
 
 # Persona 6 (Atlus / Sega): caja confirmada sin formato. (leída) Nintendo Insider: "Persona 6 will be released at retail
 # and digitally on the Nintendo eShop for Nintendo Switch 2 worldwide, with a release date or window unspecified."
@@ -16718,18 +16800,18 @@
   edition_name: null
   distributor: null
   release_date: "2027-04-02"
-  format: "unknown"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
+  evidence: "press_report"  # (leída) lista de Nintendo Everything de game-key cards, republicada el 21-12-2026: "Spyro: A Realm Beyond" (fila sin nota: caja NA). Antes, Nintendo Everything dijo el 10-12 "full game on cartridge" y lo rectificó el 12-12; Activision: "more specific details will be announced soon"
+  source_url: "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/"
   updates:
     - url: "https://nintendoeverything.com/nintendo-pre-order-updates-december-13-2026/"  # (listado) reservas de EE. UU. de la semana del 13-12-2026, Switch 2: "Spyro: A Realm Beyond (new) – April 2 – Amazon , Best Buy"
       checked_at: "2026-12-16"
       fields: ["release_date"]
-  verified_at: "2026-10-13"
+  verified_at: "2026-12-23"
 - sku_id: "jp-spyro-a-realm-beyond-standard"
   title_id: "spyro-a-realm-beyond"
   region: "JP"
@@ -18312,20 +18394,16 @@
   region: "NA"
   edition: "standard"
   edition_name: null
-  distributor: "PM Studios"
-  release_date: "2026-04-23"
-  format: "unknown"
+  distributor: "PM Studios"  # (leída) RPG Site: "In North America, PM Studios is distributing the physical editions of Shuten Order for Nintendo Sw[itch 2]"
+  release_date: "2026-04-30"  # (leída) RPG Site, 08-04-2026: "the physical release of Shuten Order for Nintendo Switch 2 and Nintendo Switch in North America has been rescheduled to April 30, 2026"
+  format: "full_cart"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"
-  source_url: null
-  updates:
-    - url: "https://www.rpgsite.net/news/19268-shuten-order-nintendo-switch-2-edition-physical-release-date-north-america-japan-europe-english"  # (leída) RPG Site: "will be released on April 23, 2026. | The physical edition of Shuten Order for Nintendo Switch 2 and Nintendo Switch will be distributed in North America by PM Studios."
-      checked_at: "2026-12-05"
-      fields: ["release_date", "distributor"]
-  verified_at: "2026-12-05"
+  evidence: "press_report"  # (leída) RPG Site: "The North American release will be available as a Switch 2 Edition (featuring the Switch game and the upgrade pack on a single game card) for $59.99"
+  source_url: "https://www.rpgsite.net/news/20063-shuten-order-nintendo-switch-2-edition-physical-release-date-delay-north-america-price"
+  verified_at: "2026-12-23"
 
 # ---------------------------------------------------------------------------------------------------------
 # Tanda del 2026-12-06: los 30 `pending` más antiguos (SnowRunner … Xenoblade Chronicles X). NA con la ficha de
@@ -18953,14 +19031,14 @@
   edition_name: null
   distributor: null
   release_date: null
-  format: "unknown"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (listado) https://nintendoeverything.com/nintendo-pre-order-updates-december-13-2026/: "Injustice 3 (new) – April 22 – Amazon , Best Buy"
-  source_url: null
-  verified_at: "2026-12-16"
+  evidence: "press_report"  # (leída) lista de Nintendo Everything de game-key cards, republicada el 21-12-2026: "Injustice 3" (fila sin nota: caja NA); reservas de EE. UU. del 13-12-2026: "Injustice 3 (new) – April 22 – Amazon , Best Buy" (la tienda NA da el 27-04: sin fecha)
+  source_url: "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/"
+  verified_at: "2026-12-23"
 - sku_id: "na-injustice-3-collectors"
   title_id: "injustice-3"
   region: "NA"
@@ -18985,20 +19063,20 @@
   region: "JP"
   edition: "standard"
   edition_name: null
-  distributor: "WB Games"
+  distributor: "WB Games"  # (leída) meisakugame, cabecera 【WB Games】
   release_date: "2027-04-27"
-  format: "unknown"
+  format: "game_key_card"
   cart_size_gb: null
-  download_size_gb: null
+  download_size_gb: 58.6  # (leída) meisakugame, columna 容量
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # sin fila en meisakugame; Perfectly Nintendo la lista sin la marca de key card: "Injustice 3 (WB Games): 7,040 Yen [out on April 27th]"
-  source_url: null
+  evidence: "press_report"  # (leída) meisakugame (actualizada el 18-12-2026), 【WB Games】: "★インジャスティス 3 | Key | 58.6GB"
+  source_url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"
   updates:
     - url: "https://store-jp.nintendo.com/item/software/D70010000114587"  # (API) search.nintendo.jp: "インジャスティス™ 3 / Injustice™ 3", icode ABRMA, sform BEE_DOWNLOADABLE, maker "WB Games", sdate "2027.4.27", pprice 7040
       checked_at: "2026-12-16"
       fields: ["distributor", "release_date"]
-  verified_at: "2026-12-16"
+  verified_at: "2026-12-23"
 
 # Tales of the Abyss Reprise (Bandai Namco): caja sin formato en NA (reservas de EE. UU., "TBA 2027") y en JP (API).
 - sku_id: "na-tales-of-the-abyss-reprise-standard"
@@ -19008,14 +19086,14 @@
   edition_name: null
   distributor: null
   release_date: null
-  format: "unknown"
+  format: "game_key_card"
   cart_size_gb: null
   download_size_gb: null
   includes_download_code: null
   ean: null
-  evidence: "unconfirmed"  # (listado) https://nintendoeverything.com/nintendo-pre-order-updates-december-13-2026/: "Tales of the Abyss: Reprise (new) – TBA 2027 – Amazon , Best Buy"
-  source_url: null
-  verified_at: "2026-12-16"
+  evidence: "press_report"  # (leída) lista de Nintendo Everything de game-key cards, republicada el 21-12-2026: "Tales of the Abyss Reprise" (fila sin nota: caja NA); reservas de EE. UU. del 20-12-2026: "Tales of the Abyss: Reprise – TBA 2027 – Amazon , Best Buy , GameStop"
+  source_url: "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/"
+  verified_at: "2026-12-23"
 - sku_id: "jp-tales-of-the-abyss-reprise-standard"
   title_id: "tales-of-the-abyss-reprise"
   region: "JP"
@@ -19106,3 +19184,147 @@
   evidence: "press_report"  # (leída) RPG Site: "Switch 2 collectors take note: the game arrives complete on a physical cartridge. ... the Switch 2 full-cartridge edition set at £59.99 / $69.99 / €69.99"
   source_url: "https://www.rpgsite.net/news/21747-warhammer-40000-dark-heresy-switch-2-physical-release-date-cartridge-ps5"
   verified_at: "2026-12-16"
+
+# Shrek 2 Remastered (Aspyr): cajas de Switch 2 en las tiendas de EE. UU. (estándar, Deluxe y Collector's), previstas para
+# 2027. Nintendo Everything las da por las fichas de las tiendas, sin confirmación de Aspyr: sin formato ni fecha.
+- sku_id: "na-shrek-2-remastered-standard"
+  title_id: "shrek-2-remastered"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) https://nintendoeverything.com/shrek-2-remastered-getting-nintendo-switch-2-and-switch-physical-release-pre-orders-open/, 23-12-2026: "Aspyr is readying physical versions of Shrek 2 Remastered on Nintendo Switch 2 and Switch, according to retailer listings." / "At least as far as we know, ... With the Nintendo Switch 2 version, however, it’s a game-key card." (según las fichas de las tiendas, sin confirmar)
+  source_url: null
+  verified_at: "2026-12-23"
+- sku_id: "na-shrek-2-remastered-deluxe"
+  title_id: "shrek-2-remastered"
+  region: "NA"
+  edition: "deluxe"
+  edition_name: "Deluxe Edition"
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) Nintendo Everything: "product images currently indicate that the deluxe edition and collector’s edition will be a code-in-box on Nintendo Switch 2 rather than a game-key card" (imágenes de las tiendas, sin confirmar)
+  source_url: null
+  updates:
+    - url: "https://nintendoeverything.com/shrek-2-remastered-getting-nintendo-switch-2-and-switch-physical-release-pre-orders-open/"  # (leída) Nintendo Everything, 23-12-2026: "Currently, retailers are also listing a deluxe edition and collector’s edition for Nintendo Switch 2. The former includes a premium high-quality brown leather colored steel case plus collectible Shrek 2 memorabilia items"
+      checked_at: "2026-12-23"
+      fields: ["edition"]
+  verified_at: "2026-12-23"
+- sku_id: "na-shrek-2-remastered-collectors"
+  title_id: "shrek-2-remastered"
+  region: "NA"
+  edition: "collectors"
+  edition_name: "Collector's Edition"
+  distributor: null
+  release_date: null
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) Nintendo Everything: "product images currently indicate that the deluxe edition and collector’s edition will be a code-in-box on Nintendo Switch 2 rather than a game-key card" (imágenes de las tiendas, sin confirmar)
+  source_url: null
+  updates:
+    - url: "https://nintendoeverything.com/shrek-2-remastered-getting-nintendo-switch-2-and-switch-physical-release-pre-orders-open/"  # (leída) Nintendo Everything, 23-12-2026: "The collector’s edition features these same items plus a high quality foam sign with “Beware of Ogre” design printed on it and a statue of Shrek and Donkey."
+      checked_at: "2026-12-23"
+      fields: ["edition"]
+  verified_at: "2026-12-23"
+
+# Baptiste (Firenut Games): caja anunciada para todo el mundo sin formato. (leída) Nintendo Insider, 22-12-2026: "Baptiste
+# will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 25 March 2027."
+- sku_id: "eu-baptiste-standard"
+  title_id: "baptiste"
+  region: "EU"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: "2027-03-25"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # sin cita del formato (búsqueda web del 23-12-2026)
+  source_url: null
+  updates:
+    - url: "https://www.nintendo-insider.com/baptiste-nintendo-switch-2-release-date/"  # (leída) Nintendo Insider, 22-12-2026: "Baptiste will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 25 March 2027."
+      checked_at: "2026-12-23"
+      fields: ["release_date"]
+  verified_at: "2026-12-23"
+- sku_id: "na-baptiste-standard"
+  title_id: "baptiste"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: "2027-03-25"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # sin cita del formato (búsqueda web del 23-12-2026)
+  source_url: null
+  updates:
+    - url: "https://www.nintendo-insider.com/baptiste-nintendo-switch-2-release-date/"  # (leída) Nintendo Insider, 22-12-2026: "Baptiste will be released at retail and digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 25 March 2027."
+      checked_at: "2026-12-23"
+      fields: ["release_date"]
+  verified_at: "2026-12-23"
+
+# The Liar Princess and the Blind Prince: en Switch 2 se vende dentro de la recopilación japonesa "Storybook Series: The
+# Liar Princess / The Cruel King" (絵本シリーズ 「嘘つき姫」の章/「わるい王様」の章), de Nippon Ichi Software, en game-key card.
+# Sin caja occidental anunciada.
+- sku_id: "jp-the-liar-princess-and-the-blind-prince-standard"
+  title_id: "the-liar-princess-and-the-blind-prince"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nippon Ichi Software"  # (leída) Gematsu: "Nippon Ichi Software has announced Storybook Series"; meisakugame, cabecera 【日本一ソフトウェア】
+  release_date: "2027-02-25"  # (leída) Gematsu: "It will launch for PlayStation 5 , Switch 2 , and Switch on February 25, 2027 in Japan for 4,980 yen."
+  format: "game_key_card"
+  cart_size_gb: null
+  download_size_gb: 5
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) Gematsu, 17-12-2026: "The PlayStation 5 and Switch versions will be digital-only, while the Switch 2 version will also ship on a physical game-key card."; meisakugame: "★絵本シリーズ 「嘘つき姫」の章/「わるい王様」の章 | Key | 5GB"
+  source_url: "https://www.gematsu.com/2026/12/storybook-series-the-liar-princess-the-cruel-king-announced-for-ps5-switch-2-and-switch"
+  updates:
+    - url: "https://meisakugame.garyoutensei.com/data/switch2packagekey.html"  # (leída) meisakugame (actualizada el 18-12-2026), 【日本一ソフトウェア】: "★絵本シリーズ 「嘘つき姫」の章/「わるい王様」の章 | Key | 5GB"
+      checked_at: "2026-12-23"
+      fields: ["size"]
+  verified_at: "2026-12-23"
+
+# Gal Guardians: Servants of the Dark (Inti Creates): caja japonesa de la versión de Switch 2, con edición limitada, sin
+# formato confirmado. Perfectly Nintendo la lista sin la marca de key card; la lista de key cards de Nintendo Everything trae
+# "Gal Guardians: Servants of the Dark" sin nota, pero la propia Nintendo Everything solo conoce la caja japonesa ("In Japan, a
+# physical release is confirmed, which includes a limited edition. We’ll keep you posted about import pre-orders.").
+- sku_id: "jp-gal-guardians-servants-of-the-dark-standard"
+  title_id: "gal-guardians-servants-of-the-dark"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "Inti Creates"
+  release_date: "2027-01-28"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # sin fila en meisakugame (23-12-2026); fuentes contradictorias (ver cabecera)
+  source_url: null
+  updates:
+    - url: "https://www.perfectly-nintendo.com/nintendo-switch-2-list-of-games-with-english-option-in-japan-retail/"  # (leída) Perfectly Nintendo, lista republicada el 21-12-2026: "Gal Guardians Servants of the Dark (Inti Creates): 7,590 Yen [out on January 28th]"
+      checked_at: "2026-12-23"
+      fields: ["distributor", "release_date"]
+  verified_at: "2026-12-23"

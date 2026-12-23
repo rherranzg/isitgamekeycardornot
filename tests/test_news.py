@@ -203,3 +203,30 @@ def test_build_news_candidates_keeps_launch_trailers_about_the_box(title: Title)
     candidates, _ = build_news_candidates([item], [title])
 
     assert [candidate.title_id for candidate in candidates] == ["example-game"]
+
+
+@pytest.mark.parametrize(
+    "headline",
+    [
+        "Example Game gets Tagah DLC release date, trailer",
+        "Example Game free expansion 'Steelslayer' announced",
+        "Example Game add-on launches January 13, 2027",
+        "Example Game Season Pass release date revealed",
+        "Example Game 追加コンテンツ 発売日決定",
+    ],
+)
+def test_build_news_candidates_skips_dlc_news(title: Title, headline: str) -> None:
+    item = build_news_item(headline, f"{headline} | Switch 2")
+
+    assert build_news_candidates([item], [title]) == ([], [])
+
+
+def test_build_news_candidates_keeps_dlc_news_about_the_box(title: Title) -> None:
+    item = build_news_item(
+        "Example Game Complete Edition with all DLC getting physical release",
+        "Example Game Complete Edition with all DLC getting physical release | Switch 2",
+    )
+
+    candidates, _ = build_news_candidates([item], [title])
+
+    assert [candidate.title_id for candidate in candidates] == ["example-game"]

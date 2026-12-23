@@ -33,8 +33,13 @@ TOPIC_PATTERNS = {
 }
 # Only these topics are reported for news that names no known title (Japanese names, renamed games).
 UNMATCHED_TOPICS = frozenset({"format"})
-# Headlines that are noise unless they also talk about the box: a launch trailer is for a game already dated.
-NOISE_HEADLINE = re.compile(r"launch trailer", re.IGNORECASE)
+# Headlines that are noise unless they also talk about the box: a launch trailer is for a game already
+# dated, and DLC, expansions, add-ons and season passes are never a new box or a new date of the game.
+NOISE_HEADLINE = re.compile(
+    r"launch trailer|\bDLC\b|\bexpansions?\b|\badd-?ons?\b|season pass|downloadable content|"
+    r"追加コンテンツ|확장팩",
+    re.IGNORECASE,
+)
 
 
 class Feed(BaseModel):
@@ -197,7 +202,7 @@ def find_topics(text: str) -> list[str]:
 
 
 def is_noise_headline(headline: str) -> bool:
-    """True if the headline is a kind of news that never brings a new box or date (a launch trailer),
+    """True if the headline is a kind of news that never brings a new box or date (a launch trailer, a DLC),
     unless the headline itself talks about the box."""
     return NOISE_HEADLINE.search(headline) is not None and "format" not in find_topics(headline)
 

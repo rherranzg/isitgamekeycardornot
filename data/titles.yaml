@@ -95,7 +95,7 @@
   publisher: IO Interactive
   release_date: '2027-03-18'
   status: pending
-  last_checked_at: '2026-10-28T10:35:53+01:00'
+  last_checked_at: '2026-12-23T17:20:00+01:00'
 - title_id: 1000xresist
   igdb_id: 218282
   name: 1000xResist
@@ -644,7 +644,7 @@
   publisher: Fictions
   release_date: '2027-01-07'
   status: pending
-  last_checked_at: '2026-11-02T16:08:28+01:00'
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: arms
   igdb_id: 26759
   name: Arms
@@ -801,7 +801,7 @@
     fields:
     - release_date
   status: pending
-  last_checked_at: '2026-11-23T20:50:00+01:00'
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: barbie-horse-ride-rescue
   igdb_id: 398424
   name: 'Barbie: Horse Ride & Rescue'
@@ -1572,9 +1572,14 @@
   igdb_id: 2117
   name: DayZ
   publisher: Bohemia Interactive
-  release_date: '2026'
+  release_date: '2026-08-20'
+  updates:
+  - url: https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/DayZ-Cool-Edition-3158041.html
+    checked_at: '2026-12-23'
+    fields:
+    - release_date
   status: completed
-  last_checked_at: '2026-09-17'
+  last_checked_at: '2026-12-23T16:52:00+01:00'
 - title_id: dead-age-2
   igdb_id: 127098
   name: Dead Age 2
@@ -1653,7 +1658,7 @@
   publisher: Ysbryd Games
   release_date: '2026'
   status: pending
-  last_checked_at: '2026-10-13T18:04:02+02:00'
+  last_checked_at: '2026-12-23T16:52:00+01:00'
 - title_id: denshattack
   igdb_id: 361826
   name: Denshattack!
@@ -2655,9 +2660,14 @@
   igdb_id: 317592
   name: Inazuma Eleven Re
   publisher: LEVEL-5
-  release_date: '2026'
+  release_date: null
+  updates:
+  - url: https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date
+    checked_at: '2026-12-23'
+    fields:
+    - release_date
   status: pending
-  last_checked_at: '2026-10-13T19:02:55+02:00'
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: inazuma-eleven-victory-road
   igdb_id: 72812
   name: 'Inazuma Eleven: Victory Road'
@@ -2690,7 +2700,7 @@
   igdb_id: 230366
   name: 'Into the Dead: Our Darkest Days'
   publisher: PikPok / Boltray Games
-  release_date: '2027'
+  release_date: '2027-03-10'
   status: pending
   last_checked_at: '2026-10-13T19:02:55+02:00'
 - title_id: ira
@@ -3131,9 +3141,9 @@
   igdb_id: 381249
   name: 'Mega Man: Dual Override'
   publisher: Capcom
-  release_date: 2027-Q2
+  release_date: '2027-04-23'
   status: pending
-  last_checked_at: '2026-10-13T19:38:52+02:00'
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: melty-blood-twi-lumina
   igdb_id: 400268
   name: 'Melty Blood: Twi-Lumina'
@@ -3334,7 +3344,7 @@
   publisher: 11 bit studios
   release_date: '2026-09-02'
   status: pending
-  last_checked_at: '2026-11-12T13:00:11+01:00'
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: moros-protocol
   igdb_id: 199668
   name: Moros Protocol
@@ -4411,7 +4421,7 @@
   publisher: EXNOA LLC / Spike Chunsoft
   release_date: '2025-11-27'
   status: pending
-  last_checked_at: '2026-12-05T14:23:45+01:00'
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: sid-meier-s-civilization-vii
   igdb_id: 305006
   name: Sid Meier's Civilization VII
@@ -4591,7 +4601,7 @@
   publisher: Activision
   release_date: '2027-04-02'
   status: pending
-  last_checked_at: '2026-12-16T11:28:49+01:00'
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: squirrel-with-a-gun
   igdb_id: 213473
   name: Squirrel with a Gun
@@ -5901,9 +5911,14 @@
   igdb_id: 24054
   name: Caves of Qud
   publisher: Freehold Games / Kitfox Games
-  release_date: null
+  release_date: '2026-12-17'
+  updates:
+  - url: https://nintendoeverything.com/caves-of-qud-getting-new-nintendo-switch-2-version-physical-release-confirmed/
+    checked_at: '2026-12-23'
+    fields:
+    - release_date
   status: pending
-  last_checked_at: '2026-10-13T17:35:08+02:00'
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: chit-chat-party
   igdb_id: 420680
   name: Chit Chat Party!
@@ -6657,8 +6672,8 @@
   name: Shrek 2 Remastered
   publisher: Aspyr Media
   release_date: '2026-11-10'
-  status: completed
-  last_checked_at: '2026-11-12T12:50:48+01:00'
+  status: pending
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: silly-polly-beast
   igdb_id: 157379
   name: Silly Polly Beast
@@ -6811,8 +6826,8 @@
   name: Hark the Ghoul
   publisher: Kwalee
   release_date: '2027-01-21'
-  status: pending
-  last_checked_at: '2026-11-27T16:07:58+01:00'
+  status: completed
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: stardust-wish-of-witch
   igdb_id: 386172
   name: 'Stardust: Wish of Witch'
@@ -6875,8 +6890,8 @@
   name: Demon Turf
   publisher: Playtonic Friends
   release_date: '2026-12-22'
-  status: pending
-  last_checked_at: '2026-12-16T11:30:16+01:00'
+  status: completed
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: dispatch-season-2
   igdb_id: 433018
   name: 'Dispatch: Season 2'
@@ -6938,8 +6953,8 @@
   name: 'Ace Attorney: Next Chapter'
   publisher: Capcom
   release_date: null
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: alphadia-f
   igdb_id: 423385
   name: Alphadia F
@@ -6973,29 +6988,29 @@
   name: 'Corpse Party II: Darkness Distortion'
   publisher: MAGES. / Marvelous Europe Ltd. / XSEED Games
   release_date: '2027-07-22'
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:02:00+01:00'
 - title_id: dawnfire
   igdb_id: 434485
   name: Dawnfire
   publisher: ProbablyMonsters
   release_date: '2027'
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: dead-rising-wreckoning
   igdb_id: 434460
   name: Dead Rising Wreckoning
   publisher: Capcom
   release_date: '2028'
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: dungeons-of-dusk
   igdb_id: 380425
   name: Dungeons of Dusk
   publisher: New Blood Interactive
   release_date: null
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: final-fantasy-x-x-2-hd-remaster
   igdb_id: 14144
   name: Final Fantasy X/X-2 HD Remaster
@@ -7009,35 +7024,40 @@
   publisher: Warner Bros. Games
   release_date: '2027-04-27'
   status: pending
-  last_checked_at: '2026-12-16T11:32:19+01:00'
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: it-takes-another-two
   igdb_id: 434478
   name: It Takes Another Two
   publisher: Electronic Arts
   release_date: '2028'
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: llamalandia
   igdb_id: 258002
   name: Llamalandia
   publisher: Raw Fury
   release_date: 2027-Q3
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:02:00+01:00'
 - title_id: lufona-lior-s-nocturne
   igdb_id: 434455
   name: 'Lufona: Lior''s Nocturne'
   publisher: SHIFT UP
   release_date: '2027'
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: minami-lane
   igdb_id: 276203
   name: Minami Lane
   publisher: Doot / Seaven Studio / Wholesome Games Presents
-  release_date: null
-  status: new
-  last_checked_at: null
+  release_date: '2026-12-05'
+  updates:
+  - url: https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Minami-Lane-Nintendo-Switch-2-Edition-3261281.html
+    checked_at: '2026-12-23'
+    fields:
+    - release_date
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: monster-jam-mania
   igdb_id: 434304
   name: Monster Jam Mania
@@ -7064,15 +7084,15 @@
   name: Reg Mortus
   publisher: null
   release_date: null
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: salt-and-sacrilege
   igdb_id: 434065
   name: Salt and Sacrilege
   publisher: Ska Studios
   release_date: '2027'
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: soma
   igdb_id: 9727
   name: Soma
@@ -7085,8 +7105,8 @@
   name: 'Star Wars: Knights of the Old Republic - Remake'
   publisher: Lucasfilm Games
   release_date: null
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: storyteller
   igdb_id: 159299
   name: Storyteller
@@ -7100,7 +7120,7 @@
   publisher: Bandai Namco Entertainment
   release_date: '2027'
   status: pending
-  last_checked_at: '2026-12-16T11:32:19+01:00'
+  last_checked_at: '2026-12-23T16:46:00+01:00'
 - title_id: the-convenience-store
   igdb_id: 129292
   name: The Convenience Store
@@ -7113,8 +7133,8 @@
   name: The Fall of Sil Myrrha
   publisher: Focus Entertainment
   release_date: null
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: the-precinct
   igdb_id: 249013
   name: The Precinct
@@ -7127,22 +7147,22 @@
   name: 'The Simpsons: Hit & Run'
   publisher: Activision
   release_date: 2027-Q3
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: twilight-code
   igdb_id: 411967
   name: Twilight Code
   publisher: null
   release_date: null
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: twin-peaks-the-game
   igdb_id: 434066
   name: 'Twin Peaks: The Game'
   publisher: PM Studios
   release_date: null
-  status: new
-  last_checked_at: null
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
 - title_id: warhammer-40-000-boltgun
   igdb_id: 203258
   name: 'Warhammer 40,000: Boltgun'
@@ -7171,3 +7191,66 @@
   release_date: '2027-03-25'
   status: pending
   last_checked_at: '2026-12-16T11:32:19+01:00'
+- title_id: arcade-archives-2-radical-radial
+  igdb_id: 436069
+  name: 'Arcade Archives 2: Radical Radial'
+  publisher: Hamster Corporation
+  release_date: '2026-12-17'
+  status: completed
+  last_checked_at: '2026-12-23T17:02:00+01:00'
+- title_id: arcade-archives-2-ridge-racer-2
+  igdb_id: 436072
+  name: 'Arcade Archives 2: Ridge Racer 2'
+  publisher: Hamster Corporation
+  release_date: '2026-12-17'
+  status: completed
+  last_checked_at: '2026-12-23T17:02:00+01:00'
+- title_id: console-archives-nekozamurai
+  igdb_id: 436108
+  name: 'Console Archives: Nekozamurai'
+  publisher: Hamster Corporation
+  release_date: '2026-12-17'
+  status: completed
+  last_checked_at: '2026-12-23T17:02:00+01:00'
+- title_id: curse-of-the-crimson-stag
+  igdb_id: 400795
+  name: Curse of the Crimson Stag
+  publisher: Daedalic Entertainment
+  release_date: '2027-01-18'
+  status: pending
+  last_checked_at: '2026-12-23T17:02:00+01:00'
+- title_id: gal-guardians-servants-of-the-dark
+  igdb_id: 317701
+  name: 'Gal Guardians: Servants of the Dark'
+  publisher: Inti Creates
+  release_date: '2027-01-28'
+  status: pending
+  last_checked_at: '2026-12-23T17:02:00+01:00'
+- title_id: rollercoaster-tycoon-3-complete-edition
+  igdb_id: 138341
+  name: 'RollerCoaster Tycoon 3: Complete Edition'
+  publisher: Aspyr Media / Frontier Foundry
+  release_date: '2026-12-16'
+  status: pending
+  last_checked_at: '2026-12-23T17:02:00+01:00'
+- title_id: schrodinger-s-call
+  igdb_id: 276832
+  name: Schrödinger's Call
+  publisher: Shueisha Games
+  release_date: '2026-10-28'
+  status: pending
+  last_checked_at: '2026-12-23T17:02:00+01:00'
+- title_id: the-legend-of-heroes-trails-beyond-the-horizon-ii-welcome-to-no-world
+  igdb_id: 429179
+  name: 'The Legend of Heroes: Trails Beyond the Horizon II - Welcome to No World'
+  publisher: Nihon Falcom
+  release_date: '2027'
+  status: pending
+  last_checked_at: '2026-12-23T17:35:00+01:00'
+- title_id: the-liar-princess-and-the-blind-prince
+  igdb_id: 82370
+  name: The Liar Princess and the Blind Prince
+  publisher: NIS America / Nippon Ichi Software
+  release_date: '2027-02-25'
+  status: pending
+  last_checked_at: '2026-12-23T17:02:00+01:00'

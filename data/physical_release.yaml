@@ -551,9 +551,9 @@
   checked_at: "2026-10-14"
 - title_id: "dayz"
   has_physical_release: false
-  evidence: "official"
+  evidence: "official"  # (leída) Bohemia Interactive: "DayZ on Switch 2 is also a digital edition only , and we have no plans at the moment to release a physical version."
   source_url: "https://www.bohemia.net/en/blog/dayz-switch2"
-  checked_at: "2026-09-17"
+  checked_at: "2026-12-23"
 - title_id: "brotato-nintendo-switch-2-edition"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Brotato - Nintendo Switch™ 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (leída) Nintendo Life: "Upgrade Path | Via Brotato (Switch eShop) | Free — Free — Free"; (API) search.nintendo.jp: "Brotato Nintendo Switch 2 Edition", icode BBGPA, sdate "2025.11.20", sform BEE_DL, pprice: null
@@ -2998,11 +2998,6 @@
   evidence: "official"  # (leída) ficha oficial de Nintendo: "A Little to the Left Nintendo Switch™ 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"
   source_url: "https://www.nintendo.com/us/store/products/a-little-to-the-left-nintendo-switch-2-edition-switch-2/"
   checked_at: "2026-11-12"
-- title_id: "shrek-2-remastered"
-  has_physical_release: false
-  evidence: "official"  # (leída) ficha oficial de Nintendo: "Shrek 2 Remastered | Version | Nintendo Switch 2 | Edition | Digital"; búsqueda web sin ningún listado físico de Switch 2; sin ficha en search.nintendo.jp
-  source_url: "https://www.nintendo.com/us/store/products/shrek-2-remastered-switch-2/"
-  checked_at: "2026-11-12"
 - title_id: "the-outlast-trials"
   has_physical_release: false
   evidence: "unconfirmed"  # (leída) https://www.gematsu.com/2026/10/the-outlast-trials-now-available-for-switch-2: "Red Barrels has released a Switch 2 version of cooperative survival horror game The Outlast Trials via Nintendo eShop for $39.99." (salida sin anuncio previo); la ficha de Nintendo US llega sin texto; sin ficha en search.nintendo.jp ni listado físico en la búsqueda web
@@ -3167,10 +3162,9 @@
   checked_at: "2026-12-05"
 - title_id: "demon-turf"
   has_physical_release: false
-  region: "NA"
-  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Demon Turf | Version | Nintendo Switch 2 | Edition | Digital"; Gematsu (01-12-2026) solo habla de la descarga y del descuento para quien tiene la versión digital de Switch
-  source_url: "https://www.nintendo.com/us/store/products/demon-turf-switch-2/"
-  checked_at: "2026-12-05"
+  evidence: "press_report"  # (leída) Nintendo Insider, 21-12-2026: "Demon Turf Nintendo Switch 2 Edition will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 22 December 2026."; ficha de Nintendo US: "Edition | Digital"
+  source_url: "https://www.nintendo-insider.com/demon-turf-nintendo-switch-2-edition-release-date/"
+  checked_at: "2026-12-23"
 - title_id: "panzer-dragoon-zwei-remake"
   has_physical_release: false
   evidence: "press_report"  # (leída) Nintendo Everything: "Forever Entertainment is publishing the game on January 21, 2027. The title will be sold as a digital download at launch."
@@ -3261,3 +3255,59 @@
   evidence: "official"  # (leída) ficha oficial de Nintendo US: "Brew & Dash | Version | Nintendo Switch 2 | Edition | Digital"
   source_url: "https://www.nintendo.com/us/store/products/brew-and-dash-switch-2/"
   checked_at: "2026-12-16"
+- title_id: "hark-the-ghoul"
+  has_physical_release: false
+  evidence: "press_report"  # (leída) Nintendo Insider, 21-12-2026: "Hark The Ghoul will be released digitally on the Nintendo eShop for Nintendo Switch 2 and Nintendo Switch worldwide on 21 January 2027."
+  source_url: "https://www.nintendo-insider.com/hark-the-ghoul-nintendo-switch-2-release-date/"
+  checked_at: "2026-12-23"
+- title_id: "arcade-archives-2-radical-radial"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Arcade Archives 2 RADICAL RADIAL | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 ラジカルラジアル", sform BEE_DL, sdate "2026.12.17", pprice null
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-radical-radial-switch-2/"
+  checked_at: "2026-12-23"
+- title_id: "arcade-archives-2-ridge-racer-2"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Arcade Archives 2 RIDGE RACER 2 | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 リッジレーサー2", sform BEE_DL, sdate "2026.12.17", pprice null
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-ridge-racer-2-switch-2/"
+  checked_at: "2026-12-23"
+- title_id: "console-archives-nekozamurai"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Console Archives NEKOZAMURAI | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "コンソールアーカイブス 猫侍", sform BEE_DL, sdate "2026.12.17", pprice null
+  source_url: "https://www.nintendo.com/us/store/products/console-archives-nekozamurai-switch-2/"
+  checked_at: "2026-12-23"
+- title_id: "schrodinger-s-call"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Schrödinger's Call | Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/schrodingers-call-switch-2/"
+  checked_at: "2026-12-23"
+- title_id: "schrodinger-s-call"
+  has_physical_release: false
+  region: "JP"
+  evidence: "official"  # (API) search.nintendo.jp: "シュレディンガーズ・コール", maker "集英社ゲームズ", sform BEE_DL, sdate "2026.10.29", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://store-jp.nintendo.com/item/software/D70010000127730"
+  checked_at: "2026-12-23"
+- title_id: "rollercoaster-tycoon-3-complete-edition"
+  has_physical_release: false
+  region: "JP"
+  evidence: "official"  # (API) search.nintendo.jp: "RollerCoaster Tycoon 3 Complete Edition", maker "Atari", sform BEE_DL, sdate "2026.12.17", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://store-jp.nintendo.com/item/software/D70010000141588"
+  checked_at: "2026-12-23"
+- title_id: "corpse-party-ii-darkness-distortion"
+  has_physical_release: false
+  region: "NA"
+  evidence: "press_report"  # (leída) Gematsu, 08-12-2026: "The Switch 2 version will be a digital-only relase." / "The physical “Ayame’s Mercy Edition,” now available for pre-order on the Marvelous USA online store ... on the Nintendo Switch , PlayStation 4, and PlayStation 5" / "A standard edition will also be released physically on the Nintendo Switch, PlayStation 5, and PlayStation 4". No vale para todo el juego: JB Hi-Fi (Australia) tiene ficha de Switch 2 en game-key card ("GAME-KEY CARD | 7 GB Full game download via the internet is required.")
+  source_url: "https://gematsu.com/2026/12/corpse-party-ii-darkness-distortion-adds-switch-2-version-delayed-to-july-22-2027"
+  checked_at: "2026-12-23"
+- title_id: "minami-lane"
+  has_physical_release: false
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Minami Lane - Nintendo Switch™ 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | ... | Edition | Digital"
+  source_url: "https://www.nintendo.com/us/store/products/minami-lane-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-23"
+- title_id: "minami-lane"
+  has_physical_release: false
+  region: "JP"
+  evidence: "official"  # (API) search.nintendo.jp: "Minami Lane おいでませ、みなみ通りへ Nintendo Switch 2 Edition", maker "Seaven Studio", sform BEE_DL, sdate "2026.12.6", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://store-jp.nintendo.com/item/software/D70010000138281"
+  checked_at: "2026-12-23"
