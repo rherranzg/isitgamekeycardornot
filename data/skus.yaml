@@ -19328,3 +19328,80 @@
       checked_at: "2026-12-23"
       fields: ["distributor", "release_date"]
   verified_at: "2026-12-23"
+
+# Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition: cajas de Nintendo en NA (cartucho completo, ficha de
+# Nintendo Life), KR y ASIA (sin formato, 30-07-2026 según las APIs de Nintendo Corea y Hong Kong).
+- sku_id: "na-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-standard"
+  title_id: "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nintendo"
+  release_date: "2026-07-30"  # (leída) Nintendo Life: "Nintendo Switch 2 | [North America (United States, Canada etc.)] 30th Jul 2026 — $69.99" (la eShop, el 09-06)
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de juego de Nintendo Life: "Physical Release | Standard Game Card", con fila de la caja en $
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition"
+  updates:
+    - url: "https://www.nintendo.com/us/store/products/xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-switch-2/"  # (API) Nintendo of America: softwarePublisher "Nintendo"
+      checked_at: "2026-12-23"
+      fields: ["distributor"]
+  verified_at: "2026-12-23"
+- sku_id: "kr-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-standard"
+  title_id: "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition"
+  region: "KR"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nintendo"
+  release_date: "2026-07-30"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # Enuri devolvió una página vacía (23-12-2026); Danawa sigue bloqueado
+  source_url: null
+  updates:
+    - url: "https://store.nintendo.co.kr/70010000122673"  # (API) Nintendo Corea: "제노블레이드 크로니클스 디피니티브 에디션 Nintendo Switch 2 Edition", category ["패키지 버전","다운로드 버전"], publisher "한국닌텐도", releaseDatePackage 2026-07-30
+      checked_at: "2026-12-23"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-23"
+- sku_id: "asia-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-standard"
+  title_id: "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition"
+  region: "ASIA"
+  edition: "standard"
+  edition_name: null
+  distributor: "Nintendo"
+  release_date: "2026-07-30"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # (leída) toyorgame.com.sg (https://toyorgame.com.sg/products/ns2-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition): "NS2 Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition", variante "(Asia) Standard Edition", sin marca de formato
+  source_url: null
+  updates:
+    - url: "https://ec.nintendo.com/HK/zh/titles/70010000122674"  # (API) Nintendo Hong Kong: "異度神劍 終極版 Nintendo Switch 2 Edition", category ["盒裝版","下載版"], publisher "Nintendo", releaseDatePackage 2026-07-30
+      checked_at: "2026-12-23"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-23"
+
+# Yooka-Replaylee: caja NA en cartucho completo (ficha de Nintendo Life), 18-12-2025.
+- sku_id: "na-yooka-replaylee-standard"
+  title_id: "yooka-replaylee"
+  region: "NA"
+  edition: "standard"
+  edition_name: null
+  distributor: null
+  release_date: "2025-12-18"  # (leída) Nintendo Life: "Nintendo Switch 2 | [North America (United States, Canada etc.)] 18th Dec 2025 — $49.99" (la eShop, el 09-10-2025)
+  format: "full_cart"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "press_report"  # (leída) ficha de juego de Nintendo Life: "Physical Release | Standard Game Card", con fila de la caja en $
+  source_url: "https://www.nintendolife.com/games/nintendo-switch-2/yooka-replaylee"
+  verified_at: "2026-12-23"

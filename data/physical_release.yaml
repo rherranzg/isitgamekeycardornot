@@ -21,9 +21,9 @@
   checked_at: "2026-10-21"
 - title_id: "amanda-the-adventurer-3"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (leída) ficha US de Switch 2: "Select a product | Standard Edition" (sin "Edition | Digital"); Nintendo Life sin campo "Physical Release"; (API) search.nintendo.jp: "Amanda the Adventurer 3", icode ABZ3A, sdate "2026.5.28", sform BEE_DL, pprice: null
-  source_url: null
-  checked_at: "2026-10-21"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Amanda the Adventurer 3 | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Amanda the Adventurer 3", sform BEE_DL, sdate "2026.5.28", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/amanda-the-adventurer-3-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "and-roger"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "and Roger | Version | Nintendo Switch 2 | Edition | Digital"; sin entrada en meisakugame ni ficha en search.nintendo.jp
@@ -306,9 +306,9 @@
   checked_at: "2026-10-14"
 - title_id: "arizona-sunshine"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: sin anuncio de caja (el remake aún no tiene fecha)
-  source_url: null
-  checked_at: "2026-09-26"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Arizona Sunshine will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 21 January 2027."
+  source_url: "https://www.nintendo-insider.com/blast-through-zombie-hordes-in-arizona-sunshine-on-nintendo-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "asdivine-knot"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Asdivine Knot - Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "アスディバインノット Nintendo Switch 2 Edition", icode BWAFA, sdate "2026.9.4", sform BEE_DL, pprice: null
@@ -341,9 +341,9 @@
   checked_at: "2026-10-21"
 - title_id: "beyblade-x-evobattle"
   has_physical_release: false
-  evidence: "unconfirmed"  # la Package Edition japonesa (con peonza) es de Switch 1 (API: hard 1_HAC, pprice 8228); (API) search.nintendo.jp: "ベイブレードエックス エボバトル Nintendo Switch 2 Edition", icode BNZTA, sdate "2025.12.18", sform BEE_DL, pprice: null; Nintendo Life: Upgrade Path de pago; la ficha US no se pudo leer
-  source_url: null
-  checked_at: "2026-10-21"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "BEYBLADE X EVOBATTLE Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "ベイブレードエックス エボバトル Nintendo Switch 2 Edition", sform BEE_DL, pprice null; la Package Edition japonesa (con peonza) es de Switch 1 (hard 1_HAC, pprice 8228)
+  source_url: "https://www.nintendo.com/us/store/products/beyblade-x-evobattle-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "big-walk"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Big Walk | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "『Big Walk』", icode ABJDA, sdate "2026.8.4", sform BEE_DL, pprice: null
@@ -366,9 +366,9 @@
   checked_at: "2026-10-21"
 - title_id: "blood-dungeon"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Blood Dungeon ブラッドダンジョン - Nintendo Switch 2 Edition", icode BTWUA, sdate "2026.8.26", sform BEE_DL, pprice: null; la ficha US no se pudo leer
-  source_url: null
-  checked_at: "2026-10-21"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Blood Dungeon - Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "Blood Dungeon ブラッドダンジョン - Nintendo Switch 2 Edition", sform BEE_DL, sdate "2026.8.26", pprice null (ya a la venta)
+  source_url: "https://www.nintendo.com/us/store/products/blood-dungeon-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "blood-refreshed-supply"
   has_physical_release: false
   evidence: "press_report"  # (leída) Nintendo Life: "Upgrade Path | Via Blood: Refreshed Supply (Switch eShop) | Free — Free — Free"
@@ -591,9 +591,9 @@
   checked_at: "2026-09-26"
 - title_id: "broken-sword-shadow-of-the-templars-reforged"
   has_physical_release: false
-  evidence: "unconfirmed"  # la caja de Red Art Games es de Switch 1; Nintendo Life: Upgrade Path de pago; Gematsu: "released ... via Nintendo eShop" (sin "digital-only"); la ficha US no se pudo leer
-  source_url: null
-  checked_at: "2026-10-21"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Broken Sword: Shadow of the Templars Reforged Nintendo Switch 2 Edition is now available digitally on the Nintendo eShop for Nintendo Switch 2 worldwide."
+  source_url: "https://www.nintendo-insider.com/broken-sword-shadow-of-the-templars-reforged-nintendo-switch-2-edition-now-available/"
+  checked_at: "2026-12-23"
 - title_id: "core-keeper"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Core Keeper – Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "Core Keeper Nintendo Switch 2 Edition", icode BFBFA, sdate "2026.1.29", sform BEE_DL, pprice: null; sin fila en meisakugame; Danawa sin caja de Switch 2; toyorgame y VideoGamesPlus.ca, ninguna
@@ -621,19 +621,19 @@
   checked_at: "2026-11-03"
 - title_id: "carmageddon-rogue-shift"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop; ningún listado físico (toyorgame solo tiene la caja de PS5); Nintendo Life sin campo "Physical Release"; la ficha US no se pudo leer
-  source_url: null
-  checked_at: "2026-10-21"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Carmageddon: Rogue Shift will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 6 February 2026."
+  source_url: "https://www.nintendo-insider.com/crush-the-wasted-in-carmageddon-rogue-shift-on-nintendo-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "cultic"
   has_physical_release: false
-  evidence: "unconfirmed"  # (leída) Nintendo Everything, https://nintendoeverything.com/cultic-coming-to-nintendo-switch-2/: "Fans will be able to pick up the game as a digital download." (frase de plantilla, no cita); sin ficha de Switch 2 en los catálogos de Nintendo EU, NA ni JP (API) pese a la fecha del 23-07-2026; la Complete Edition física de Atari no incluye Switch 2; Danawa sin caja de Switch 2; toyorgame y VideoGamesPlus.ca, ninguna
-  source_url: null
-  checked_at: "2026-11-03"
+  evidence: "press_report"  # (leída) Nintendo Insider: "CULTIC will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 23 July 2026."
+  source_url: "https://www.nintendo-insider.com/crawl-from-your-grave-in-cultic-on-nintendo-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "brightfall"
   has_physical_release: false
-  evidence: "unconfirmed"
-  source_url: null
-  checked_at: "2026-09-17"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Brightfall will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide, with a release date or window unspecified."
+  source_url: "https://www.nintendo-insider.com/fight-back-the-living-darkness-in-brightfall-on-nintendo-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "colorbound"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Colorbound – Nintendo Switch™ 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "Colorbound – Nintendo Switch 2 Edition", icode BS3SA, sdate "2026.10.15", sform BEE_DL, pprice: null; sin fila en meisakugame; Danawa sin caja de Switch 2; toyorgame y VideoGamesPlus.ca, ninguna
@@ -656,9 +656,9 @@
   checked_at: "2026-10-21"
 - title_id: "clean-up-earth"
   has_physical_release: false
-  evidence: "unconfirmed"  # (leída) Kickpush, https://kickpush.prezly.com/clean-up-earth-is-now-available-oaxaq3: "Clean Up Earth is now available on PC (Steam and Epic Games Store), PlayStation 5, and Xbox Series on April 2, 2026. A Nintendo Switch 2 version will be announced at a later date."; sin ficha de Switch 2 en los catálogos de Nintendo EU, NA ni JP (API); Danawa sin caja de Switch 2; toyorgame y VideoGamesPlus.ca, ninguna
-  source_url: null
-  checked_at: "2026-11-03"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Clean Up Earth will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide in April 2026."
+  source_url: "https://www.nintendo-insider.com/clean-up-earth-out-on-nintendo-switch-2-this-april/"
+  checked_at: "2026-12-23"
 - title_id: "cast-n-chill"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Cast n Chill - Nintendo Switch™ 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (leída) Nintendo Life: "Upgrade Path | Via Cast n Chill (Switch eShop) | Free — Free — Free"; (API) search.nintendo.jp: "Cast n Chill - Nintendo Switch 2 Edition", icode BRDZA, sdate "2025.12.18", sform BEE_DL, pprice: null
@@ -696,9 +696,9 @@
   checked_at: "2026-10-21"
 - title_id: "deadzone-rogue"
   has_physical_release: false
-  evidence: "unconfirmed"  # (leída) ficha US, https://www.nintendo.com/us/store/products/deadzone-rogue-switch-2/: "Version | Nintendo Switch 2 | Select an edition | Digital -" (el selector no basta; la Deluxe Edition es un pack digital); Nintendo Life sin campo "Physical Release"; Gematsu no habla de cajas; (API) search.nintendo.jp: "Deadzone: Rogue", icode ABAMA, sdate "2026.3.17", sform BEE_DL, pprice: null; Danawa sin caja de Switch 2; toyorgame y VideoGamesPlus.ca, ninguna
-  source_url: null
-  checked_at: "2026-11-03"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Deadzone: Rogue will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 17 March 2026."
+  source_url: "https://www.nintendo-insider.com/battle-hostile-machines-in-deadzone-rogue-on-nintendo-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "dear-me-i-was"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Dear me, I was... | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Dear me, I was ...", icode AAW8A, sdate "2025.7.31", sform BEE_DL, pprice: null; sin fila en meisakugame; Danawa sin caja de Switch 2; toyorgame y VideoGamesPlus.ca, ninguna
@@ -962,25 +962,25 @@
 # mención de caja en la cobertura de anuncio (GoNintendo, Gematsu, Nintendo Insider, play.asia).
 - title_id: "kingdom-iii-rising-realms"
   has_physical_release: false
-  evidence: "unconfirmed"
-  source_url: null
-  checked_at: "2026-09-17"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Kingdom III: Rising Realms will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide, with a release date or window unspecified."
+  source_url: "https://www.nintendo-insider.com/protect-your-crown-in-kingdom-iii-rising-realms-on-nintendo-switch-2/"
+  checked_at: "2026-12-23"
 
 # Kingdom Loop: anunciado para Switch 2 (GoNintendo, Nintendo Everything); sin mención de edición física.
 - title_id: "kingdom-loop"
   has_physical_release: false
-  evidence: "unconfirmed"
-  source_url: null
-  checked_at: "2026-09-17"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Kingdom Loop will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide, with a release date or window unspecified."
+  source_url: "https://www.nintendo-insider.com/search-for-the-grail-in-kingdom-loop-on-nintendo-switch-2/"
+  checked_at: "2026-12-23"
 
 # Kingdom's Return: Time-Eating Fruit and the Ancient Monster - Nintendo Switch 2 Edition: en Japón hay
 # edición física estándar/limitada para PS5 y Switch (cartucho de Switch 1), con "Upgrade Pack" gratis a
 # Switch 2; no se ha encontrado edición física propia de la Nintendo Switch 2 Edition.
 - title_id: "kingdom-s-return-time-eating-fruit-and-the-ancient-monster"
   has_physical_release: false
-  evidence: "unconfirmed"
-  source_url: null
-  checked_at: "2026-09-17"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Kingdom's Return: Time-Eating Fruit and the Ancient Monster Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "ぼくらのキングダム 時食む果実といにしえの魔物 Nintendo Switch 2 Edition", maker "インティ・クリエイツ", sform BEE_DL, sdate "2026.4.23", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/kingdoms-return-time-eating-fruit-and-the-ancient-monster-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-23"
 
 # Kinki Spiritual Affairs Bureau: publicado por AMATA el 29-30 de julio de 2026; cobertura (Gematsu,
 # Nintendo Life, nintendoeverything, Niche Gamer) no menciona edición física.
@@ -1094,9 +1094,9 @@
 # Release Date/Nintendo eShop), a diferencia de otros juegos con caja confirmada.
 - title_id: "mixtape"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; ficha US sin texto (0 fragmentos, 27-11-2026); (leída) Nintendo Life: "Release Date | Nintendo eShop | 7th May 2026 — $19.99", sin campo Physical Release; (API) search.nintendo.jp: "Mixtape", icode ABQDA, sdate "2026.5.7", sform BEE_DL, pprice: null
-  source_url: null
-  checked_at: "2026-11-27"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Mixtape will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 7 May 2026."
+  source_url: "https://www.nintendo-insider.com/relive-formative-memories-in-mixtape-on-nintendo-switch-2/"
+  checked_at: "2026-12-23"
 
 # Monster Hunter Stories 3: Twisted Reflection - Deluxe Edition (Capcom): solo digital; la edición Standard
 # (con caja) es un título distinto ("monster-hunter-stories-3-twisted-reflection").
@@ -1496,9 +1496,9 @@
   checked_at: "2026-11-27"
 - title_id: "sprawl-zero"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "SPRAWL zero", icode ABZ2A, sdate "2026.9.17", pprice: null; ficha US sin texto (0 fragmentos, también la de en-ca, 27-11-2026)
-  source_url: null
-  checked_at: "2026-11-27"
+  evidence: "press_report"  # (leída) Nintendo Insider: "SPRAWL zero will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 8 September 2026."
+  source_url: "https://www.nintendo-insider.com/sprawl-zero-out-on-nintendo-switch-2-this-september/"
+  checked_at: "2026-12-23"
 - title_id: "star-ocean-the-second-story-r"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "STAR OCEAN THE SECOND STORY R | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "STAR OCEAN THE SECOND STORY R", icode AB5AA, sdate "2026.7.16", pprice: null; Nintendo Life: "It's available on the eShop"
@@ -1506,9 +1506,9 @@
   checked_at: "2026-11-27"
 - title_id: "starseeker-astroneer-expeditions"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "STARSEEKER: Astroneer Expeditions", icode AA8FA, sdate "2026.6.12", pprice: null; (leída) ficha US: "STARSEEKER: Astroneer Expeditions | Version | Nintendo Switch 2 | Select an edition | Digital -" (selector de ediciones: no es cita de solo digital)
-  source_url: null
-  checked_at: "2026-11-27"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Starseeker: Astroneer Expeditions will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide in 2026."
+  source_url: "https://www.nintendo-insider.com/explore-deep-space-in-starseeker-astroneer-expeditions-on-nintendo-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "suika-game-planet"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Suika Game Planet | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "スイカゲーム ぷらねっと", icode ABACA, sdate "2025.12.18", sform BEE_DL, pprice: null; sin fila en meisakugame; la ficha de Nintendo Life no trae "Physical Release"
@@ -1664,14 +1664,14 @@
   checked_at: "2026-11-27"
 - title_id: "another-crab-s-treasure"
   has_physical_release: false
-  evidence: "unconfirmed"  # (leída) Nintendo Life: "Another Crab's Treasure Scores A Switch 2 Edition And Free Upgrade"; la caja de iam8bit es de Switch 1; ficha US de la NS2 Edition sin texto (0 fragmentos, 27-11-2026); (API) search.nintendo.jp: "Another Crab's Treasure - Nintendo Switch 2 Edition", icode A75GA, sdate "2026.8.21", sform BEE_DL, pprice: null
-  source_url: null
-  checked_at: "2026-11-27"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Another Crab's Treasure - Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "Another Crab's Treasure - Nintendo Switch 2 Edition", sform BEE_DL, sdate "2026.8.21", pprice null; la caja de iam8bit es de Switch 1
+  source_url: "https://www.nintendo.com/us/store/products/another-crabs-treasure-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "unrailed-2-back-on-track"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "Unrailed 2:バック・オン・トラック – Nintendo Switch 2 Edition", sdate "2026.6.11", sform BEE_DL, pprice: null; la caja japonesa es de Switch 1; ficha US de la NS2 Edition sin texto (0 fragmentos, también la de en-ca, 27-11-2026)
-  source_url: null
-  checked_at: "2026-11-27"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Unrailed 2: Back on Track – Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "Unrailed 2:バック・オン・トラック – Nintendo Switch 2 Edition", sform BEE_DL, pprice null; la caja japonesa es de Switch 1
+  source_url: "https://www.nintendo.com/us/store/products/unrailed-2-back-on-track-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "yobarai-detective-miasma-breaker"
   has_physical_release: false
   evidence: "unconfirmed"  # la caja multi-idioma de Play-Asia es de Switch 1 ("Switch Physical with Multi-language Subtitles Launches on February 5"); sin ficha de Switch 2 en los catálogos NA (API) ni JP (API) (27-11-2026)
@@ -1679,9 +1679,9 @@
   checked_at: "2026-11-27"
 - title_id: "wobbly-life"
   has_physical_release: false
-  evidence: "unconfirmed"  # (leída) Nintendo Life: "Upgrade Path | Via Wobbly Life (Switch eShop) | $4.99"; sin caja de Switch 2 en la búsqueda; ficha US de la NS2 Edition sin texto (0 fragmentos, 27-11-2026); (API) search.nintendo.jp: "ウォブリーライフ Nintendo Switch 2 Edition", icode BJA7B, maker "テヨンジャパン", sdate "2026.11.19", sform BEE_DL, pprice: null (recién salido: no descarta caja)
-  source_url: null
-  checked_at: "2026-11-27"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Wobbly Life - Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; Nintendo Life: "Upgrade Path | Via Wobbly Life (Switch eShop) | $4.99"; sin caja de Switch 2 en la búsqueda web
+  source_url: "https://www.nintendo.com/us/store/products/wobbly-life-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "vampire-crawlers-the-turbo-wildcard-from-vampire-survivors"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors | Version | Nintendo Switch 2 | Edition | Digital"; búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: icode AB3VA, sdate "2026.4.22", pprice: null
@@ -1699,9 +1699,9 @@
   checked_at: "2026-11-27"
 - title_id: "under-par-golf-architect"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico (Deluxe Edition solo digital); (API) search.nintendo.jp: icode AA7ZA, pprice: null; (leída) ficha US: "Under Par Golf Architect | Version | Nintendo Switch 2 | Select an edition | Digital -" (selector de ediciones: no es cita de solo digital)
-  source_url: null
-  checked_at: "2026-11-27"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Under Par Golf Architect will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 16 April 2026."
+  source_url: "https://www.nintendo-insider.com/design-world-class-courses-in-under-par-golf-architect-on-nintendo-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "ultimate-sheep-raccoon"
   has_physical_release: false
   evidence: "official"  # (leída) ficha oficial de Nintendo: "Ultimate Sheep Raccoon | Version | Nintendo Switch 2 | Edition | Digital"; búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Ultimate Sheep Raccoon", icode ABFRA, sdate "2025.12.10", pprice: null
@@ -1752,9 +1752,9 @@
   checked_at: "2026-10-09"
 - title_id: "scritchy-scratchy"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Scritchy Scratchy | Version | Nintendo Switch 2 | Edition | Digital"; sin entrada de Switch 2 en search.nintendo.jp
+  source_url: "https://www.nintendo.com/us/store/products/scritchy-scratchy-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "retrospace"
   has_physical_release: false
   evidence: "press_report"  # (leída) Nintendo Insider: "RetroSpace will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 1 October 2026."
@@ -1774,89 +1774,89 @@
 # Títulos new de salida reciente, investigados el 09-10-2026: ya salidos y sin caja de Switch 2.
 - title_id: "banchou-tactics-lion-heart"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop (Gematsu: "now available for Switch 2"); (API) search.nintendo.jp: "Banchou Tactics: Lion Heart", sdate "2026.9.10", maker CORECELL, pprice: null
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Banchou Tactics: Lion Heart | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Banchou Tactics: Lion Heart", sform BEE_DL, sdate "2026.9.10", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/banchou-tactics-lion-heart-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "trinity-trigger-dx"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: RPG Site, "It is now available self-published on the eShop for Switch 2"; ningún listado físico
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Trinity Trigger DX | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "聖塔神記 トリニティトリガー DX", maker "フリュー", sform BEE_DL, sdate "2026.9.15", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/trinity-trigger-dx-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "truck-kun-is-supporting-me-from-another-world"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Truck-kun is Supporting Me from Another World?! | Version | Nintendo Switch 2 | Edition | Digital"; sin entrada de Switch 2 en search.nintendo.jp
+  source_url: "https://www.nintendo.com/us/store/products/truck-kun-is-supporting-me-from-another-world-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "chit-chat-party"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: Gematsu, "available now via Nintendo eShop"; ningún listado físico
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Chit Chat Party! | Slide 1 of 7 | Fantasy Violence | Users Interact | Games | Chit Chat Party! | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "みんなでチャットパーティ", maker "ガンホー・オンライン・エンターテイメント", sform BEE_DL, sdate "2026.9.17", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/chit-chat-party-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "arcade-archives-2-dacholer"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "アーケードアーカイブス2 ダチョラー", icode ACNXA, sdate "2026.9.17", sform BEE_DL, pprice: null
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Arcade Archives 2 DACHOLER | Slide 1 of 7 | Fantasy Violence | Games | Arcade Archives 2 DACHOLER | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 ダチョラー", sform BEE_DL, sdate "2026.9.17", pprice null (ya a la venta)
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-dacholer-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "arcade-archives-2-mr-do-s-castle"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "アーケードアーカイブス2 ミスター・ドゥ対ユニコーン", icode ACR7A, sdate "2026.9.17", sform BEE_DL, pprice: null
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Arcade Archives 2 Mr.Do!'s Castle | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 ミスター・ドゥ対ユニコーン", sform BEE_DL, sdate "2026.9.17", pprice null (ya a la venta)
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-mr-do-s-castle-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "shape-of-dreams"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Shape of Dreams", icode ABX8A, sform BEE_DL, pprice: null
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Shape of Dreams | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Shape of Dreams", sform BEE_DL, sdate "2026.9.17", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/shape-of-dreams-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "spirit-valor"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop y el pack de mejora, ningún listado físico
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Spirit Valor - Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "双翼世界の精霊勇者 Nintendo Switch 2 Edition", maker "ケムコ", sform BEE_DL, sdate "2026.9.17", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/spirit-valor-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "twofold"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Twofold – Nintendo Switch 2 Edition", icode BL3HA, sform BEE_DL, pprice: null
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Twofold – Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "Twofold – Nintendo Switch 2 Edition", sform BEE_DL, sdate "2026.9.17", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/twofold-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "party-party-time-3-nintendo-switch-2-edition"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop y el pack de mejora; (API) search.nintendo.jp: "Party Party Time 3（パーティパーティタイム3） Nintendo Switch 2 Edition", sdate "2026.9.18", maker SAT-BOX, pprice: null
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Party Party Time 3 Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "Party Party Time 3（パーティパーティタイム3） Nintendo Switch 2 Edition", sform BEE_DL, sdate "2026.9.18", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/party-party-time-3-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "console-archives-karate-champ"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "コンソールアーカイブス カラテ・チャンプ", icode ACAQA, sdate "2026.9.24", sform BEE_DL, pprice: null
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Console Archives KARATE CHAMP | Slide 1 of 7 | Fantasy Violence | Games | Console Archives KARATE CHAMP | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "コンソールアーカイブス カラテ・チャンプ", sform BEE_DL, sdate "2026.9.24", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/console-archives-karate-champ-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "dicevaders"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Dicevaders", sdate "2026.9.30", pprice: null
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Dicevaders | Slide 1 of 8 | Mild Fantasy Violence | Games | Dicevaders | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Dicevaders", sform BEE_DL, sdate "2026.9.30", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/dicevaders-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "arcade-archives-2-crazy-balloon"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "アーケードアーカイブス2 クレイジーバルーン", icode ACNZA, sdate "2026.10.1", sform BEE_DL, pprice: null
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Arcade Archives 2 CRAZY BALLOON | Slide 1 of 7 | Games | Arcade Archives 2 CRAZY BALLOON | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 クレイジーバルーン", sform BEE_DL, sdate "2026.10.1", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-crazy-balloon-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "console-archives-chackn-pop"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "コンソールアーカイブス ちゃっくんぽっぷ", icode ACX7A, sdate "2026.10.1", sform BEE_DL, pprice: null
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Console Archives Chack’n Pop | Slide 1 of 7 | Mild Fantasy Violence | Games | Console Archives Chack’n Pop | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "コンソールアーカイブス ちゃっくんぽっぷ", sform BEE_DL, sdate "2026.10.1", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/console-archives-chackn-pop-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "heartworm"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico; (API) search.nintendo.jp: "Heartworm", sdate "2026.10.8", pprice: null
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Heartworm | Slide 1 of 8 | Language, Violence | Games | Heartworm | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Heartworm", sform BEE_DL, sdate "2026.10.8", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/heartworm-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "deep-rock-galactic-survivor"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop; la edición física que se anuncia es de PS5
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Deep Rock Galactic: Survivor - Nintendo Switch™ 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; (API) search.nintendo.jp: "Deep Rock Galactic: Survivor - Nintendo Switch 2 Edition", sform BEE_DL, sdate "2026.10.15", pprice null (ya a la venta); sin fila en meisakugame; la edición física anunciada es de PS5
+  source_url: "https://www.nintendo.com/us/store/products/deep-rock-galactic-survivor-nintendo-switch-2-edition-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "deck-of-haunts"
   has_physical_release: false
-  evidence: "unconfirmed"  # búsqueda web: solo eShop, ningún listado físico
-  source_url: null
-  checked_at: "2026-10-09"
+  evidence: "press_report"  # (leída) Nintendo Insider: "Deck of Haunts will be released digitally on the Nintendo eShop for Nintendo Switch 2 and Nintendo Switch worldwide on 8 October 2026."; ficha US: "Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo-insider.com/deckbuilding-roguelike-deck-of-haunts-out-on-nintendo-switch-2-next-month/"
+  checked_at: "2026-12-23"
 
 # Tanda del 2026-10-09: regiones sin caja (region) de títulos con caja en otras regiones.
 # JP: (API) search.nintendo.jp con pprice: null en un juego ya lanzado, y el juego no está en la lista de
@@ -2984,14 +2984,14 @@
   checked_at: "2026-11-12"
 - title_id: "arcade-archives-2-rezon"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "アーケードアーカイブス2 レゾン", icode ACU2A, sdate "2026.11.12", sform BEE_DL, pprice: null; sin ficha aún en Nintendo US (404) ni en el catálogo EU el 12-11-2026, día de salida
-  source_url: null
-  checked_at: "2026-11-12"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Arcade Archives 2 REZON | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 レゾン", sform BEE_DL, sdate "2026.11.12", pprice null
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-rezon-switch-2/"
+  checked_at: "2026-12-23"
 - title_id: "arcade-archives-2-shot-rider"
   has_physical_release: false
-  evidence: "unconfirmed"  # (API) search.nintendo.jp: "アーケードアーカイブス2 ショットライダー", icode ABYJA, sdate "2026.11.12", sform BEE_DL, pprice: null; sin ficha aún en Nintendo US (404) ni en el catálogo EU el 12-11-2026, día de salida
-  source_url: null
-  checked_at: "2026-11-12"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Arcade Archives 2 SHOT RIDER | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 ショットライダー", sform BEE_DL, sdate "2026.11.12", pprice null
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-shot-rider-switch-2/"
+  checked_at: "2026-12-23"
 # (leída) https://www.nintendolife.com/news/2026/11/delightful-tidying-up-indie-gets-a-surprise-switch-2-edition-today-complete-with-120fps: "the upgrade path is completely free for all those who own the base game on Switch 1"; la caja Extra Tidy Edition es de Switch 1. (API) search.nintendo.jp: "A Little to the Left: Nintendo Switch™ 2 Edition", icode A7NUA, sdate "2026.11.9", sform BEE_DL, pprice: null.
 - title_id: "a-little-to-the-left"
   has_physical_release: false
@@ -3310,4 +3310,34 @@
   region: "JP"
   evidence: "official"  # (API) search.nintendo.jp: "Minami Lane おいでませ、みなみ通りへ Nintendo Switch 2 Edition", maker "Seaven Studio", sform BEE_DL, sdate "2026.12.6", pprice null (ya a la venta); sin fila en meisakugame
   source_url: "https://store-jp.nintendo.com/item/software/D70010000138281"
+  checked_at: "2026-12-23"
+- title_id: "chivalware"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Chivalware | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "Chivalware", sform BEE_DL, sdate "2026.11.5", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/chivalware-switch-2/"
+  checked_at: "2026-12-23"
+- title_id: "desolus"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "DESOLUS | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "DESOLUS", sform BEE_DL, sdate "2026.10.15", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/desolus-switch-2/"
+  checked_at: "2026-12-23"
+- title_id: "sulfur"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "SULFUR | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "サルファー", sform BEE_DL, sdate "2026.10.29", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://www.nintendo.com/us/store/products/sulfur-switch-2/"
+  checked_at: "2026-12-23"
+- title_id: "queen-s-domain"
+  has_physical_release: false
+  evidence: "press_report"  # (leída) Nintendo Insider: "Queen’s Domain is now available digitally on the Nintendo eShop for Nintendo Switch 2 worldwide."; ficha US: "Version | Nintendo Switch 2 | Edition | Digital"
+  source_url: "https://www.nintendo-insider.com/retro-inspired-action-rpg-queens-domain-out-now-on-nintendo-switch-2/"
+  checked_at: "2026-12-23"
+- title_id: "rogue-reigns"
+  has_physical_release: false
+  evidence: "press_report"  # (leída) Nintendo Insider: "Rogue Reigns will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide on 28 October 2026."
+  source_url: "https://www.nintendo-insider.com/deckbuilder-rogue-reigns-out-on-nintendo-switch-2-this-month/"
+  checked_at: "2026-12-23"
+- title_id: "akatori"
+  has_physical_release: false
+  evidence: "press_report"  # (leída) Nintendo Insider: "Akatori will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide in 2027."
+  source_url: "https://www.nintendo-insider.com/akatori-out-on-nintendo-switch-2-next-year/"
   checked_at: "2026-12-23"
