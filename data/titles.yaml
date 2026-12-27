@@ -5298,7 +5298,7 @@
     fields:
     - release_date
   status: pending
-  last_checked_at: '2026-11-10T20:46:09+01:00'
+  last_checked_at: '2026-12-26T17:22:01+01:00'
 - title_id: tianji-shadow-of-the-ancients
   igdb_id: 416886
   name: 'Tianji: Shadow of the Ancients'
@@ -5674,8 +5674,8 @@
   name: Wobbly Life
   publisher: RubberBandGames
   release_date: '2026-08-20'
-  status: completed
-  last_checked_at: '2026-12-23T18:30:00+01:00'
+  status: pending
+  last_checked_at: '2026-12-26T17:22:01+01:00'
 - title_id: wonderful-neoran-valley
   igdb_id: 393100
   name: Wonderful Neoran Valley
@@ -6472,9 +6472,14 @@
   igdb_id: 27907
   name: Rhythm Doctor
   publisher: indienova / 7th Beat Games
-  release_date: 2026-12
+  release_date: '2026-12-25'
+  updates:
+  - url: https://nintendoeverything.com/rhythm-doctor-confirms-nintendo-switch-2-edition-switch-1-version-still-happening/
+    checked_at: '2026-12-26'
+    fields:
+    - release_date
   status: pending
-  last_checked_at: '2026-12-16T11:30:16+01:00'
+  last_checked_at: '2026-12-26T17:22:01+01:00'
 - title_id: riders-republic
   igdb_id: 138766
   name: Riders Republic
@@ -7003,7 +7008,7 @@
   publisher: Capcom
   release_date: '2028'
   status: pending
-  last_checked_at: '2026-12-23T17:35:00+01:00'
+  last_checked_at: '2026-12-26T17:22:01+01:00'
 - title_id: dungeons-of-dusk
   igdb_id: 380425
   name: Dungeons of Dusk
@@ -7254,3 +7259,17 @@
   release_date: '2027-02-25'
   status: pending
   last_checked_at: '2026-12-23T17:02:00+01:00'
+- title_id: arcade-archives-2-gaiapolis
+  igdb_id: 438148
+  name: 'Arcade Archives 2: Gaiapolis'
+  publisher: Hamster Corporation
+  release_date: '2026-12-24'
+  status: completed
+  last_checked_at: '2026-12-26T17:22:01+01:00'
+- title_id: arcade-archives-2-guzzler
+  igdb_id: 438146
+  name: 'Arcade Archives 2: Guzzler'
+  publisher: Hamster Corporation
+  release_date: '2026-12-24'
+  status: completed
+  last_checked_at: '2026-12-26T17:22:01+01:00'

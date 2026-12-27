@@ -1679,7 +1679,8 @@
   checked_at: "2026-11-27"
 - title_id: "wobbly-life"
   has_physical_release: false
-  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Wobbly Life - Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; Nintendo Life: "Upgrade Path | Via Wobbly Life (Switch eShop) | $4.99"; sin caja de Switch 2 en la búsqueda web
+  region: "NA"
+  evidence: "official"  # (leída) ficha oficial de Nintendo US: "Wobbly Life - Nintendo Switch 2 Edition | Select a version | Nintendo Switch 2 | Nintendo Switch | Upgrade Pack | What's an upgrade pack? | Edition | Digital"; Nintendo Life: "Upgrade Path | Via Wobbly Life (Switch eShop) | $4.99"; sin caja de Switch 2 en la búsqueda web. Del juego entero a solo NA el 26-12-2026: la API JP da una caja de Switch 2 (ver el SKU JP)
   source_url: "https://www.nintendo.com/us/store/products/wobbly-life-nintendo-switch-2-edition-switch-2/"
   checked_at: "2026-12-23"
 - title_id: "vampire-crawlers-the-turbo-wildcard-from-vampire-survivors"
@@ -3341,3 +3342,25 @@
   evidence: "press_report"  # (leída) Nintendo Insider: "Akatori will be released digitally on the Nintendo eShop for Nintendo Switch 2 worldwide in 2027."
   source_url: "https://www.nintendo-insider.com/akatori-out-on-nintendo-switch-2-next-year/"
   checked_at: "2026-12-23"
+- title_id: "arcade-archives-2-gaiapolis"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Arcade Archives 2 GAIAPOLIS | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 ガイアポリス 黄金鷹の剣", icode ACFBA, sform BEE_DL, sdate "2026.12.24", pprice null
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-gaiapolis-switch-2/"
+  checked_at: "2026-12-26"
+- title_id: "arcade-archives-2-guzzler"
+  has_physical_release: false
+  evidence: "official"  # (leída) ficha oficial de Nintendo: "Arcade Archives 2 GUZZLER | Version | Nintendo Switch 2 | Edition | Digital"; (API) search.nintendo.jp: "アーケードアーカイブス2 ガズラー", icode ACZBA, sform BEE_DL, sdate "2026.12.24", pprice null
+  source_url: "https://www.nintendo.com/us/store/products/arcade-archives-2-guzzler-switch-2/"
+  checked_at: "2026-12-26"
+- title_id: "rhythm-doctor"
+  has_physical_release: false
+  region: "JP"
+  evidence: "official"  # (API) search.nintendo.jp: "Rhythm Doctor - Nintendo Switch 2 Edition", icode ANG4A, maker "7th Beat Games", sform BEE_DL, sdate "2026.12.25", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://store-jp.nintendo.com/item/software/D70010000149111"
+  checked_at: "2026-12-26"
+- title_id: "thief-the-dark-project-remastered"
+  has_physical_release: false
+  region: "JP"
+  evidence: "official"  # (API) search.nintendo.jp: "Thief: The Dark Project Remastered - Nintendo Switch 2 Edition", icode BW35A, maker "Atari", sform BEE_DL, sdate "2026.12.24", pprice null (ya a la venta); sin fila en meisakugame
+  source_url: "https://store-jp.nintendo.com/item/software/D70010000148208"
+  checked_at: "2026-12-26"

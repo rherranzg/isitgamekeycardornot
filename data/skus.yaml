@@ -19405,3 +19405,49 @@
   evidence: "press_report"  # (leída) ficha de juego de Nintendo Life: "Physical Release | Standard Game Card", con fila de la caja en $
   source_url: "https://www.nintendolife.com/games/nintendo-switch-2/yooka-replaylee"
   verified_at: "2026-12-23"
+
+# ---------------------------------------------------------------------------------------------------------
+# Novedades del 21-12 al 26-12-2026.
+# ---------------------------------------------------------------------------------------------------------
+
+# Wobbly Life: caja japonesa de la Switch 2 Edition, de Teyon Japan, el 25-02-2027. Sin formato.
+- sku_id: "jp-wobbly-life-standard"
+  title_id: "wobbly-life"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "Teyon Japan"
+  release_date: "2027-02-25"
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # buscado en meisakugame (26-12-2026): no está en la lista; búsqueda web sin rastro de la caja. La entrada de la caja de Switch 1 (HAC_CARD, 2025.10.30) es otra
+  source_url: null
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000122657"  # (API) Nintendo Japón, 26-12-2026: entrada de la caja "ウォブリーライフ Nintendo Switch 2 Edition", id "4970", sform BEE_CARD, maker "テヨンジャパン", sdate "2027.2.25", pprice null (la descarga, BEE_DL, del 2026.11.19; ficha de la versión descargable, la entrada de la caja no trae nsuid)
+      checked_at: "2026-12-26"
+      fields: ["release_date", "distributor"]
+  verified_at: "2026-12-26"
+
+# Dead Rising Wreckoning: la entrada japonesa pasa a パッケージ版／ダウンロード版 (BEE_DOWNLOADABLE), de Capcom, en 2028.
+- sku_id: "jp-dead-rising-wreckoning-standard"
+  title_id: "dead-rising-wreckoning"
+  region: "JP"
+  edition: "standard"
+  edition_name: null
+  distributor: "Capcom"
+  release_date: null  # (API) sdate "2028", sin día
+  format: "unknown"
+  cart_size_gb: null
+  download_size_gb: null
+  includes_download_code: null
+  ean: null
+  evidence: "unconfirmed"  # buscado en meisakugame (26-12-2026): no está en la lista
+  source_url: null
+  updates:
+    - url: "https://store-jp.nintendo.com/item/software/D70010000136628"  # (API) Nintendo Japón, 26-12-2026: "デッドライジング レコニング", icode AC4MA, sform BEE_DOWNLOADABLE (パッケージ版／ダウンロード版), maker "カプコン", sdate "2028", pprice null
+      checked_at: "2026-12-26"
+      fields: ["distributor"]
+  verified_at: "2026-12-26"
